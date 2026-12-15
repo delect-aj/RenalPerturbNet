@@ -1,0 +1,62 @@
+project_root: /public/home/dongb/RenalPerturbNet
+data_root: /public/home/dongb/RenalPerturbNet/data
+
+lincs2020:
+  raw_dir: /public/home/dongb/RenalPerturbNet/data/raw/lincs2020
+  instinfo: instinfo_beta.txt
+  siginfo: siginfo_beta.txt
+  compoundinfo: compoundinfo_beta.txt
+  geneinfo: geneinfo_beta.txt
+  cellinfo: cellinfo_beta.txt
+  level3_trt_cp: level3_beta_trt_cp_n1805898x12328.gctx
+  level3_ctl: level3_beta_ctl_n188708x12328.gctx
+  level5_trt_cp: level5_beta_trt_cp_n720216x12328.gctx
+  non_cancer_cells:
+    - HA1E
+    - MCF10A
+    - BJ
+    - WI38
+    - FIBRNPC
+    - ASC
+    - NPC
+    - NEU
+    - PHH
+    - HUVEC
+    - SKB
+    - NKDBA
+    - HEKTE
+  kidney_control_cells:
+    - HA1E
+    - HEK293
+    - HEK293T
+    - HEK293-T
+    - 786-O
+    - 786O
+    - ACHN
+    - Caki-1
+    - CAKI1
+    - A498
+    - RCC10RGB
+    - NKDBA
+
+human_kidney_perturb:
+  geo_perturb_dir: /public/home/dongb/RenalPerturbNet/data/raw/geo_renal_perturb
+
+human_kidney_baselines:
+  kpmp:
+    raw_dir: /public/home/dongb/RenalPerturbNet/data/raw/kpmp
+    gse183276_h5ad: kpmp_4cd166f1.h5ad
+    gse211785_h5ad: GSE211785_Susztak_KPMP_SC_SN_ATAC_merged_PostSCVI_final.h5ad.gz
+    min_cells_per_group: 50
+  geo_bulk_rnaseq:
+    raw_dir: /public/home/dongb/RenalPerturbNet/data/raw/geo_renal_bulk
+    cohorts:
+      - GSE139061
+      - GSE142025
+
+annotations:
+  raw_dir: /public/home/dongb/RenalPerturbNet/data/raw/annotations
+  hgnc_json: hgnc_complete_set.json
+  ncbi_gene_info: Homo_sapiens.gene_info.gz
+  progeny_csv: progeny.csv
+  collectri_csv: collectri.csv

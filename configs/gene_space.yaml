@@ -1,0 +1,18 @@
+n_core_genes: 2113
+n_l1000_landmarks: 978
+core_gene_table: /public/home/dongb/RenalPerturbNet/data/processed/aligned/core_gene_space.parquet
+sources:
+  l1000_landmark: 978
+  kpmp_markers: 1129
+  renal_panel: 112
+lincs_coverage_breakdown:
+  landmark: 978
+  best_inferred: 717
+  inferred: 108
+  unmeasured: 310
+mask_strategy:
+  l1000_soft_loss_mask: 1.0 on 978 landmark genes, 0.2 on 717 best-inferred genes,
+    0.0 on 418 inferred/unmeasured genes
+  l1000_binary_landmark_mask: 1.0 on 978 landmark genes, 0.0 on inferred/unmeasured
+    genes
+  rnaseq_and_pseudobulk: 1.0 on measured genes per sample, 0.0 on missing genes

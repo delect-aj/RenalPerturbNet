@@ -1,0 +1,24 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+
+# Logs & scheduler files
+logs/
+*.log
+*.pbs
+
+# Raw & interim datasets (retained locally on server)
+data/raw/
+data/interim/
+
+# Large aligned LINCS matrices (> 50 MB; above GitHub 100 MB limit)
+data/processed/aligned/lincs_*_X0.npy
+data/processed/aligned/lincs_*_deltaX.npy
+data/processed/aligned/lincs_*_P0.npy
+
+# Model checkpoints & large virtual screening atlases
+outputs/checkpoints/
+outputs/virtual_atlas/

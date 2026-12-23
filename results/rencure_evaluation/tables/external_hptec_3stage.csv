@@ -1,0 +1,5 @@
+cohort,model,hptec_all355_r,hptec_all355_top100_r,hptec_all355_sign_acc,hptec_10uM24h_r,hptec_10uM24h_top100_r,hptec_tas_ge03_r
+LINCS_Primary_HPTEC,Old RenCure (Exam 1 Step A2),0.2604,0.4927,0.7251,0.2889,0.5315,0.3877
+LINCS_Primary_HPTEC,Stage 1 Full-LINCS (Pre-Transfer),0.2608,0.5128,0.7299,0.2777,0.5377,0.3821
+LINCS_Primary_HPTEC,Stage 2 RPTEC-Transfer (L1000 Core Head),0.2649,0.4909,0.7323,0.2942,0.5427,0.3995
+LINCS_Primary_HPTEC,Stage 2 RPTEC-Transfer (TempO-Seq Head),0.2546,0.4671,0.7241,0.2871,0.5153,0.393

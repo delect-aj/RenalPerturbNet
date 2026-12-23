@@ -1,0 +1,17 @@
+test_slice,pipeline,n_samples,all2070_sample_r,all2070_top100_r,all2070_sign_acc,all2070_global_r2,nonlm1098_sample_r,nonlm1098_top100_r,nonlm1098_sign_acc
+All_Test,Drug Average + Broad OLS,247,0.0085,0.0451,0.4722,-0.1054,0.0048,0.0333,0.4172
+Active_RC30,Drug Average + Broad OLS,22,0.0794,0.1751,0.5123,-0.0429,0.0373,0.0694,0.4159
+All_Test,Ridge (LINCS) + Broad OLS,247,0.0077,0.0518,0.473,-0.5637,0.0047,0.0357,0.415
+Active_RC30,Ridge (LINCS) + Broad OLS,22,0.0397,0.1117,0.4759,-0.1673,0.0246,0.0528,0.3936
+All_Test,DLEPS (Original) + Broad OLS,247,0.0061,0.0361,0.4792,-0.0483,0.008,0.0386,0.4267
+Active_RC30,DLEPS (Original) + Broad OLS,22,0.0738,0.175,0.4973,-0.0082,0.0394,0.0691,0.395
+All_Test,PRnet (Original) + Broad OLS,247,0.0417,0.1313,0.5044,-29.8298,0.018,0.0642,0.4081
+Active_RC30,PRnet (Original) + Broad OLS,22,0.0478,0.0959,0.475,-9.9331,0.0237,0.0504,0.3882
+All_Test,UniCure (No Transfer) + Broad OLS,247,-0.0011,0.0407,0.478,-0.0371,0.0037,0.0366,0.4304
+Active_RC30,UniCure (No Transfer) + Broad OLS,22,0.0767,0.196,0.5141,0.0034,0.0457,0.1011,0.4091
+All_Test,RenCure Stage 1 + Broad OLS,247,0.0169,0.0669,0.4788,-0.753,0.01,0.0378,0.4116
+Active_RC30,RenCure Stage 1 + Broad OLS,22,0.0841,0.2088,0.52,-0.2108,0.0548,0.123,0.4236
+All_Test,RenCure Stage 2 + Broad OLS,247,0.257,0.4219,0.6432,0.0636,0.0476,0.1107,0.4274
+Active_RC30,RenCure Stage 2 + Broad OLS,22,0.3389,0.4519,0.6623,0.0955,0.102,0.1938,0.4641
+All_Test,RenCure Full 3-Stage End-to-End,247,0.4174,0.6059,0.8143,0.1531,0.4198,0.5726,0.7778
+Active_RC30,RenCure Full 3-Stage End-to-End,22,0.4997,0.6488,0.8541,0.1675,0.4807,0.6246,0.8173

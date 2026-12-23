@@ -1,0 +1,79 @@
+# Stage A: RenalPerturbNet-Core configuration (978 L1000 landmarks)
+paths:
+  upstream_root: /home/dongbiao/RenalPerturbNet
+  rencure_root: /home/dongbiao/RenalPerturbNet/RenCure
+
+model:
+  unimol_dim: 512
+  ecfp4_dim: 2048
+  rdkit_dim: 20
+  drug_hidden_dim: 256
+  x0_dim: 978
+  cell_hidden_dim: 128
+  landmark_dim: 978
+  x0_feature_dropout: 0.25
+  dropout: 0.15
+  unimol_dropout: 0.20
+  drug_res_dropout: 0.20
+  shared_head_dropout: 0.25
+  ecfp_hidden_dim: 64
+  ecfp_dropout: 0.50
+  drug_latent_noise: 0.05
+  cell_basal_rank: 64
+  coexpr_rank: 16
+  grn_dim: 296
+  ema_momentum: 0.99
+  cell_mode: both
+  dose_mode: monotonic
+  use_ema_center: true
+  use_gtex_context: true
+  gtex_dim: 128
+  gtex_dropout: 0.20
+  inter_rank: 64
+  ood_center: 0.75
+  ood_temp: 10.0
+  ood_floor: 0.25
+
+training:
+  seeds: [42, 43, 44, 45, 46]
+  step_a1:
+    lr: 1.5e-4
+    warmup_epochs: 3
+    warmup_start_lr: 1.0e-5
+    eta_min: 2.0e-6
+    weight_decay: 2.0e-2
+    ecfp_weight_decay: 5.0e-2
+    batch_size: 512
+    n_pairs_per_batch: 128
+    max_epochs: 35
+    min_epochs: 8
+    patience: 10
+    ema_decay: 0.995
+    ema_start_step: 50
+    inter_l2_weight: 0.03
+    use_cell_diff: true
+    use_pdeb: true
+  step_a2:
+    lr: 5.0e-5
+    weight_decay: 1.0e-2
+    l2_sp_weight: 0.02
+    batch_size: 288
+    n_kidney_per_batch: 96
+    max_epochs: 25
+    patience: 7
+    inter_l2_weight: 0.03
+    use_cell_diff: true
+    use_pdeb: true
+
+loss:
+  w_reg: 1.0
+  deg_top_frac: 0.10
+  deg_weight: 2.0
+  w_cos: 0.75
+  w_dm: 0.25
+  w_path: 0.20
+  w_cell_diff: 0.70
+  w_spectral: 0.35
+  spectral_alpha: 0.35
+  noncancer_sample_weight: 1.8
+  noncancer_loss_weight: 1.0

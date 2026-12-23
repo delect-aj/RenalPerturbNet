@@ -1,0 +1,14 @@
+track,model,n_genes,sample_r,gene_r,top100_r,sign_acc,rmse
+oracle_expansion_1134,Oracle: Ridge Delta (978->1134),1098,0.6404,0.5551,0.7612,0.8928,0.275
+oracle_expansion_1134,Oracle: GTEx v8 Translator Zero-Shot (978->1134),1098,0.1202,0.1447,0.2318,0.631,0.4156
+oracle_expansion_1134,Oracle: Perturb-Calibrated Stage 3 (978->1134),1098,0.5963,0.4817,0.7508,0.8812,0.2931
+end2end_unmeasured_1134,Old RenCure Zero-Shot + GTEx Stage B,1098,-0.0024,0.044,0.0135,0.508,0.4032
+end2end_all_2112,Old RenCure Zero-Shot + GTEx Stage B,2070,0.0078,0.0547,0.0377,0.513,0.4532
+end2end_unmeasured_1134,Stage 1 Full-LINCS Zero-Shot + Stage 3,1098,0.0056,0.059,0.0526,0.5271,0.4004
+end2end_all_2112,Stage 1 Full-LINCS Zero-Shot + Stage 3,2070,0.0119,0.0643,0.0683,0.5313,0.4489
+end2end_unmeasured_1134,RenCure From-Scratch + Stage 3,1098,0.1901,0.0386,0.2953,0.6153,0.3801
+end2end_all_2112,RenCure From-Scratch + Stage 3,2070,0.1802,0.0497,0.3122,0.6312,0.4114
+end2end_unmeasured_1134,RenCure 3-Stage + GTEx Stage B Zero-Shot,1098,0.076,0.0475,0.164,0.5534,0.38
+end2end_all_2112,RenCure 3-Stage + GTEx Stage B Zero-Shot,2070,0.141,0.0752,0.2609,0.6035,0.4066
+end2end_unmeasured_1134,RenCure 3-Stage End-to-End (Calibrated),1098,0.2119,0.0779,0.3245,0.6285,0.3705
+end2end_all_2112,RenCure 3-Stage End-to-End (Calibrated),2070,0.1965,0.0914,0.3339,0.6427,0.4019

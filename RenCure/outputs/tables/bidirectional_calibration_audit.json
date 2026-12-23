@@ -1,0 +1,111 @@
+{
+  "bidirectional_test_calibration": {
+    "n_train": 1998,
+    "n_val": 510,
+    "n_test": 421,
+    "n_valid_probes": 971,
+    "reverse_rna_to_l1000_overall": {
+      "n_samples": 421,
+      "n_genes": 971,
+      "sample_pearson_r": 0.8938,
+      "gene_pearson_mean": 0.6718,
+      "gene_pearson_median": 0.6938,
+      "overall_r2": 0.4913,
+      "gene_r2_mean": 0.4716,
+      "gene_r2_median": 0.476
+    },
+    "reverse_rna_to_l1000_within_tissue": {
+      "n_samples": 372,
+      "n_genes": 971,
+      "sample_pearson_r": 0.4083,
+      "gene_pearson_mean": 0.4228,
+      "gene_pearson_median": 0.4089,
+      "overall_r2": 0.1559,
+      "gene_r2_mean": 0.1906,
+      "gene_r2_median": 0.1564
+    },
+    "forward_l1000_to_rna_overall": {
+      "n_samples": 421,
+      "n_genes": 971,
+      "sample_pearson_r": 0.9594,
+      "gene_pearson_mean": 0.8839,
+      "gene_pearson_median": 0.888,
+      "overall_r2": 0.8004,
+      "gene_r2_mean": 0.763,
+      "gene_r2_median": 0.7711
+    },
+    "forward_l1000_to_rna_within_tissue": {
+      "n_samples": 372,
+      "n_genes": 971,
+      "sample_pearson_r": 0.5638,
+      "gene_pearson_mean": 0.5662,
+      "gene_pearson_median": 0.5669,
+      "overall_r2": 0.0222,
+      "gene_r2_mean": -0.0883,
+      "gene_r2_median": -0.0164
+    },
+    "cycle_rna_l1000_rna_overall": {
+      "n_samples": 421,
+      "n_genes": 971,
+      "sample_pearson_r": 0.9955,
+      "gene_pearson_mean": 0.9778,
+      "gene_pearson_median": 0.9797,
+      "overall_r2": 0.9673,
+      "gene_r2_mean": 0.9537,
+      "gene_r2_median": 0.9575
+    },
+    "cycle_rna_l1000_rna_within_tissue": {
+      "n_samples": 372,
+      "n_genes": 971,
+      "sample_pearson_r": 0.9404,
+      "gene_pearson_mean": 0.9154,
+      "gene_pearson_median": 0.9159,
+      "overall_r2": 0.8661,
+      "gene_r2_mean": 0.8358,
+      "gene_r2_median": 0.8365
+    },
+    "p0_pathway_sample_pearson_r": 0.9145
+  },
+  "same_tube_cross_platform_concordance": {
+    "kidney_cortex_test_samples": {
+      "n_samples": 2,
+      "n_drug_pairs_per_sample": 50,
+      "concordance_978_l1000_r": 0.914,
+      "concordance_1134_renal_r": 0.8369,
+      "concordance_2112_combined_r": 0.8929
+    },
+    "diverse_test_tissues": {
+      "n_samples": 30,
+      "n_drug_pairs_per_sample": 50,
+      "concordance_978_l1000_r": 0.9593,
+      "concordance_1134_renal_r": 0.9107,
+      "concordance_2112_combined_r": 0.9516
+    }
+  },
+  "human_organ_specificity_2112": {
+    "r_kidney_vs_lung_2112": 0.8386,
+    "r_kidney_vs_liver_2112": 0.835,
+    "r_kidney_vs_lung_978": 0.8926,
+    "r_kidney_vs_liver_978": 0.8425,
+    "r_kidney_vs_lung_1134": 0.7759,
+    "r_kidney_vs_liver_1134": 0.8249,
+    "mean_epistemic_std_2112_kidney": 0.091
+  },
+  "human_kidney_dose_monotonicity_2112": {
+    "doses_uM": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "n_compounds": 50,
+    "strict_monotonic_pass_rate": 0.88,
+    "mean_spearman_r": 0.968,
+    "mean_norm_by_dose": [
+      4.557,
+      5.014,
+      6.732,
+      9.987
+    ]
+  }
+}

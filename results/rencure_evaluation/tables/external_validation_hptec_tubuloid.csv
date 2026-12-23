@@ -1,0 +1,9 @@
+cohort,subset,model,r_primary,top100_r,sign_acc
+LINCS_Primary_HPTEC,All355,Old RenCure (Exam 1 Step A2),0.2604,0.4927,0.7251
+LINCS_Primary_HPTEC,All355,Stage 1 Full-LINCS (Pre-Transfer),0.2608,0.5128,0.7299
+LINCS_Primary_HPTEC,All355,Stage 2 RPTEC-Transfer (L1000 Core Head),0.2649,0.4909,0.7323
+LINCS_Primary_HPTEC,All355,Stage 2 RPTEC-Transfer (TempO-Seq Head),0.2546,0.4671,0.7241
+GSE215254_Stage3_978to1134,2D_Monolayer,GTEx Stage B (Zero-Shot),0.057,0.0645,0.565
+GSE215254_Stage3_978to1134,2D_Monolayer,Stage 3 Calibrated (RPTEC->3D/2D),0.073,0.1213,0.5725
+GSE215254_Stage3_978to1134,3D_Tubuloid,GTEx Stage B (Zero-Shot),0.0243,0.0217,0.5125
+GSE215254_Stage3_978to1134,3D_Tubuloid,Stage 3 Calibrated (RPTEC->3D/2D),0.0294,0.0246,0.525

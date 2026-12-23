@@ -1,0 +1,17 @@
+{
+  "n_seeds": 5,
+  "hptec_all355_all978_r": 0.3143,
+  "hptec_all355_top100_r": 0.6281,
+  "hptec_all355_top100_sign_acc": 0.7706,
+  "hptec_10uM24h_n": 31,
+  "hptec_10uM24h_all978_r": 0.3025,
+  "hptec_10uM24h_top100_r": 0.6525,
+  "hptec_tas_ge03_n": 88,
+  "hptec_tas_ge03_all978_r": 0.3974,
+  "mean_spec": {
+    "r_HPTEC_vs_HA1E": 0.7166,
+    "r_HPTEC_vs_A549": 0.7296,
+    "r_HA1E_vs_A549": 0.7179,
+    "mean_cross_cell_r": 0.7214
+  }
+}

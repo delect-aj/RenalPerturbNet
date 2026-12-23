@@ -1,0 +1,24 @@
+{
+  "combined": {
+    "n_conditions": 1203,
+    "n_unique_drugs": 151,
+    "n_lincs_overlap_drugs": 105,
+    "n_novel_drugs": 46,
+    "n_conditions_eut128": 1050,
+    "n_conditions_hvk003": 153,
+    "measured_978_shared": 972,
+    "measured_1134_shared": 1098,
+    "measured_2112_shared": 2070,
+    "qc_rep_corr_978_mean": 0.0789,
+    "qc_rep_corr_978_median": 0.0364,
+    "qc_rep_corr_1134_mean": 0.1064,
+    "qc_rep_corr_1134_median": 0.0578,
+    "qc_rep_corr_978_active_ge03_n": 131,
+    "qc_rep_corr_978_active_ge04_n": 70,
+    "basal_x0_r_vs_gtex_kidney": 0.2153,
+    "excluded_eut128_items": [
+      "DTXSID901024410 (not in PubChem)",
+      "Cisplatin (inorganic Pt complex, no Carbon)"
+    ]
+  }
+}

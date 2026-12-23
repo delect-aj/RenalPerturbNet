@@ -1,0 +1,49 @@
+contrast,model,n_samples,n_genes,sample_r,gene_r,top100_r,sign_acc,global_r2,rmse
+D2_4hr_cisplatin_vs_control-Log2FoldChange,Broad Official OLS,1,1048,0.0288,,0.0707,0.34,-0.0859,1.69
+D2_4hr_cisplatin_vs_control-Log2FoldChange,GTEx Ridge,1,1048,0.0266,,0.062,0.59,-0.0553,1.666
+D2_4hr_cisplatin_vs_control-Log2FoldChange,GeneExpressionGNN (GTEx v8),1,1048,0.0244,,0.0889,0.32,-0.0275,1.6439
+D2_4hr_cisplatin_vs_control-Log2FoldChange,RenCure Stage 3 Pretrained (GTEx v8),1,1048,0.0307,,0.0312,0.58,-0.0328,1.6481
+D2_4hr_cisplatin_vs_control-Log2FoldChange,Ridge Delta (RPTEC Linear),1,1048,0.0245,,0.0563,0.53,-0.0054,1.6261
+D2_4hr_cisplatin_vs_control-Log2FoldChange,RenCure Stage 3 Calibrated (5-Seed),1,1048,0.0344,,0.1173,0.59,-0.0058,1.6264
+D2_4hr_cadmium_vs_control-Log2FoldChange,Broad Official OLS,1,1048,0.0636,,0.1194,0.41,-0.0424,1.6513
+D2_4hr_cadmium_vs_control-Log2FoldChange,GTEx Ridge,1,1048,0.0186,,-0.0721,0.53,-0.0499,1.6572
+D2_4hr_cadmium_vs_control-Log2FoldChange,GeneExpressionGNN (GTEx v8),1,1048,-0.0148,,-0.1146,0.31,-0.0444,1.6529
+D2_4hr_cadmium_vs_control-Log2FoldChange,RenCure Stage 3 Pretrained (GTEx v8),1,1048,0.0149,,-0.0665,0.5,-0.0453,1.6536
+D2_4hr_cadmium_vs_control-Log2FoldChange,Ridge Delta (RPTEC Linear),1,1048,0.0821,,0.1015,0.62,0.0004,1.617
+D2_4hr_cadmium_vs_control-Log2FoldChange,RenCure Stage 3 Calibrated (5-Seed),1,1048,0.0912,,0.0712,0.62,0.0035,1.6145
+D2_48hr_cisplatin_vs_control-Log2FoldChange,Broad Official OLS,1,1048,0.0639,,0.0859,0.36,-0.0929,1.7469
+D2_48hr_cisplatin_vs_control-Log2FoldChange,GTEx Ridge,1,1048,0.1487,,0.3474,0.64,-0.0355,1.7003
+D2_48hr_cisplatin_vs_control-Log2FoldChange,GeneExpressionGNN (GTEx v8),1,1048,0.084,,0.2261,0.39,-0.0237,1.6907
+D2_48hr_cisplatin_vs_control-Log2FoldChange,RenCure Stage 3 Pretrained (GTEx v8),1,1048,0.1688,,0.3608,0.66,0.0007,1.6704
+D2_48hr_cisplatin_vs_control-Log2FoldChange,Ridge Delta (RPTEC Linear),1,1048,0.1687,,0.3577,0.48,0.0275,1.6479
+D2_48hr_cisplatin_vs_control-Log2FoldChange,RenCure Stage 3 Calibrated (5-Seed),1,1048,0.1797,,0.3917,0.6,0.0309,1.645
+D2_48hr_cadmium_vs_control-Log2FoldChange,Broad Official OLS,1,1048,0.0545,,0.097,0.38,-0.0492,2.0334
+D2_48hr_cadmium_vs_control-Log2FoldChange,GTEx Ridge,1,1048,-0.0006,,-0.1015,0.43,-0.0846,2.0674
+D2_48hr_cadmium_vs_control-Log2FoldChange,GeneExpressionGNN (GTEx v8),1,1048,0.0268,,0.0207,0.27,-0.0501,2.0342
+D2_48hr_cadmium_vs_control-Log2FoldChange,RenCure Stage 3 Pretrained (GTEx v8),1,1048,0.0134,,-0.0673,0.52,-0.0513,2.0354
+D2_48hr_cadmium_vs_control-Log2FoldChange,Ridge Delta (RPTEC Linear),1,1048,0.0004,,-0.0273,0.49,-0.0096,1.9946
+D2_48hr_cadmium_vs_control-Log2FoldChange,RenCure Stage 3 Calibrated (5-Seed),1,1048,0.0123,,-0.0146,0.48,-0.0085,1.9935
+D3_4hr_cisplatin_vs_control-Log2FoldChange,Broad Official OLS,1,1048,-0.0158,,0.0754,0.37,-0.1251,1.6087
+D3_4hr_cisplatin_vs_control-Log2FoldChange,GTEx Ridge,1,1048,0.0126,,0.0267,0.53,-0.0525,1.5559
+D3_4hr_cisplatin_vs_control-Log2FoldChange,GeneExpressionGNN (GTEx v8),1,1048,-0.0231,,0.0414,0.3,-0.0385,1.5455
+D3_4hr_cisplatin_vs_control-Log2FoldChange,RenCure Stage 3 Pretrained (GTEx v8),1,1048,0.0169,,0.0145,0.5,-0.0396,1.5463
+D3_4hr_cisplatin_vs_control-Log2FoldChange,Ridge Delta (RPTEC Linear),1,1048,0.0144,,0.0552,0.46,-0.0095,1.5238
+D3_4hr_cisplatin_vs_control-Log2FoldChange,RenCure Stage 3 Calibrated (5-Seed),1,1048,0.016,,0.0508,0.5,-0.0109,1.5248
+D3_4hr_cadmium_vs_control-Log2FoldChange,Broad Official OLS,1,1048,0.0064,,-0.0566,0.35,-0.1153,1.4807
+D3_4hr_cadmium_vs_control-Log2FoldChange,GTEx Ridge,1,1048,0.028,,-0.0965,0.47,-0.0839,1.4597
+D3_4hr_cadmium_vs_control-Log2FoldChange,GeneExpressionGNN (GTEx v8),1,1048,0.0202,,-0.0178,0.38,-0.0457,1.4338
+D3_4hr_cadmium_vs_control-Log2FoldChange,RenCure Stage 3 Pretrained (GTEx v8),1,1048,0.0323,,-0.0519,0.49,-0.0707,1.4508
+D3_4hr_cadmium_vs_control-Log2FoldChange,Ridge Delta (RPTEC Linear),1,1048,0.0824,,0.0997,0.52,0.0028,1.4001
+D3_4hr_cadmium_vs_control-Log2FoldChange,RenCure Stage 3 Calibrated (5-Seed),1,1048,0.068,,0.0535,0.55,-0.0027,1.404
+D3_48hr_cisplatin_vs_control-Log2FoldChange,Broad Official OLS,1,1048,-0.0127,,-0.2219,0.24,-0.1547,1.6897
+D3_48hr_cisplatin_vs_control-Log2FoldChange,GTEx Ridge,1,1048,0.0073,,0.0397,0.51,-0.1458,1.6832
+D3_48hr_cisplatin_vs_control-Log2FoldChange,GeneExpressionGNN (GTEx v8),1,1048,-0.0023,,0.097,0.31,-0.1051,1.653
+D3_48hr_cisplatin_vs_control-Log2FoldChange,RenCure Stage 3 Pretrained (GTEx v8),1,1048,0.0078,,0.0411,0.53,-0.0921,1.6432
+D3_48hr_cisplatin_vs_control-Log2FoldChange,Ridge Delta (RPTEC Linear),1,1048,0.1082,,0.1883,0.55,0.0049,1.5686
+D3_48hr_cisplatin_vs_control-Log2FoldChange,RenCure Stage 3 Calibrated (5-Seed),1,1048,0.1047,,0.2036,0.57,0.0036,1.5696
+D3_48hr_cadmium_vs_control-Log2FoldChange,Broad Official OLS,1,1048,-0.0076,,-0.0935,0.3,-0.1929,1.8981
+D3_48hr_cadmium_vs_control-Log2FoldChange,GTEx Ridge,1,1048,0.0414,,0.1268,0.58,-0.0885,1.8132
+D3_48hr_cadmium_vs_control-Log2FoldChange,GeneExpressionGNN (GTEx v8),1,1048,0.048,,0.0927,0.37,-0.0429,1.7748
+D3_48hr_cadmium_vs_control-Log2FoldChange,RenCure Stage 3 Pretrained (GTEx v8),1,1048,0.0401,,0.0831,0.53,-0.0624,1.7913
+D3_48hr_cadmium_vs_control-Log2FoldChange,Ridge Delta (RPTEC Linear),1,1048,0.029,,-0.0707,0.49,-0.0071,1.744
+D3_48hr_cadmium_vs_control-Log2FoldChange,RenCure Stage 3 Calibrated (5-Seed),1,1048,0.0334,,-0.0361,0.54,-0.008,1.7449

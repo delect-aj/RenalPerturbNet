@@ -1,0 +1,5 @@
+support_drugs,label,hptec_all355_ens_r,hptec_all355_seed_mean,hptec_all355_seed_std,hptec_10uM24h_ens_r,hptec_10uM24h_seed_mean,hptec_tas_ge03_ens_r,retention_a549_r,retention_ha1e_r,retention_hek293_r
+0,Zero-Shot,0.2604,0.2489,0.0089,0.2889,0.2815,0.3877,0.4982,0.5075,0.3882
+5,5 Reference Drugs,0.3987,0.3788,0.0028,0.4141,0.3997,0.4836,0.4746,0.501,0.3868
+10,10 Reference Drugs,0.4341,0.4158,0.002,0.4585,0.4453,0.5225,0.4723,0.4989,0.3855
+20,20 Reference Drugs,0.4424,0.4266,0.0034,0.4628,0.4525,0.5189,0.4584,0.4916,0.3827

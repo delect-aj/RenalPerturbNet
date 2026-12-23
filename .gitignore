@@ -4,21 +4,38 @@ __pycache__/
 *.pyo
 .ipynb_checkpoints/
 .DS_Store
+._*
+
+# IDE
+.vscode/
+.idea/
 
 # Logs & scheduler files
 logs/
 *.log
 *.pbs
+RenCure/outputs/logs/v2_smoothl1_backup/
 
 # Raw & interim datasets (retained locally on server)
 data/raw/
 data/interim/
 
-# Large aligned LINCS matrices (> 50 MB; above GitHub 100 MB limit)
+# Large processed LINCS & GTEx matrices (> 100 MB; above GitHub limit)
 data/processed/aligned/lincs_*_X0.npy
 data/processed/aligned/lincs_*_deltaX.npy
 data/processed/aligned/lincs_*_P0.npy
+data/processed/lincs_clean/lincs_*_deltaX_*.npy
+data/processed/lincs_clean/lincs_*_X0_*.npy
+data/processed/gse92743_gtex_paired/gtex_v8_full_2113.npz
 
-# Model checkpoints & large virtual screening atlases
+# Large caches, checkpoints, and >100 MB predictions
+RenCure/cache/p0_shared978_cache.npz
+RenCure/outputs/checkpoints/
+RenCure/outputs/predictions/exam2_stageA_preds.npz
+results/benchmark/external/UniCure_stage/best_unicure_nonkidney.pt
 outputs/checkpoints/
 outputs/virtual_atlas/
+
+# Superseded v1 backup caches/tables
+results/benchmark/cache/*_v1_qc02.npz
+results/benchmark/tables_v1_mean_backup/

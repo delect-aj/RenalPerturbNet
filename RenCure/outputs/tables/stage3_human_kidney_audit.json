@@ -1,0 +1,39 @@
+{
+  "human_organ_specificity_2112": {
+    "r_kidney_vs_lung_2112": 0.8964,
+    "r_kidney_vs_liver_2112": 0.9095,
+    "r_kidney_vs_lung_978": 0.9197,
+    "r_kidney_vs_liver_978": 0.9091,
+    "r_kidney_vs_lung_1134": 0.857,
+    "r_kidney_vs_liver_1134": 0.9085,
+    "mean_epistemic_std_2112_kidney": 0.0518
+  },
+  "human_kidney_dose_monotonicity_2112": {
+    "doses_uM": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      30.0
+    ],
+    "n_compounds": 50,
+    "strict_monotonic_pass_rate": 0.12,
+    "mean_spearman_r": 0.53,
+    "mean_norm_by_dose": [
+      3.541,
+      3.138,
+      3.501,
+      4.937,
+      8.352
+    ],
+    "rel_strict_monotonic_pass_rate": 1.0,
+    "rel_mean_spearman_r": 1.0,
+    "rel_mean_norm_by_dose": [
+      1.677,
+      2.436,
+      3.78,
+      5.825,
+      8.596
+    ]
+  }
+}

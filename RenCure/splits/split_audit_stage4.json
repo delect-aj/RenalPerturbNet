@@ -1,0 +1,42 @@
+{
+  "exam1": {
+    "nk_train": 363369,
+    "nk_val": 10406,
+    "k_train": 32927,
+    "k_val": 4568,
+    "hptec_total": 192,
+    "hptec_10uM_24h": 31,
+    "m200_overlap_in_k_train_val": 0
+  },
+  "exam2": {
+    "nk_train": 227407,
+    "nk_val": 8767,
+    "k_train": 25274,
+    "k_val": 8505,
+    "k_test": 8452,
+    "k_test_unique_ik14": 907,
+    "k_test_cells": {
+      "HA1E": 5312,
+      "HEK293": 2615,
+      "NKDBA": 370,
+      "G401": 72,
+      "RCC10RGB": 71,
+      "HEK293T": 12
+    },
+    "tanimoto_buckets": {
+      "(0.0, 0.3]": 2706,
+      "(0.3, 0.5]": 3991,
+      "(0.5, 1.0]": 1755
+    },
+    "leakage_ik14_butina_scaf": 0
+  },
+  "stage_b": {
+    "landmark": 978,
+    "best_inferred_total": 717,
+    "blind_visible_bi": 537,
+    "blind_heldout_bi": 180,
+    "inferred_masked": 108,
+    "unmeasured_masked": 310,
+    "blind_heldout_renal_or_kpmp": 180
+  }
+}

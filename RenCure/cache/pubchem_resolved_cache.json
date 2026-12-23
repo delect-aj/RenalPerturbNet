@@ -1,0 +1,1223 @@
+{
+  "CDDOMe": {
+    "cid": 400769,
+    "inchikey": "WPTTVJLTNAWYAO-KPOXMGGZSA-N",
+    "ok": true,
+    "query": "Bardoxolone methyl",
+    "smiles": "C[C@@]12CC[C@]3(CCC(C[C@H]3[C@H]1C(=O)C=C4[C@]2(CC[C@@H]5[C@@]4(C=C(C(=O)C5(C)C)C#N)C)C)(C)C)C(=O)OC",
+    "title": "Bardoxolone Methyl"
+  },
+  "Cisplatin": {
+    "cid": 5702198,
+    "inchikey": "LXZZYRPGZAFOLE-UHFFFAOYSA-L",
+    "ok": true,
+    "query": "Cisplatin",
+    "smiles": "N.N.Cl[Pt]Cl",
+    "title": "azane;dichloroplatinum"
+  },
+  "Cyclosporin A": {
+    "cid": 5284373,
+    "inchikey": "PMATZTZNYRCHOR-CGLBZJNRSA-N",
+    "ok": true,
+    "query": "Cyclosporin A",
+    "smiles": "CC[C@H]1C(=O)N(CC(=O)N([C@H](C(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N1)[C@@H]([C@H](C)C/C=C/C)O)C)C(C)C)C)CC(C)C)C)CC(C)C)C)C)C)CC(C)C)C)C(C)C)CC(C)C)C)C",
+    "title": "Cyclosporin A"
+  },
+  "DTXSID001016113": {
+    "cid": 656631,
+    "inchikey": "UTINOWOSWSPFLJ-FSRHSHDFSA-N",
+    "ok": true,
+    "query": "DTXSID001016113",
+    "smiles": "CN1CCC[C@@H]1CC2=CNC3=C2C=C(C=C3)CCS(=O)(=O)C4=CC=CC=C4.Br",
+    "title": "Eletriptan Hydrobromide"
+  },
+  "DTXSID001020704": {
+    "cid": 25262965,
+    "inchikey": "KVLFRAWTRWDEDF-IRXDYDNUSA-N",
+    "ok": true,
+    "query": "DTXSID001020704",
+    "smiles": "C[C@H]1COCCN1C2=NC(=NC3=C2C=CC(=N3)C4=CC(=C(C=C4)OC)CO)N5CCOC[C@@H]5C",
+    "title": "Azd8055"
+  },
+  "DTXSID00110037": {
+    "cid": 134453,
+    "inchikey": "LCEURBZEQJZUPV-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID00110037",
+    "smiles": "CNCCC(C1=CC=CC=C1)OC2=CC=CC=C2OC.Cl",
+    "title": "Benzenepropanamine, gamma-(2-methoxyphenoxy)-N-methyl-, hydrochloride (1:1)"
+  },
+  "DTXSID00155403": {
+    "cid": 50922691,
+    "inchikey": "JCINBYQJBYJGDM-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID00155403",
+    "smiles": "CCN1C(=CC2=C3C(=C(N=C21)NC4=NN(C(=C4)C)C)N=CN3C)C(=O)N(C5CC5)C6CC6",
+    "title": "Bms-911543"
+  },
+  "DTXSID00155842": {
+    "cid": 51001932,
+    "inchikey": "BEUQXVWXFDOSAQ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID00155842",
+    "smiles": "CC1=NN(C(=N1)C2=CN3CCOC4=C(C3=N2)C=CC(=C4)C5=CN(N=C5)C(C)(C)C(=O)N)C(C)C",
+    "title": "Taselisib"
+  },
+  "DTXSID00168472": {
+    "cid": 172997,
+    "inchikey": "PPHTXRNHTVLQED-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID00168472",
+    "smiles": "CC1=C(C=C(C=C1)F)C(=O)NC2=CC(=C(C=C2)C(=O)N3CC4=CC=CN4CC5=CC=CC=C53)Cl",
+    "title": "Lixivaptan"
+  },
+  "DTXSID0020862": {
+    "cid": 1674,
+    "inchikey": "PPQNQXQZIWHJRB-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID0020862",
+    "smiles": "CC1=C2CCC3=C2C(=CC4=C3C=CC5=CC=CC=C54)C=C1",
+    "title": "3-Methylcholanthrene"
+  },
+  "DTXSID0021460": {
+    "cid": 5281576,
+    "inchikey": "MBMQEIFVQACCCH-QBODLPLBSA-N",
+    "ok": true,
+    "query": "DTXSID0021460",
+    "smiles": "C[C@H]1CCCC(=O)CCC/C=C/C2=C(C(=CC(=C2)O)O)C(=O)O1",
+    "title": "Zearalenone"
+  },
+  "DTXSID0022858": {
+    "cid": 5745,
+    "inchikey": "ITRJWOMZKQRYTA-RFZYENFJSA-N",
+    "ok": true,
+    "query": "DTXSID0022858",
+    "smiles": "CC(=O)OCC(=O)[C@]1(CC[C@@H]2[C@@]1(CC(=O)[C@H]3[C@H]2CCC4=CC(=O)CC[C@]34C)C)O",
+    "title": "Cortisone Acetate"
+  },
+  "DTXSID0040208": {
+    "cid": 23702994,
+    "inchikey": "YVOFSHPIJOYKSH-NLYBMVFSSA-M",
+    "ok": true,
+    "query": "DTXSID0040208",
+    "smiles": "C[C@H]1/C=C/C=C(\\C(=O)NC2=CC(=C3C(=C2O)C(=C(C4=C3C(=O)[C@](O4)(O/C=C/[C@@H]([C@H]([C@H]([C@@H]([C@@H]([C@@H]([C@H]1O)C)O)C)OC(=O)C)C)OC)C)C)O)[O-])/C.[Na+]",
+    "title": "Rifamycin Sodium"
+  },
+  "DTXSID0040599": {
+    "cid": 6442177,
+    "inchikey": "HKVAMNSJSFKALM-GKUWKFKPSA-N",
+    "ok": true,
+    "query": "DTXSID0040599",
+    "smiles": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)C[C@@H]4CC[C@H]([C@@H](C4)OC)OCCO)C)/C)O)OC)C)C)/C)OC",
+    "title": "Everolimus"
+  },
+  "DTXSID0040757": {
+    "cid": 2750,
+    "inchikey": "YZFWTZACSRHJQD-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID0040757",
+    "smiles": "CC1(CCCCC1)COC2=CC=C(C=C2)CC3C(=O)NC(=O)S3",
+    "title": "Ciglitazone"
+  },
+  "DTXSID0044024": {
+    "cid": 9826528,
+    "inchikey": "SUDAHWBOROXANE-SECBINFHSA-N",
+    "ok": true,
+    "query": "DTXSID0044024",
+    "smiles": "C1=CC(=C(C=C1I)F)NC2=C(C=CC(=C2F)F)C(=O)NOC[C@@H](CO)O",
+    "title": "N-((2R)-2,3-Dihydroxypropoxy)-3,4-difluoro-2-((2-fluoro-4-iodophenyl)amino)benzamide"
+  },
+  "DTXSID0058778": {
+    "cid": 441344,
+    "inchikey": "GUBNMFJOJGDCEL-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID0058778",
+    "smiles": "CCN(CC)CCOC(=O)C1(CCCCC1)C2CCCCC2.Cl",
+    "title": "Dicyclomine Hydrochloride"
+  },
+  "DTXSID00648885": {
+    "cid": 25150014,
+    "inchikey": "FODHWOBAQBTTFS-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID00648885",
+    "smiles": "CC1=CC=CC=C1C#CC2=CC=C(C=C2)CCC(=O)O",
+    "title": "Tug-424"
+  },
+  "DTXSID00648906": {
+    "cid": 25154868,
+    "inchikey": "BIODYGOZWZNCAG-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID00648906",
+    "smiles": "C1CN(CCC1CC2=CC3=CC=CC=C3N=C2)C(=O)NC4=CC=CC=C4",
+    "title": "PF-750"
+  },
+  "DTXSID10183035": {
+    "cid": 9933475,
+    "inchikey": "XXJWYDDUDKYVKI-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID10183035",
+    "smiles": "CC1=CC2=C(N1)C=CC(=C2F)OC3=NC=NC4=CC(=C(C=C43)OC)OCCCN5CCCC5",
+    "title": "Cediranib"
+  },
+  "DTXSID1033664": {
+    "cid": 6010,
+    "inchikey": "GCKMFJBGXUYNAG-HLXURNFRSA-N",
+    "ok": true,
+    "query": "DTXSID1033664",
+    "smiles": "C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CC[C@]4(C)O)C",
+    "title": "Methyltestosterone"
+  },
+  "DTXSID1034181": {
+    "cid": 54900,
+    "inchikey": "BKXVVCILCIUCLG-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID1034181",
+    "smiles": "C1CCN(CC1)CCOC2=CC=C(C=C2)C(=O)C3=C(SC4=C3C=CC(=C4)O)C5=CC=C(C=C5)O.Cl",
+    "title": "Raloxifene Hydrochloride"
+  },
+  "DTXSID1045615": {
+    "cid": 163751,
+    "inchikey": "LFVPBERIVUNMGV-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID1045615",
+    "smiles": "C1CNCCN(C1)S(=O)(=O)C2=CC=CC3=C2C=CN=C3.Cl",
+    "title": "Fasudil Hydrochloride"
+  },
+  "DTXSID1045952": {
+    "cid": 60699,
+    "inchikey": "DGHHQBMTXTWTJV-BQAIUKQQSA-N",
+    "ok": true,
+    "query": "DTXSID1045952",
+    "smiles": "CC[C@@]1(C2=C(COC1=O)C(=O)N3CC4=CC5=C(C=CC(=C5CN(C)C)O)N=C4C3=C2)O.Cl",
+    "title": "Topotecan Hydrochloride"
+  },
+  "DTXSID20160852": {
+    "cid": 2733484,
+    "inchikey": "DRCMAZOSEIMCHM-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID20160852",
+    "smiles": "C1CC2=CC(=C(C=C2CN(C1)C(=S)NCCC3=CC=C(C=C3)Cl)O)O",
+    "title": "Capsazepine"
+  },
+  "DTXSID20162937": {
+    "cid": 77997,
+    "inchikey": "JPRXYLQNJJVCMZ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID20162937",
+    "smiles": "CN(C)CCC1=CNC2=C1C=C(C=C2)CN3C=NC=N3.C1=CC=C(C=C1)C(=O)O",
+    "title": "Rizatriptan Benzoate"
+  },
+  "DTXSID20182175": {
+    "cid": 9893571,
+    "inchikey": "BYTNEISLBIENSA-MDZDMXLPSA-N",
+    "ok": true,
+    "query": "DTXSID20182175",
+    "smiles": "CC(C)C1=C(C(=NO1)C2=C(C=CC=C2Cl)Cl)COC3=CC(=C(C=C3)/C=C/C4=CC(=CC=C4)C(=O)O)Cl",
+    "title": "GW-4064"
+  },
+  "DTXSID20196671": {
+    "cid": 447715,
+    "inchikey": "ZXERDUOLZKYMJM-ZWECCWDJSA-N",
+    "ok": true,
+    "query": "DTXSID20196671",
+    "smiles": "CC[C@@H]1[C@@H]2C[C@@H](CC[C@@]2([C@H]3CC[C@]4([C@H]([C@@H]3[C@@H]1O)CC[C@@H]4[C@H](C)CCC(=O)O)C)C)O",
+    "title": "Obeticholic Acid"
+  },
+  "DTXSID2020260": {
+    "cid": 10133,
+    "inchikey": "RUDATBOHQWOJDD-BSWAIDMHSA-N",
+    "ok": true,
+    "query": "DTXSID2020260",
+    "smiles": "C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)C",
+    "title": "Chenodeoxycholic Acid"
+  },
+  "DTXSID2020557": {
+    "cid": 5281855,
+    "inchikey": "AFSDNFLWKVMVRB-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID2020557",
+    "smiles": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+    "title": "Ellagic Acid"
+  },
+  "DTXSID20206906": {
+    "cid": 8068410,
+    "inchikey": "SJGVXVZUSQLLJB-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID20206906",
+    "smiles": "C1=CC2=C(C=CN=C2)C(=C1)NC(=O)NCC3=CC=C(C=C3)C(F)(F)F",
+    "title": "A-425619"
+  },
+  "DTXSID2021367": {
+    "cid": 3005572,
+    "inchikey": "IWEQQRMGNVVKQW-OQKDUQJOSA-N",
+    "ok": true,
+    "query": "DTXSID2021367",
+    "smiles": "CN(C)CCOC1=CC=C(C=C1)/C(=C(/CCCl)\\C2=CC=CC=C2)/C3=CC=CC=C3.C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+    "title": "Toremifene Citrate"
+  },
+  "DTXSID2023224": {
+    "cid": 3957,
+    "inchikey": "JCCNYMKQOSZNPW-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID2023224",
+    "smiles": "CCOC(=O)N1CCC(=C2C3=C(CCC4=C2N=CC=C4)C=C(C=C3)Cl)CC1",
+    "title": "Loratadine"
+  },
+  "DTXSID20363104": {
+    "cid": 1476756,
+    "inchikey": "BZBBTGCKPRSPGF-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID20363104",
+    "smiles": "COC1=CC=C(C=C1)CN2C=C(C(=O)C3=CC=CC=C32)C(=O)O",
+    "title": "1-(4-Methoxybenzyl)-4-oxo-1,4-dihydroquinoline-3-carboxylic acid"
+  },
+  "DTXSID2044214": {
+    "cid": 5487426,
+    "inchikey": "DQHNAVOVODVIMG-RGECMCKFSA-M",
+    "ok": true,
+    "query": "DTXSID2044214",
+    "smiles": "C[N+]1([C@@H]2CC(C[C@H]1[C@H]3[C@@H]2O3)OC(=O)C(C4=CC=CS4)(C5=CC=CS5)O)C.[Br-]",
+    "title": "Olodaterol/tiotropium bromide"
+  },
+  "DTXSID2044218": {
+    "cid": 91274,
+    "inchikey": "YUKARLAABCGMCN-PKLMIRHRSA-N",
+    "ok": true,
+    "query": "DTXSID2044218",
+    "smiles": "CC1=C(SC=C1)C(=CCCN2CCC[C@H](C2)C(=O)O)C3=C(C=CS3)C.Cl",
+    "title": "Tiagabine Hydrochloride"
+  },
+  "DTXSID2044266": {
+    "cid": 54840,
+    "inchikey": "LUCXVPAZUDVVBT-UNTBIKODSA-N",
+    "ok": true,
+    "query": "DTXSID2044266",
+    "smiles": "CC1=CC=CC=C1O[C@H](CCNC)C2=CC=CC=C2.Cl",
+    "title": "Atomoxetine Hydrochloride"
+  },
+  "DTXSID2044268": {
+    "cid": 55182,
+    "inchikey": "PGLIUCLTXOYQMV-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID2044268",
+    "smiles": "C1CN(CCN1CCOCC(=O)O)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl.Cl.Cl",
+    "title": "Cetirizine Hydrochloride"
+  },
+  "DTXSID2045496": {
+    "cid": 5281098,
+    "inchikey": "OLUNPKFOFGZHRT-YGCVIUNWSA-N",
+    "ok": true,
+    "query": "DTXSID2045496",
+    "smiles": "CN(C/C=C/C1=CC=CC=C1)CC2=CC=CC3=CC=CC=C32.Cl",
+    "title": "Naftifine Hydrochloride"
+  },
+  "DTXSID2047436": {
+    "cid": 10140,
+    "inchikey": "RFDAIACWWDREDC-FRVQLJSFSA-N",
+    "ok": true,
+    "query": "DTXSID2047436",
+    "smiles": "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C",
+    "title": "Glycocholic Acid"
+  },
+  "DTXSID2048294": {
+    "cid": 71307,
+    "inchikey": "JZXRLKWWVNUZRB-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID2048294",
+    "smiles": "C1=CC(=NC=C1Cl)C(=O)NCCN",
+    "title": "Lazabemide"
+  },
+  "DTXSID2048589": {
+    "cid": 443867,
+    "inchikey": "LJBSAUIFGPSHCN-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID2048589",
+    "smiles": "CC(C)(C)C1=CC=C(C=C1)CN(C)CC2=CC=CC3=CC=CC=C32.Cl",
+    "title": "Butenafine Hydrochloride"
+  },
+  "DTXSID301010188": {
+    "cid": 11515812,
+    "inchikey": "SGNCOAOESGSEOP-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID301010188",
+    "smiles": "CC1=CC=C(C=C1)C2=CN3C4=C(CCCC4)SC3=N2.Br",
+    "title": "Pifithrin-beta hydrobromide"
+  },
+  "DTXSID301020703": {
+    "cid": 71618700,
+    "inchikey": "FNSCFQXZZNCDAI-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID301020703",
+    "smiles": "C1=CC=NC(=C1)CNC(=O)NC2=NN=C(O2)C3=CC=CO3",
+    "title": "NK-252"
+  },
+  "DTXSID30145539": {
+    "cid": 24771867,
+    "inchikey": "ZLHFILGSQDJULK-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID30145539",
+    "smiles": "COC1=C(C(=CC=C1)F)C2=NCC3=CN=C(N=C3C4=C2C=C(C=C4)Cl)NC5=CC(=C(C=C5)C(=O)O)OC",
+    "title": "Alisertib"
+  },
+  "DTXSID30175553": {
+    "cid": 456214,
+    "inchikey": "PMXCMJLOPOFPBT-HNNXBMFYSA-N",
+    "ok": true,
+    "query": "DTXSID30175553",
+    "smiles": "CC(C)[C@H](CO)NC1=NC(=C2C(=N1)N(C=N2)C(C)C)NC3=CC(=CC=C3)Cl",
+    "title": "Purvalanol A"
+  },
+  "DTXSID3020384": {
+    "cid": 5743,
+    "inchikey": "UREBDLICKHMUKA-CXSFZGCWSA-N",
+    "ok": true,
+    "query": "DTXSID3020384",
+    "smiles": "C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@]1(C(=O)CO)O)C)O)F)C",
+    "title": "Dexamethasone"
+  },
+  "DTXSID3023180": {
+    "cid": 55283,
+    "inchikey": "VHVPQPYKVGDNFY-ZPGVKDDISA-N",
+    "ok": true,
+    "query": "DTXSID3023180",
+    "smiles": "CCC(C)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OC[C@H]5CO[C@](O5)(CN6C=NC=N6)C7=C(C=C(C=C7)Cl)Cl",
+    "title": "Itraconazole"
+  },
+  "DTXSID3023340": {
+    "cid": 5281078,
+    "inchikey": "RTGDFNSFWBGLEC-SYZQJQIISA-N",
+    "ok": true,
+    "query": "DTXSID3023340",
+    "smiles": "CC1=C2COC(=O)C2=C(C(=C1OC)C/C=C(\\C)/CCC(=O)OCCN3CCOCC3)O",
+    "title": "Mycophenolate Mofetil"
+  },
+  "DTXSID3023425": {
+    "cid": 43815,
+    "inchikey": "AHOUBRCZNHFOSL-YOEHRIQHSA-N",
+    "ok": true,
+    "query": "DTXSID3023425",
+    "smiles": "C1CNC[C@H]([C@@H]1C2=CC=C(C=C2)F)COC3=CC4=C(C=C3)OCO4",
+    "title": "Paroxetine"
+  },
+  "DTXSID3023685": {
+    "cid": 4659569,
+    "inchikey": "MIQPIUSUKVNLNT-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID3023685",
+    "smiles": "CC1=CC=C(C=C1)C(=O)C2=CC(=C(C(=C2)O)O)[N+](=O)[O-]",
+    "title": "Tolcapone"
+  },
+  "DTXSID3025253": {
+    "cid": 9787,
+    "inchikey": "CJMJLDQKTOJACI-BGQAIRJTSA-N",
+    "ok": true,
+    "query": "DTXSID3025253",
+    "smiles": "C[C@@]1(C(=O)N2[C@H](C(=O)N3CCC[C@H]3[C@@]2(O1)O)CC4=CC=CC=C4)NC(=O)[C@H]5CN([C@@H]6CC7=CNC8=CC=CC(=C78)C6=C5)C.C[C@@]1(C(=O)N2[C@H](C(=O)N3CCC[C@H]3[C@@]2(O1)O)CC4=CC=CC=C4)NC(=O)[C@H]5CN([C@@H]6CC7=CNC8=CC=CC(=C78)C6=C5)C.[C@@H]([C@H](C(=O)O)O)(C(=O)O)O",
+    "title": "Ergotamine Tartrate"
+  },
+  "DTXSID3026726": {
+    "cid": 8842,
+    "inchikey": "QMVPMAAFGQKVCJ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID3026726",
+    "smiles": "CC(CCC=C(C)C)CCO",
+    "title": "Citronellol"
+  },
+  "DTXSID3040647": {
+    "cid": 71384,
+    "inchikey": "BMKDZUISNHGIBY-ZETCQYMHSA-N",
+    "ok": true,
+    "query": "DTXSID3040647",
+    "smiles": "C[C@@H](CN1CC(=O)NC(=O)C1)N2CC(=O)NC(=O)C2",
+    "title": "Dexrazoxane"
+  },
+  "DTXSID3041112": {
+    "cid": 3052776,
+    "inchikey": "RUOKEQAAGRXIBM-GFCCVEGCSA-N",
+    "ok": true,
+    "query": "DTXSID3041112",
+    "smiles": "C#CCN[C@@H]1CCC2=CC=CC=C12",
+    "title": "Rasagiline"
+  },
+  "DTXSID3042635": {
+    "cid": 9901617,
+    "inchikey": "IDDDVXIUIXWAGJ-DDSAHXNVSA-N",
+    "ok": true,
+    "query": "DTXSID3042635",
+    "smiles": "C[C@H](C1CCC(CC1)C(=O)NC2=CC=NC=C2)N.Cl.Cl",
+    "title": "Y-27632 dihydrochloride"
+  },
+  "DTXSID3045011": {
+    "cid": 16028,
+    "inchikey": "DZLFLBLQUQXARW-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID3045011",
+    "smiles": "CCCC[N+](CCCC)(CCCC)CCCC",
+    "title": "Tetrabutylammonium"
+  },
+  "DTXSID3045647": {
+    "cid": 5311067,
+    "inchikey": "VWVSBHGCDBMOOT-IIEHVVJPSA-N",
+    "ok": true,
+    "query": "DTXSID3045647",
+    "smiles": "C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@H]1C(=O)CO)C)O)F)C",
+    "title": "Desoximetasone"
+  },
+  "DTXSID3048289": {
+    "cid": 154059,
+    "inchikey": "FBOUYBDGKBSUES-VXKWHMMOSA-N",
+    "ok": true,
+    "query": "DTXSID3048289",
+    "smiles": "C1CN2CCC1[C@H](C2)OC(=O)N3CCC4=CC=CC=C4[C@@H]3C5=CC=CC=C5",
+    "title": "Solifenacin"
+  },
+  "DTXSID3048944": {
+    "cid": 10127622,
+    "inchikey": "CYOHGALHFOKKQC-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID3048944",
+    "smiles": "CN1C=NC2=C1C=C(C(=C2F)NC3=C(C=C(C=C3)Br)Cl)C(=O)NOCCO",
+    "title": "Selumetinib"
+  },
+  "DTXSID401010181": {
+    "cid": 54766013,
+    "inchikey": "FJCDSQATIJKQKA-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID401010181",
+    "smiles": "CC1=NC(=CC=C1)C2=C(N=C(N2)CNC3=CC=CC=C3F)C4=CN5C(=NC=N5)C=C4",
+    "title": "Vactosertib"
+  },
+  "DTXSID40143602": {
+    "cid": 24748573,
+    "inchikey": "MUOKSQABCJCOPU-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID40143602",
+    "smiles": "C1=CC(=CC(=C1)Cl)NC2=NC3=C(C=CC(=C3)C(=O)O)C4=C2C=CN=C4",
+    "title": "Silmitasertib"
+  },
+  "DTXSID40168416": {
+    "cid": 4713,
+    "inchikey": "QFWCYNPOPKQOKV-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID40168416",
+    "smiles": "COC1=CC=CC(=C1N)C2=CC(=O)C3=CC=CC=C3O2",
+    "title": "2-(2-amino-3-methoxyphenyl)-4H-1-benzopyran-4-one"
+  },
+  "DTXSID4021185": {
+    "cid": 5865,
+    "inchikey": "XOFYZVNMUHMLCC-ZPOLXVRWSA-N",
+    "ok": true,
+    "query": "DTXSID4021185",
+    "smiles": "C[C@]12CC(=O)[C@H]3[C@H]([C@@H]1CC[C@@]2(C(=O)CO)O)CCC4=CC(=O)C=C[C@]34C",
+    "title": "Prednisone"
+  },
+  "DTXSID40236689": {
+    "cid": 24776445,
+    "inchikey": "BPQMGSKTAYIVFO-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID40236689",
+    "smiles": "CS(=O)(=O)C1=CC(=C(C=C1)C(=O)NC2=CC(=C(C=C2)Cl)C3=CC=CC=N3)Cl",
+    "title": "Vismodegib"
+  },
+  "DTXSID40365165": {
+    "cid": 1796510,
+    "inchikey": "XJLSEXAGTJCILF-RXMQYKEDSA-N",
+    "ok": true,
+    "query": "DTXSID40365165",
+    "smiles": "C1C[C@H](CNC1)C(=O)O",
+    "title": "(-)-Nipecotic acid"
+  },
+  "DTXSID4040682": {
+    "cid": 4030,
+    "inchikey": "OPXLLQIJSORQAM-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID4040682",
+    "smiles": "COC(=O)NC1=NC2=C(N1)C=C(C=C2)C(=O)C3=CC=CC=C3",
+    "title": "Mebendazole"
+  },
+  "DTXSID4040684": {
+    "cid": 64715,
+    "inchikey": "AJLFOPYRIVGYMJ-INTXDZFKSA-N",
+    "ok": true,
+    "query": "DTXSID4040684",
+    "smiles": "CC[C@H](C)C(=O)O[C@H]1CCC=C2[C@H]1[C@H]([C@H](C=C2)C)CC[C@@H]3C[C@H](CC(=O)O3)O",
+    "title": "Mevastatin"
+  },
+  "DTXSID4041070": {
+    "cid": 446541,
+    "inchikey": "HPNSFSBZBAHARI-RUDMXATFSA-N",
+    "ok": true,
+    "query": "DTXSID4041070",
+    "smiles": "CC1=C2COC(=O)C2=C(C(=C1OC)C/C=C(\\C)/CCC(=O)O)O",
+    "title": "Mycophenolic Acid"
+  },
+  "DTXSID501010184": {
+    "cid": 11553038,
+    "inchikey": "NXPCMOGORSWOLH-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID501010184",
+    "smiles": "C1CCC2=C(C1)N(C(=N)S2)CC(=O)C3=CC=C(C=C3)[N+](=O)[O-].Br",
+    "title": "p-nitro-Pifithrin-alpha"
+  },
+  "DTXSID50169378": {
+    "cid": 155815,
+    "inchikey": "BHLXTPHDSZUFHR-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID50169378",
+    "smiles": "CCC1=C(C2=C(N1CC3=CC=CC=C3)C=CC=C2OCC(=O)O)C(=O)C(=O)N",
+    "title": "Varespladib"
+  },
+  "DTXSID5020366": {
+    "cid": 9880,
+    "inchikey": "UWFYSQMTEOIJJG-FDTZYFLXSA-N",
+    "ok": true,
+    "query": "DTXSID5020366",
+    "smiles": "CC(=O)[C@]1(CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2C=C(C4=CC(=O)[C@@H]5C[C@@H]5[C@]34C)Cl)C)OC(=O)C",
+    "title": "Cyproterone Acetate"
+  },
+  "DTXSID5020784": {
+    "cid": 53232,
+    "inchikey": "PCZOHLXUXFIOCF-BXMDZJJMSA-N",
+    "ok": true,
+    "query": "DTXSID5020784",
+    "smiles": "CC[C@H](C)C(=O)O[C@H]1C[C@H](C=C2[C@H]1[C@H]([C@H](C=C2)C)CC[C@@H]3C[C@H](CC(=O)O3)O)C",
+    "title": "Lovastatin"
+  },
+  "DTXSID5022722": {
+    "cid": 5280453,
+    "inchikey": "GMRQFYUYWCNGIN-NKMMMXOESA-N",
+    "ok": true,
+    "query": "DTXSID5022722",
+    "smiles": "C[C@H](CCCC(C)(C)O)[C@H]1CC[C@@H]\\2[C@@]1(CCC/C2=C\\C=C/3\\C[C@H](C[C@@H](C3=C)O)O)C",
+    "title": "Calcitriol"
+  },
+  "DTXSID5023582": {
+    "cid": 5284616,
+    "inchikey": "QFJCIRLUMZQUOT-HPLJOQBZSA-N",
+    "ok": true,
+    "query": "DTXSID5023582",
+    "smiles": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)C[C@@H]4CC[C@H]([C@@H](C4)OC)O)C)/C)O)OC)C)C)/C)OC",
+    "title": "Sirolimus"
+  },
+  "DTXSID5023746": {
+    "cid": 5717,
+    "inchikey": "YEEZWCHGZNKEEK-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID5023746",
+    "smiles": "CC1=CC=CC=C1S(=O)(=O)NC(=O)C2=CC(=C(C=C2)CC3=CN(C4=C3C=C(C=C4)NC(=O)OC5CCCC5)C)OC",
+    "title": "Zafirlukast"
+  },
+  "DTXSID50241486": {
+    "cid": 16654980,
+    "inchikey": "CWHUFRVAEUJCEF-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID50241486",
+    "smiles": "C1COCCN1C2=NC(=NC(=C2)C3=CN=C(C=C3C(F)(F)F)N)N4CCOCC4",
+    "title": "Buparlisib"
+  },
+  "DTXSID5024845": {
+    "cid": 6167,
+    "inchikey": "IAKHMKGGTNLKSZ-INIZCTEOSA-N",
+    "ok": true,
+    "query": "DTXSID5024845",
+    "smiles": "CC(=O)N[C@H]1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)OC",
+    "title": "Colchicine"
+  },
+  "DTXSID50407444": {
+    "cid": 5005498,
+    "inchikey": "OLUKILHGKRVDCT-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID50407444",
+    "smiles": "C1C2=C(C3=CC=CC=C3NC1=O)NC4=C2C=C(C=C4)[N+](=O)[O-]",
+    "title": "Alsterpaullone"
+  },
+  "DTXSID5040758": {
+    "cid": 2126,
+    "inchikey": "SZWKGOZKRMMLAJ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID5040758",
+    "smiles": "CC1(CCC(C2=C1C=CC(=C2)C(=O)NC3=CC=C(C=C3)C(=O)O)(C)C)C",
+    "title": "Ro 40-6055"
+  },
+  "DTXSID50431325": {
+    "cid": 9820008,
+    "inchikey": "XPRDUGXOWVXZLL-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID50431325",
+    "smiles": "COC1=CC=CC(=C1)C2=CC(=C(C=C2)NC(=O)C3=C(CCC3)C(=O)O)F",
+    "title": "Vidofludimus"
+  },
+  "DTXSID50436572": {
+    "cid": 135398501,
+    "inchikey": "IWCQHVUQEFDRIW-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID50436572",
+    "smiles": "C1CN(CCC1N2C3=CC=CC=C3NC2=O)CC4=CC=C(C=C4)C5=C(N=C6C=C7C(=NC=N7)C=C6N5)C8=CC=CC=C8",
+    "title": "Akt inhibitor VIII"
+  },
+  "DTXSID5046354": {
+    "cid": 445643,
+    "inchikey": "QJJXYPPXXYFBGM-LFZNUXCKSA-N",
+    "ok": true,
+    "query": "DTXSID5046354",
+    "smiles": "C[C@@H]1C[C@@H]([C@@H]2[C@H](C[C@H]([C@@](O2)(C(=O)C(=O)N3CCCC[C@H]3C(=O)O[C@@H]([C@@H]([C@H](CC(=O)[C@@H](/C=C(/C1)\\C)CC=C)O)C)/C(=C/[C@@H]4CC[C@H]([C@@H](C4)OC)O)/C)O)C)OC)OC",
+    "title": "Tacrolimus"
+  },
+  "DTXSID5046439": {
+    "cid": 5281081,
+    "inchikey": "JRURYQJSLYLRLN-BJMVGYQFSA-N",
+    "ok": true,
+    "query": "DTXSID5046439",
+    "smiles": "CCN(CC)C(=O)/C(=C/C1=CC(=C(C(=C1)O)O)[N+](=O)[O-])/C#N",
+    "title": "Entacapone"
+  },
+  "DTXSID5057670": {
+    "cid": 3052762,
+    "inchikey": "ZPMNHBXQOOVQJL-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID5057670",
+    "smiles": "COCCCN1CCC(CC1)NC(=O)C2=CC(=C(C3=C2OCC3)N)Cl",
+    "title": "Prucalopride"
+  },
+  "DTXSID50648017": {
+    "cid": 5289419,
+    "inchikey": "QNUKRWAIZMBVCU-WCIBSUBMSA-N",
+    "ok": true,
+    "query": "DTXSID50648017",
+    "smiles": "COC1=CC\\2=C(C=C1)NC(=O)/C2=C\\C3=CN=CN3",
+    "title": "SU 9516"
+  },
+  "DTXSID50904761": {
+    "cid": 135413539,
+    "inchikey": "CPDDZSSEAVLMRY-FEQFWAPWSA-N",
+    "ok": true,
+    "query": "DTXSID50904761",
+    "smiles": "CCCCCN=C(N)N/N=C/C1=CNC2=C1C=C(C=C2)OC.C(=C\\C(=O)O)\\C(=O)O",
+    "title": "Tegaserod Maleate"
+  },
+  "DTXSID60157286": {
+    "cid": 60809,
+    "inchikey": "JOLJIIDDOBNFHW-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID60157286",
+    "smiles": "CCCCCCOC1=NSN=C1C2=CCCN(C2)C",
+    "title": "Xanomeline"
+  },
+  "DTXSID60220464": {
+    "cid": 11226090,
+    "inchikey": "QLYKJCMUNUWAGO-GAJHUEQPSA-N",
+    "ok": true,
+    "query": "DTXSID60220464",
+    "smiles": "C[C@@H]([C@@H](CC1=CC=C(C=C1)Cl)C2=CC=CC(=C2)C#N)NC(=O)C(C)(C)OC3=NC=C(C=C3)C(F)(F)F",
+    "title": "Taranabant"
+  },
+  "DTXSID6022844": {
+    "cid": 2801,
+    "inchikey": "GDLIGKIOYRNHDA-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID6022844",
+    "smiles": "CN(C)CCCN1C2=CC=CC=C2CCC3=C1C=C(C=C3)Cl",
+    "title": "Clomipramine"
+  },
+  "DTXSID60239430": {
+    "cid": 16041424,
+    "inchikey": "BLQYVHBZHAISJM-CMDGGOBGSA-N",
+    "ok": true,
+    "query": "DTXSID60239430",
+    "smiles": "CC1=CC(=NN1)NC2=CC(=NC(=N2)/C=C/C3=CC=CC=C3)N4CCN(CC4)C",
+    "title": "Enmd-2076"
+  },
+  "DTXSID60239551": {
+    "cid": 16725726,
+    "inchikey": "KGPGFQWBCSZGEL-ZDUSSCGKSA-N",
+    "ok": true,
+    "query": "DTXSID60239551",
+    "smiles": "CCN1C2=C(C(=NC=C2OC[C@H]3CCCNC3)C#CC(C)(C)O)N=C1C4=NON=C4N",
+    "title": "Gsk 690693"
+  },
+  "DTXSID6025438": {
+    "cid": 3657,
+    "inchikey": "VSNHCAURESNICA-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID6025438",
+    "smiles": "C(=O)(N)NO",
+    "title": "Hydroxyurea"
+  },
+  "DTXSID6026294": {
+    "cid": 5280795,
+    "inchikey": "QYSXJUFSXHHAJI-YRZJJWOYSA-N",
+    "ok": true,
+    "query": "DTXSID6026294",
+    "smiles": "C[C@H](CCCC(C)C)[C@H]1CC[C@@H]\\2[C@@]1(CCC/C2=C\\C=C/3\\C[C@H](CCC3=C)O)C",
+    "title": "Vitamin D3"
+  },
+  "DTXSID60359965": {
+    "cid": 1048845,
+    "inchikey": "FSPQCTGGIANIJZ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID60359965",
+    "smiles": "COC1=C(C=C(C=C1)C(=O)NC2=C(C3=C(S2)CCCC3)C(=O)N)OC",
+    "title": "Flt-3 inhibitor"
+  },
+  "DTXSID60369423": {
+    "cid": 135418940,
+    "inchikey": "KLGQSVMIPOVQAX-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID60369423",
+    "smiles": "C1CSCC2=C1N=C(NC2=O)C3=CC=C(C=C3)C(F)(F)F",
+    "title": "Xav-939"
+  },
+  "DTXSID6040743": {
+    "cid": 5289501,
+    "inchikey": "FOIVPCKZDPCJJY-JQIJEIRASA-N",
+    "ok": true,
+    "query": "DTXSID6040743",
+    "smiles": "C/C(=C\\C1=CC=C(C=C1)C(=O)O)/C2=CC3=C(C=C2)C(CCC3(C)C)(C)C",
+    "title": "Arotinoid acid"
+  },
+  "DTXSID6043709": {
+    "cid": 442972,
+    "inchikey": "QASFUMOKHFSJGL-LAFRSMQTSA-N",
+    "ok": true,
+    "query": "DTXSID6043709",
+    "smiles": "C[C@H]1C[C@@H]2[C@H]([C@H]([C@]3(O2)CC[C@H]4[C@@H]5CC=C6C[C@H](CC[C@@]6([C@H]5CC4=C3C)C)O)C)NC1",
+    "title": "Cyclopamine"
+  },
+  "DTXSID60438042": {
+    "cid": 10316032,
+    "inchikey": "BERLXWPRSBJFHO-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID60438042",
+    "smiles": "C1=CC(=C(C=C1Cl)C2=NC3=NC=CN=C3C(=N2)NC4=CC=NC=C4)F",
+    "title": "SD-208"
+  },
+  "DTXSID6045537": {
+    "cid": 441080,
+    "inchikey": "CJDRUOGAGYHKKD-HEFSZTOGSA-N",
+    "ok": true,
+    "query": "DTXSID6045537",
+    "smiles": "CC[C@H]1[C@@H]2C[C@H]3[C@H]4[C@@]5(C[C@@H](C2[C@H]5O)N3[C@@H]1O)C6=CC=CC=C6N4C",
+    "title": "Ajmaline"
+  },
+  "DTXSID60457819": {
+    "cid": 11179267,
+    "inchikey": "AXJQVVLKUYCICH-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID60457819",
+    "smiles": "CN=C(NS(=O)(=O)C1=CC=C(C=C1)Cl)N2CC(C(=N2)C3=CC=C(C=C3)Cl)C4=CC=CC=C4",
+    "title": "Slv319"
+  },
+  "DTXSID6047363": {
+    "cid": 5311271,
+    "inchikey": "HXTGXYRHXAGCFP-OAQYLSRUSA-N",
+    "ok": true,
+    "query": "DTXSID6047363",
+    "smiles": "COC1=CC=CC(=C1OC)[C@@H](C2CCN(CC2)CCC3=CC=C(C=C3)F)O",
+    "title": "(+)-alpha-(2,3-Dimethoxyphenyl)-1-(2-(4-fluorophenyl)ethyl)-4-piperidinemethanol"
+  },
+  "DTXSID60929485": {
+    "cid": 60837,
+    "inchikey": "KLEAIHJJLUAXIQ-JDRGBKBRSA-N",
+    "ok": true,
+    "query": "DTXSID60929485",
+    "smiles": "CCC1=C2CN3C(=CC4=C(C3=O)COC(=O)[C@@]4(CC)O)C2=NC5=C1C=C(C=C5)OC(=O)N6CCC(CC6)N7CCCCC7.O.O.O.Cl",
+    "title": "Camptosar"
+  },
+  "DTXSID701010192": {
+    "cid": 27934,
+    "inchikey": "UUEYCHLWAOBOHG-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID701010192",
+    "smiles": "C1=CC=C2C(=C1)C(=CN2)CCC3=CC=NC=C3",
+    "title": "3-(2-(4-Pyridyl)ethyl)indole"
+  },
+  "DTXSID70203046": {
+    "cid": 1383884,
+    "inchikey": "ROFVXGGUISEHAM-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID70203046",
+    "smiles": "C1CCC(CC1)NC(=O)OC2=CC=CC(=C2)C3=CC(=CC=C3)C(=O)N",
+    "title": "Cyclohexyl carbamic acid 3'-carbamoylbiphenyl-3-yl ester"
+  },
+  "DTXSID70207342": {
+    "cid": 22049997,
+    "inchikey": "KCAJXIDMCNPGHZ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID70207342",
+    "smiles": "CC1=C(C=C(C=C1)C(=O)NC)N2C(=CC(=C(C2=O)Br)OCC3=C(C=C(C=C3)F)F)C",
+    "title": "PH 797804"
+  },
+  "DTXSID7022382": {
+    "cid": 667476,
+    "inchikey": "NFDFQCUYFHCNBW-SCGPFSFSSA-N",
+    "ok": true,
+    "query": "DTXSID7022382",
+    "smiles": "C/C=C(/C(=C/C)/C1=CC=C(C=C1)O)\\C2=CC=C(C=C2)O",
+    "title": "Dienestrol"
+  },
+  "DTXSID7023354": {
+    "cid": 4440,
+    "inchikey": "AMKVXSZCKVJAGH-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID7023354",
+    "smiles": "CNS(=O)(=O)CCC1=CC2=C(C=C1)NC=C2C3CCN(CC3)C",
+    "title": "Naratriptan"
+  },
+  "DTXSID70237088": {
+    "cid": 11595431,
+    "inchikey": "DGENZVKCTGIDRZ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID70237088",
+    "smiles": "C1=CC=C(C=C1)OC2=CC=CC(=C2)CNC3=CC=C(C=C3)CCC(=O)O",
+    "title": "GW-9508"
+  },
+  "DTXSID7037131": {
+    "cid": 77999,
+    "inchikey": "YASAKCUCGLMORW-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID7037131",
+    "smiles": "CN(CCOC1=CC=C(C=C1)CC2C(=O)NC(=O)S2)C3=CC=CC=N3",
+    "title": "Rosiglitazone"
+  },
+  "DTXSID7040603": {
+    "cid": 159603,
+    "inchikey": "BXNMTOQRYBFHNZ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID7040603",
+    "smiles": "CCOCC1=NC2=C(N1CC(C)(C)O)C3=CC=CC=C3N=C2N",
+    "title": "Resiquimod"
+  },
+  "DTXSID7041047": {
+    "cid": 57469,
+    "inchikey": "DOUYETYNHWVLEO-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID7041047",
+    "smiles": "CC(C)CN1C=NC2=C1C3=CC=CC=C3N=C2N",
+    "title": "Imiquimod"
+  },
+  "DTXSID7041120": {
+    "cid": 5169,
+    "inchikey": "QHKYPYXTTXKZST-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID7041120",
+    "smiles": "C1=CC(=CC=C1C2=NC(=C(N2)C3=CC=NC=C3)C4=CC=C(C=C4)F)O",
+    "title": "Sb-202190"
+  },
+  "DTXSID7045029": {
+    "cid": 4011,
+    "inchikey": "QSLMDECMDJKHMQ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID7045029",
+    "smiles": "CNCCCC12CCC(C3=CC=CC=C31)C4=CC=CC=C24",
+    "title": "Maprotiline"
+  },
+  "DTXSID7046465": {
+    "cid": 68873,
+    "inchikey": "METQSPRSQINEEU-HXCATZOESA-N",
+    "ok": true,
+    "query": "DTXSID7046465",
+    "smiles": "C[C@]12CCC(=O)C=C1[C@@H]3C[C@@H]3[C@@H]4[C@@H]2CC[C@]5([C@H]4[C@@H]6C[C@@H]6[C@@]57CCC(=O)O7)C",
+    "title": "Drospirenone"
+  },
+  "DTXSID7047776": {
+    "cid": 9570076,
+    "inchikey": "SARMGXPVOFNNNG-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID7047776",
+    "smiles": "CC(C)N=C(N)/N=C(\\N)/NC1=CC=C(C=C1)Cl.Cl",
+    "title": "Proguanil Hydrochloride"
+  },
+  "DTXSID7049059": {
+    "cid": 115237,
+    "inchikey": "PMXMIIMHBWHSKN-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID7049059",
+    "smiles": "CC1=C(C(=O)N2CCCC(C2=N1)O)CCN3CCC(CC3)C4=NOC5=C4C=CC(=C5)F",
+    "title": "Paliperidone"
+  },
+  "DTXSID80153427": {
+    "cid": 45139106,
+    "inchikey": "FYJROXRIVQPKRY-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID80153427",
+    "smiles": "CS(=O)(=O)O.C1CCC(C1)(C#N)C2=CC=C(C=C2)NC(=O)C3=C(N=CC=C3)NCC4=CC=NC=C4",
+    "title": "Rivoceranib Mesylate"
+  },
+  "DTXSID80167706": {
+    "cid": 155922,
+    "inchikey": "OPWQYOUZRHDKBR-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID80167706",
+    "smiles": "CCC1=C(C2=C(N1CC3=CC=CC=C3)C=CC(=C2)OCCCP(=O)(O)O)CC(=O)N",
+    "title": "LY311727"
+  },
+  "DTXSID80183143": {
+    "cid": 156413,
+    "inchikey": "JZZFDCXSFTVOJY-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID80183143",
+    "smiles": "C=CC(=O)NC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC(=C(C=C3)F)Cl)OCCCN4CCOCC4.Cl.Cl",
+    "title": "Canertinib Dihydrochloride"
+  },
+  "DTXSID8022612": {
+    "cid": 657201,
+    "inchikey": "QSFKGMJOKUZAJM-JXMYBXCISA-M",
+    "ok": true,
+    "query": "DTXSID8022612",
+    "smiles": "CCCC(CCC)C(=O)OC1C[C@H]2CC[C@@H](C1)[N+]2(C)C.[Br-]",
+    "title": "Anisotropine methylbromide"
+  },
+  "DTXSID8022828": {
+    "cid": 20279,
+    "inchikey": "PTOAARAWEBMLNO-KVQBGUIXSA-N",
+    "ok": true,
+    "query": "DTXSID8022828",
+    "smiles": "C1[C@@H]([C@H](O[C@H]1N2C=NC3=C(N=C(N=C32)Cl)N)CO)O",
+    "title": "Cladribine"
+  },
+  "DTXSID8023054": {
+    "cid": 3356,
+    "inchikey": "DJBNUMBKLMJRSA-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8023054",
+    "smiles": "C1CCNC(C1)CNC(=O)C2=C(C=CC(=C2)OCC(F)(F)F)OCC(F)(F)F",
+    "title": "Flecainide"
+  },
+  "DTXSID8023262": {
+    "cid": 4066,
+    "inchikey": "HOKDBMAJZXIPGC-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8023262",
+    "smiles": "C1CN2CCC1C(C2)CN3C4=CC=CC=C4SC5=CC=CC=C53",
+    "title": "Mequitazine"
+  },
+  "DTXSID8023638": {
+    "cid": 452548,
+    "inchikey": "NRUKOCRGYNPUPR-QBPJDGROSA-N",
+    "ok": true,
+    "query": "DTXSID8023638",
+    "smiles": "COC1=CC(=CC(=C1O)OC)[C@H]2[C@@H]3[C@H](COC3=O)[C@@H](C4=CC5=C(C=C24)OCO5)O[C@H]6[C@@H]([C@H]([C@H]7[C@H](O6)CO[C@H](O7)C8=CC=CS8)O)O",
+    "title": "Teniposide"
+  },
+  "DTXSID8030423": {
+    "cid": 2361,
+    "inchikey": "OUGIDAPQYNCXRA-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8030423",
+    "smiles": "C1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=CC4=CC=CC=C43",
+    "title": "Beta-Naphthoflavone"
+  },
+  "DTXSID8033562": {
+    "cid": 91649,
+    "inchikey": "YPQLFJODEKMJEF-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8033562",
+    "smiles": "CC(C)(C(=O)NC1=CC(=C(C=C1)[N+](=O)[O-])C(F)(F)F)O",
+    "title": "Hydroxyflutamide"
+  },
+  "DTXSID8036732": {
+    "cid": 5350,
+    "inchikey": "SUVMJBTUFCVSAD-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8036732",
+    "smiles": "CS(=O)CCCCN=C=S",
+    "title": "Sulforaphane"
+  },
+  "DTXSID8044545": {
+    "cid": 54685925,
+    "inchikey": "WTJXVDPDEQKTCV-VQAITOIOSA-N",
+    "ok": true,
+    "query": "DTXSID8044545",
+    "smiles": "CN(C)[C@H]1[C@@H]2C[C@@H]3CC4=C(C=CC(=C4C(=C3C(=O)[C@@]2(C(=C(C1=O)C(=O)N)O)O)O)O)N(C)C.Cl",
+    "title": "Minocycline hydrochloride"
+  },
+  "DTXSID8047397": {
+    "cid": 62923,
+    "inchikey": "QYRYFNHXARDNFZ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8047397",
+    "smiles": "CN(C)CC(C1=CC=C(C=C1)OC)C2(CCCCC2)O.Cl",
+    "title": "Venlafaxine Hydrochloride"
+  },
+  "DTXSID8048947": {
+    "cid": 3038522,
+    "inchikey": "UXXQOJXBIDBUAC-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8048947",
+    "smiles": "CC(C)OC1=CC=C(C=C1)NC(=O)N2CCN(CC2)C3=NC=NC4=CC(=C(C=C43)OC)OCCCN5CCCCC5",
+    "title": "Tandutinib"
+  },
+  "DTXSID8057641": {
+    "cid": 119369,
+    "inchikey": "WRNXUQJJCIZICJ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8057641",
+    "smiles": "CC1=CC=CC=C1C(=O)NC2=CC=C(C=C2)C(=O)N3CCCC(C4=CC=CC=C43)N(C)C",
+    "title": "Mozavaptan"
+  },
+  "DTXSID8075417": {
+    "cid": 3845,
+    "inchikey": "HCZHHEIFKROPDY-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID8075417",
+    "smiles": "C1=CC=C2C(=C1)C(=O)C=C(N2)C(=O)O",
+    "title": "Kynurenic Acid"
+  },
+  "DTXSID901024410": {
+    "err": "HTTP Error 404: PUGREST.NotFound",
+    "ok": false,
+    "query": "DTXSID901024410"
+  },
+  "DTXSID90182349": {
+    "cid": 176158,
+    "inchikey": "JCSGFHVFHSKIJH-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID90182349",
+    "smiles": "CN1C=C(C2=CC=CC=C21)C3=C(C(=O)NC3=O)C4=C(C=C(C=C4)Cl)Cl",
+    "title": "SB 216763"
+  },
+  "DTXSID90188922": {
+    "cid": 1645,
+    "inchikey": "GSCPDZHWVNUUFI-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID90188922",
+    "smiles": "C1=CC(=CC(=C1)N)C(=O)N",
+    "title": "3-Aminobenzamide"
+  },
+  "DTXSID9020110": {
+    "cid": 2247,
+    "inchikey": "GXDALQBWZGODGZ-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID9020110",
+    "smiles": "COC1=CC=C(C=C1)CCN2CCC(CC2)NC3=NC4=CC=CC=C4N3CC5=CC=C(C=C5)F",
+    "title": "Astemizole"
+  },
+  "DTXSID9020241": {
+    "cid": 1548943,
+    "inchikey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+    "ok": true,
+    "query": "DTXSID9020241",
+    "smiles": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+    "title": "Capsaicin"
+  },
+  "DTXSID9021217": {
+    "cid": 4993,
+    "inchikey": "WKSAUQYGYAYLPV-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID9021217",
+    "smiles": "CCC1=C(C(=NC(=N1)N)N)C2=CC=C(C=C2)Cl",
+    "title": "Pyrimethamine"
+  },
+  "DTXSID90216178": {
+    "cid": 16007367,
+    "inchikey": "YUTIXVXZQIQWGY-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID90216178",
+    "smiles": "CC(=O)NC1=NC2=C(C=CC=C2S1)OC3=NC=NC(=C3)C4=CC=C(C=C4)C(F)(F)F",
+    "title": "Amg-517"
+  },
+  "DTXSID9023201": {
+    "cid": 3899,
+    "inchikey": "VHOGYURTWQBHIL-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID9023201",
+    "smiles": "CC1=C(C=NO1)C(=O)NC2=CC=C(C=C2)C(F)(F)F",
+    "title": "Leflunomide"
+  },
+  "DTXSID9023380": {
+    "cid": 6230,
+    "inchikey": "VIKNJXKGJWUCNN-XGXHKTLJSA-N",
+    "ok": true,
+    "query": "DTXSID9023380",
+    "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=CC(=O)CC[C@H]34",
+    "title": "Norethindrone"
+  },
+  "DTXSID9023542": {
+    "cid": 4992,
+    "inchikey": "YECBIJXISLIIDS-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID9023542",
+    "smiles": "CN(C)CCN(CC1=CC=C(C=C1)OC)C2=CC=CC=N2",
+    "title": "Pyrilamine"
+  },
+  "DTXSID9023621": {
+    "cid": 5345,
+    "inchikey": "OHTXTCNTQJFRIG-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID9023621",
+    "smiles": "C1=CC(=C(C=C1C2(C3=C(C(=C(C(=C3Br)Br)Br)Br)C(=O)O2)C4=CC(=C(C=C4)O)S(=O)(=O)O)S(=O)(=O)O)O",
+    "title": "3,3'-(Tetrabromophthalidylidene)bis(6-hydroxybenzenesulfonic acid)"
+  },
+  "DTXSID90239483": {
+    "cid": 16722836,
+    "inchikey": "JOOXLOJCABQBSG-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID90239483",
+    "smiles": "CC1=CN=C(N=C1NC2=CC(=CC=C2)S(=O)(=O)NC(C)(C)C)NC3=CC=C(C=C3)OCCN4CCCC4",
+    "title": "Fedratinib"
+  },
+  "DTXSID9036515": {
+    "cid": 5995,
+    "inchikey": "PDMMFKSKQVNJMI-BLQWBTBKSA-N",
+    "ok": true,
+    "query": "DTXSID9036515",
+    "smiles": "CCC(=O)O[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CCC4=CC(=O)CC[C@]34C)C",
+    "title": "Testosterone Propionate"
+  },
+  "DTXSID9042594": {
+    "cid": 5074,
+    "inchikey": "JUQLTPCYUFPYKE-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID9042594",
+    "smiles": "CC1=C(C(=O)N2C=CSC2=N1)CCN3CCC(=C(C4=CC=C(C=C4)F)C5=CC=C(C=C5)F)CC3",
+    "title": "Ritanserin"
+  },
+  "DTXSID90432997": {
+    "cid": 9929425,
+    "inchikey": "ROGUAPYLUCHQGK-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID90432997",
+    "smiles": "CC(C)(C)C1=CC=C(C=C1)NC(=O)N2CCN(CC2)C3=C(C=CC=N3)Cl",
+    "title": "N-(4-tert-Butylphenyl)-4-(3-chloropyridin-2-yl)tetrahydropyrazine-1(2H)-carboxamide"
+  },
+  "DTXSID9046443": {
+    "cid": 60834,
+    "inchikey": "BFFSMCNJSOPUAY-LMOVPXPDSA-N",
+    "ok": true,
+    "query": "DTXSID9046443",
+    "smiles": "CNCC[C@@H](C1=CC=CS1)OC2=CC=CC3=CC=CC=C32.Cl",
+    "title": "Duloxetine Hydrochloride"
+  },
+  "DTXSID9048984": {
+    "cid": 8546,
+    "inchikey": "WLJNZVDCPSBLRP-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID9048984",
+    "smiles": "C1=CC=C2C(=C1)C=C(C(=C2CC3=C(C(=CC4=CC=CC=C43)C(=O)O)O)O)C(=O)O",
+    "title": "Pamoic Acid"
+  },
+  "DTXSID90883627": {
+    "cid": 5484462,
+    "inchikey": "GMYRVMSXMHEDTL-UHFFFAOYSA-M",
+    "ok": true,
+    "query": "DTXSID90883627",
+    "smiles": "CCN1/C(=C/C2=[N+](C3=CC=CC=C3C=C2)CC)/C=CC4=CC=CC=C41.[I-]",
+    "title": "1,1'-Diethyl-2,2'-cyanine iodide"
+  },
+  "DTXSID90904689": {
+    "cid": 138395107,
+    "inchikey": "WUFYGKJAKWXOAT-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID90904689",
+    "smiles": "CC1=CC=C(C=C1)S(=O)(=O)O.CC1=CC=C(C=C1)S(=O)(=O)O.CC1=CC=C(C=C1)S(=O)(=O)O.CC1=CC=C(C=C1)S(=O)(=O)O.CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl.O",
+    "title": "4-Methylbenzene-1-sulfonic acid--N-{3-chloro-4-[(3-fluorophenyl)methoxy]phenyl}-6-[5-({[2-(methanesulfonyl)ethyl]amino}methyl)furan-2-yl]quinazolin-4-amine--water (4/1/1)"
+  },
+  "DTXSID90978825": {
+    "cid": 10026128,
+    "inchikey": "INASOKQDNHHMRE-UHFFFAOYSA-N",
+    "ok": true,
+    "query": "DTXSID90978825",
+    "smiles": "CC(C)OC(=O)C1=CN(CC(C2=C1NC3=CC=CC=C32)(C)C)C(=O)C4=CC(=C(C=C4)F)F",
+    "title": "Turofexorate Isopropyl"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "protocol": "Path_A2_v2_Robust_DMSO_Median_and_MODZ_LINCS2020_Level3",
+  "pairing_upgrades": {
+    "strict_24h_ctl_vehicle": true,
+    "fallback_non24h_ctl_plates": 1,
+    "dmso_outlier_rejection_med_r_lt": 0.85,
+    "dmso_wells_rejected": 3882,
+    "dmso_plates_cleaned": 996,
+    "dmso_aggregator": "gene_wise_median",
+    "replicate_aggregator": "MODZ_clipped_0.01_on_978_LM_for_Kge3",
+    "within_plate_deltaX_first": true
+  },
+  "clean_total_rows": 448938,
+  "nonkidney": {
+    "rows": 406515,
+    "unique_cells": 158,
+    "unique_drugs_ik14": 10628,
+    "unique_canonical_smiles": 18112,
+    "n_modz_kge3": 197084,
+    "X0_l3_978_min_max_mean": [
+      -0.0001,
+      15.003,
+      8.3592
+    ],
+    "deltaX_978_min_max_std": [
+      -13.8344,
+      14.8699,
+      0.6175
+    ],
+    "qc_replicate_corr_ge_0.2_frac": 0.2854,
+    "emp_modz_cc_q75_ge_0.2_frac": 0.1117
+  },
+  "kidney": {
+    "rows": 42423,
+    "unique_cells": 7,
+    "unique_drugs_ik14": 4241,
+    "unique_canonical_smiles": 4515,
+    "n_modz_kge3": 21098,
+    "X0_l3_978_min_max_mean": [
+      0.3952,
+      15.0017,
+      8.3679
+    ],
+    "deltaX_978_min_max_std": [
+      -11.083,
+      11.1434,
+      0.5814
+    ],
+    "qc_replicate_corr_ge_0.2_frac": 0.2712,
+    "emp_modz_cc_q75_ge_0.2_frac": 0.0906
+  },
+  "elapsed_sec": 872.0
+}

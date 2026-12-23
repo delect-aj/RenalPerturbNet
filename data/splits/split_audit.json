@@ -1,0 +1,24 @@
+{
+  "split_strategy": "unseen_cell_type_exact_200_matched_drugs_10uM_24h",
+  "nonkidney_total": 406515,
+  "nonkidney_train": 363369,
+  "nonkidney_val": 10406,
+  "nonkidney_train_cells": 147,
+  "nonkidney_val_cells": 10,
+  "held_cancer_cell": "A549",
+  "kidney_cell_1": "HA1E",
+  "kidney_cell_2": "HEK293",
+  "matched_shared_pool_size": 1251,
+  "matched_test_drugs_per_cell": 200,
+  "hptec_shared_pool_size_at_10uM_24h": 26,
+  "panel_drugs": 50,
+  "leakage_checks": {
+    "kidney_cells_in_nonkidney": 0,
+    "a549_in_train_or_val": 0,
+    "ha1e_in_train_or_val": 0,
+    "hek293_in_train_or_val": 0,
+    "train_val_cell_overlap": 0,
+    "identical_200_drug_order": true
+  },
+  "elapsed_sec": 4.07
+}

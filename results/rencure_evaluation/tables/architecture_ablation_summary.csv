@@ -1,0 +1,6 @@
+ablation_group,variant,params,stage1_val_mse,stage1_val_r2,stage1_5cohort_all978_r,stage1_5cohort_top100_r,stage2_alltest_all972_r,stage2_alltest_top100_r,stage2_alltest_sign_acc,stage2_alltest_r2,stage2_active_all972_r,stage2_novel_all972_r,decision
+Cell_Encoder_Seed42,full_3cell (X0+P0+GTEx),3301533,0.3131,0.1470,0.3136,0.5861,0.4028,0.5689,0.7804,0.1503,0.5170,0.3991,Retained (Mainline)
+Cell_Encoder_Seed42,no_p0 (X0+GTEx),2575101,0.3112,0.1523,0.3139,0.5982,0.3758,0.5377,0.7668,0.1363,0.4916,0.3781,Rejected (-0.0270 Stage2 r)
+Cell_Encoder_Seed42,x0_only (Basal X0 only),2427389,0.3123,0.1493,0.3119,0.5911,0.3166,0.4773,0.7251,0.0989,0.4194,0.3415,Rejected (-0.0862 Stage2 r)
+Ensemble_Comparison,Single Model (seed=42),3301533,0.3131,0.1470,0.3136,0.5861,0.4028,0.5689,0.7804,0.1503,0.5170,0.3991,Baseline
+Ensemble_Comparison,5-Model Ensemble (seeds 42-46),3301533,0.3125,0.1486,0.3206,0.5964,0.4169,0.5867,0.7871,0.1550,0.5173,0.4197,Retained (+0.0206 Novel Drugs r)

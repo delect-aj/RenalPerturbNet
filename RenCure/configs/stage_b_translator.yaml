@@ -1,0 +1,27 @@
+# Stage B (Option A): Pretrained Geneformer-V2-104M + LoRA Translator (978 -> 2,113)
+paths:
+  upstream_root: /home/dongbiao/RenalPerturbNet
+  rencure_root: /home/dongbiao/RenalPerturbNet/RenCure
+  geneformer_dir: /home/dongbiao/RenalPerturbNet/RenCure/cache/geneformer_v2_104m
+
+model:
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules: [query, key, value, dense]
+  hidden_dim: 768
+  head_hidden_dim: 256
+  dtype: bfloat16
+  gradient_checkpointing: true
+  n_heldout_blind_genes: 180
+
+training:
+  seeds: [42, 43, 44, 45, 46]
+  lr_lora: 2.0e-4
+  lr_full_ft: 3.0e-5
+  weight_decay: 1.0e-2
+  batch_size: 16
+  grad_accum: 4
+  epochs: 6
+  tf_probs_by_epoch: [0.85, 0.75, 0.65, 0.45, 0.30, 0.25]
+  input_noise_std: 0.05

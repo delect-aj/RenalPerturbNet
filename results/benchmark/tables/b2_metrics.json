@@ -1,0 +1,83 @@
+{
+  "model": "B2_Ridge_Linear",
+  "elapsed_sec": 35.9,
+  "best_alpha": 100000.0,
+  "cancer_overall": [
+    {
+      "group": "overall",
+      "n_total": 200,
+      "n_valid": 200,
+      "pearson_all978_mean": 0.30663837860011794,
+      "pearson_all978_std": 0.17084119950515406,
+      "pearson_all978_median": 0.3052168063709194,
+      "pearson_top100_deg_mean": 0.583419505621302,
+      "pearson_top100_deg_std": 0.19607426251543386,
+      "pearson_top100_deg_median": 0.6136775279347265,
+      "sign_acc_top100_mean": 0.7466999999999999,
+      "sign_acc_top100_std": 0.12379310832328957,
+      "sign_acc_top100_median": 0.75,
+      "pearson_progeny14_mean": 0.3244374652292406,
+      "pearson_progeny14_std": 0.36195732970568145,
+      "pearson_progeny14_median": 0.33818252673487414
+    }
+  ],
+  "immort_overall": [
+    {
+      "group": "overall",
+      "n_total": 200,
+      "n_valid": 200,
+      "pearson_all978_mean": 0.3140308286375134,
+      "pearson_all978_std": 0.12464371368944653,
+      "pearson_all978_median": 0.30787244294066707,
+      "pearson_top100_deg_mean": 0.5956217474330443,
+      "pearson_top100_deg_std": 0.12770721024743908,
+      "pearson_top100_deg_median": 0.6003545638260886,
+      "sign_acc_top100_mean": 0.76425,
+      "sign_acc_top100_std": 0.11713256459431858,
+      "sign_acc_top100_median": 0.77,
+      "pearson_progeny14_mean": 0.3715906045648473,
+      "pearson_progeny14_std": 0.2956732666170457,
+      "pearson_progeny14_median": 0.42232088796814465
+    }
+  ],
+  "primary_overall": [
+    {
+      "group": "overall",
+      "n_total": 200,
+      "n_valid": 200,
+      "pearson_all978_mean": 0.24969979135244025,
+      "pearson_all978_std": 0.15047534773946766,
+      "pearson_all978_median": 0.2612133526016819,
+      "pearson_top100_deg_mean": 0.4985229505418669,
+      "pearson_top100_deg_std": 0.22545257950598038,
+      "pearson_top100_deg_median": 0.5546377257681063,
+      "sign_acc_top100_mean": 0.69745,
+      "sign_acc_top100_std": 0.12004185827740867,
+      "sign_acc_top100_median": 0.71,
+      "pearson_progeny14_mean": 0.19007535484295765,
+      "pearson_progeny14_std": 0.3485337504571784,
+      "pearson_progeny14_median": 0.2126609417194874
+    }
+  ],
+  "cell_specificity": {
+    "r_HPTEC_vs_HA1E": 0.7517265985075415,
+    "n_HPTEC_vs_HA1E": 50,
+    "r_HPTEC_vs_A549": 0.7852237220974527,
+    "n_HPTEC_vs_A549": 50,
+    "r_HA1E_vs_A549": 0.7539706591719476,
+    "n_HA1E_vs_A549": 50,
+    "mean_cross_cell_r": 0.7636403265923138
+  },
+  "gene_coverage": {
+    "n_core_total": 2113,
+    "n_landmark_total": 978,
+    "n_landmark_covered": 978,
+    "pct_landmark_covered": 100.0,
+    "n_kidney_genes_total": 1223,
+    "n_kidney_genes_covered": 88,
+    "pct_kidney_genes_covered": 7.2,
+    "n_unmeasured_kidney_total": 1135,
+    "n_unmeasured_kidney_covered": 0,
+    "pct_unmeasured_kidney_covered": 0.0
+  }
+}

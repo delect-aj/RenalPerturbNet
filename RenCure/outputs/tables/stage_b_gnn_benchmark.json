@@ -1,0 +1,198 @@
+{
+  "GeneExpressionGNN_Scratch": {
+    "best_epoch": 62,
+    "best_val_l1": 0.4166,
+    "test": {
+      "bi717": {
+        "n_samples": 421,
+        "n_genes": 717,
+        "sample_pearson_r": 0.9433,
+        "gene_pearson_mean": 0.9349,
+        "gene_pearson_median": 0.9451,
+        "overall_r2": 0.8025,
+        "gene_r2_mean": 0.7605,
+        "gene_r2_median": 0.8845
+      },
+      "inf108": {
+        "n_samples": 421,
+        "n_genes": 108,
+        "sample_pearson_r": 0.8107,
+        "gene_pearson_mean": 0.7772,
+        "gene_pearson_median": 0.8873,
+        "overall_r2": 0.3346,
+        "gene_r2_mean": 0.2028,
+        "gene_r2_median": -0.0043
+      },
+      "sup825": {
+        "n_samples": 421,
+        "n_genes": 825,
+        "sample_pearson_r": 0.9411,
+        "gene_pearson_mean": 0.9224,
+        "gene_pearson_median": 0.9426,
+        "overall_r2": 0.7702,
+        "gene_r2_mean": 0.6875,
+        "gene_r2_median": 0.8773
+      },
+      "unmeasured309": {
+        "n_samples": 421,
+        "n_genes": 309,
+        "sample_pearson_r": 0.9077,
+        "gene_pearson_mean": 0.8681,
+        "gene_pearson_median": 0.9312,
+        "overall_r2": 0.666,
+        "gene_r2_mean": 0.5148,
+        "gene_r2_median": 0.8319
+      },
+      "all1134": {
+        "n_samples": 421,
+        "n_genes": 1134,
+        "sample_pearson_r": 0.938,
+        "gene_pearson_mean": 0.9088,
+        "gene_pearson_median": 0.9404,
+        "overall_r2": 0.7484,
+        "gene_r2_mean": 0.6405,
+        "gene_r2_median": 0.87
+      },
+      "within_tissue": {
+        "bi717": {
+          "n_samples": 372,
+          "n_genes": 717,
+          "sample_pearson_r": 0.5334,
+          "gene_pearson_mean": 0.5809,
+          "gene_pearson_median": 0.635,
+          "overall_r2": 0.3845,
+          "gene_r2_mean": 0.3582,
+          "gene_r2_median": 0.3891
+        },
+        "inf108": {
+          "n_samples": 372,
+          "n_genes": 108,
+          "sample_pearson_r": 0.3553,
+          "gene_pearson_mean": 0.2383,
+          "gene_pearson_median": 0.0022,
+          "overall_r2": 0.1577,
+          "gene_r2_mean": 0.1149,
+          "gene_r2_median": 0.0
+        },
+        "unmeasured309": {
+          "n_samples": 372,
+          "n_genes": 309,
+          "sample_pearson_r": 0.4727,
+          "gene_pearson_mean": 0.4154,
+          "gene_pearson_median": 0.5314,
+          "overall_r2": 0.3093,
+          "gene_r2_mean": 0.2345,
+          "gene_r2_median": 0.2572
+        },
+        "all1134": {
+          "n_samples": 372,
+          "n_genes": 1134,
+          "sample_pearson_r": 0.5137,
+          "gene_pearson_mean": 0.5032,
+          "gene_pearson_median": 0.6025,
+          "overall_r2": 0.3559,
+          "gene_r2_mean": 0.3013,
+          "gene_r2_median": 0.3437
+        }
+      }
+    }
+  },
+  "GeneExpressionGNN_B1B2": {
+    "best_epoch": 38,
+    "best_val_l1": 0.55818,
+    "test": {
+      "bi717": {
+        "n_samples": 421,
+        "n_genes": 717,
+        "sample_pearson_r": 0.8635,
+        "gene_pearson_mean": 0.9434,
+        "gene_pearson_median": 0.9536,
+        "overall_r2": 0.5024,
+        "gene_r2_mean": 0.3269,
+        "gene_r2_median": 0.8965
+      },
+      "inf108": {
+        "n_samples": 421,
+        "n_genes": 108,
+        "sample_pearson_r": 0.7835,
+        "gene_pearson_mean": 0.8246,
+        "gene_pearson_median": 0.8771,
+        "overall_r2": 0.3401,
+        "gene_r2_mean": 0.2791,
+        "gene_r2_median": 0.2335
+      },
+      "sup825": {
+        "n_samples": 421,
+        "n_genes": 825,
+        "sample_pearson_r": 0.8729,
+        "gene_pearson_mean": 0.9314,
+        "gene_pearson_median": 0.9506,
+        "overall_r2": 0.4912,
+        "gene_r2_mean": 0.3206,
+        "gene_r2_median": 0.8877
+      },
+      "unmeasured309": {
+        "n_samples": 421,
+        "n_genes": 309,
+        "sample_pearson_r": 0.8787,
+        "gene_pearson_mean": 0.8945,
+        "gene_pearson_median": 0.9374,
+        "overall_r2": 0.5818,
+        "gene_r2_mean": 0.4182,
+        "gene_r2_median": 0.7928
+      },
+      "all1134": {
+        "n_samples": 421,
+        "n_genes": 1134,
+        "sample_pearson_r": 0.8802,
+        "gene_pearson_mean": 0.9221,
+        "gene_pearson_median": 0.9486,
+        "overall_r2": 0.5101,
+        "gene_r2_mean": 0.3472,
+        "gene_r2_median": 0.878
+      },
+      "within_tissue": {
+        "bi717": {
+          "n_samples": 372,
+          "n_genes": 717,
+          "sample_pearson_r": 0.5798,
+          "gene_pearson_mean": 0.5779,
+          "gene_pearson_median": 0.6777,
+          "overall_r2": 0.4236,
+          "gene_r2_mean": 0.3938,
+          "gene_r2_median": 0.4466
+        },
+        "inf108": {
+          "n_samples": 372,
+          "n_genes": 108,
+          "sample_pearson_r": 0.3742,
+          "gene_pearson_mean": 0.2993,
+          "gene_pearson_median": 0.2267,
+          "overall_r2": 0.2021,
+          "gene_r2_mean": 0.1582,
+          "gene_r2_median": 0.0395
+        },
+        "unmeasured309": {
+          "n_samples": 372,
+          "n_genes": 309,
+          "sample_pearson_r": 0.5166,
+          "gene_pearson_mean": 0.4203,
+          "gene_pearson_median": 0.5501,
+          "overall_r2": 0.344,
+          "gene_r2_mean": 0.2602,
+          "gene_r2_median": 0.257
+        },
+        "all1134": {
+          "n_samples": 372,
+          "n_genes": 1134,
+          "sample_pearson_r": 0.5591,
+          "gene_pearson_mean": 0.5084,
+          "gene_pearson_median": 0.6537,
+          "overall_r2": 0.3945,
+          "gene_r2_mean": 0.335,
+          "gene_r2_median": 0.4081
+        }
+      }
+    }
+  }
+}

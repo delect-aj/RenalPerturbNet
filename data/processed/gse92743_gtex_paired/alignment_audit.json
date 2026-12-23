@@ -1,0 +1,39 @@
+{
+  "n_matched_samples": 2929,
+  "n_official_test": 594,
+  "n_official_holdout": 921,
+  "n_train_notused": 1414,
+  "n_unique_donors": 265,
+  "n_kidney_samples": 5,
+  "gene_coverage": {
+    "landmark": {
+      "total": 978,
+      "in_gse92743": 971,
+      "in_broad_ols": 1,
+      "in_gtex_v8": 978
+    },
+    "best inferred": {
+      "total": 717,
+      "in_gse92743": 717,
+      "in_broad_ols": 717,
+      "in_gtex_v8": 717
+    },
+    "inferred": {
+      "total": 108,
+      "in_gse92743": 108,
+      "in_broad_ols": 108,
+      "in_gtex_v8": 108
+    },
+    "unmeasured": {
+      "total": 310,
+      "in_gse92743": 8,
+      "in_broad_ols": 8,
+      "in_gtex_v8": 309
+    }
+  },
+  "unmatched_in_gtex_v8": [
+    "LINC03157"
+  ],
+  "sanity_broad_ols_holdout_best_inferred_gene_r_gse92743": 0.5484,
+  "sanity_broad_ols_holdout_best_inferred_gene_r_gtex_v8": 0.5227
+}

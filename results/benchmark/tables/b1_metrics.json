@@ -1,0 +1,82 @@
+{
+  "model": "B1_Drug_Mean",
+  "elapsed_sec": 47.41,
+  "cancer_overall": [
+    {
+      "group": "overall",
+      "n_total": 200,
+      "n_valid": 200,
+      "pearson_all978_mean": 0.25064820769609186,
+      "pearson_all978_std": 0.20249625432266136,
+      "pearson_all978_median": 0.22604294690715115,
+      "pearson_top100_deg_mean": 0.43552892549172545,
+      "pearson_top100_deg_std": 0.24609101472057687,
+      "pearson_top100_deg_median": 0.44613085720289125,
+      "sign_acc_top100_mean": 0.70595,
+      "sign_acc_top100_std": 0.1372709512983419,
+      "sign_acc_top100_median": 0.705,
+      "pearson_progeny14_mean": 0.32517835458469974,
+      "pearson_progeny14_std": 0.39056482719818664,
+      "pearson_progeny14_median": 0.36226416381826143
+    }
+  ],
+  "immort_overall": [
+    {
+      "group": "overall",
+      "n_total": 200,
+      "n_valid": 200,
+      "pearson_all978_mean": 0.2607319909272591,
+      "pearson_all978_std": 0.17770059482056222,
+      "pearson_all978_median": 0.23816409684208362,
+      "pearson_top100_deg_mean": 0.453389909314823,
+      "pearson_top100_deg_std": 0.2129520430001766,
+      "pearson_top100_deg_median": 0.48207472342202407,
+      "sign_acc_top100_mean": 0.7134999999999999,
+      "sign_acc_top100_std": 0.12045871287514942,
+      "sign_acc_top100_median": 0.72,
+      "pearson_progeny14_mean": 0.2938040165925968,
+      "pearson_progeny14_std": 0.3222998744518506,
+      "pearson_progeny14_median": 0.3160107255932929
+    }
+  ],
+  "primary_overall": [
+    {
+      "group": "overall",
+      "n_total": 200,
+      "n_valid": 200,
+      "pearson_all978_mean": 0.19094734806263214,
+      "pearson_all978_std": 0.1558807705743963,
+      "pearson_all978_median": 0.1863030469406466,
+      "pearson_top100_deg_mean": 0.37731519367776395,
+      "pearson_top100_deg_std": 0.21171682497548405,
+      "pearson_top100_deg_median": 0.4025310269744331,
+      "sign_acc_top100_mean": 0.6598999999999999,
+      "sign_acc_top100_std": 0.11408358920823436,
+      "sign_acc_top100_median": 0.66,
+      "pearson_progeny14_mean": 0.19901755672706578,
+      "pearson_progeny14_std": 0.34164117199936406,
+      "pearson_progeny14_median": 0.2566159518446516
+    }
+  ],
+  "cell_specificity": {
+    "r_HPTEC_vs_HA1E": 1.0,
+    "n_HPTEC_vs_HA1E": 50,
+    "r_HPTEC_vs_A549": 1.0,
+    "n_HPTEC_vs_A549": 50,
+    "r_HA1E_vs_A549": 1.0,
+    "n_HA1E_vs_A549": 50,
+    "mean_cross_cell_r": 1.0
+  },
+  "gene_coverage": {
+    "n_core_total": 2113,
+    "n_landmark_total": 978,
+    "n_landmark_covered": 978,
+    "pct_landmark_covered": 100.0,
+    "n_kidney_genes_total": 1223,
+    "n_kidney_genes_covered": 88,
+    "pct_kidney_genes_covered": 7.2,
+    "n_unmeasured_kidney_total": 1135,
+    "n_unmeasured_kidney_covered": 0,
+    "pct_unmeasured_kidney_covered": 0.0
+  }
+}

@@ -134,15 +134,25 @@ $PY scripts/summarize_results.py
 
 ## 6. GitHub 仓库数据范围与复现说明
 
-为满足 GitHub 单文件 `100 MB` 限制并聚焦核心复现流程，本仓库包含全部代码、配置、评估脚本、Notebook、统计表、图表、`splits/` 切分索引与 `<100 MB` 的核心预处理数据/缓存，未上传原始大数据及超过 `100 MB` 的中间矩阵与训练权重：
+为满足 GitHub 单文件 `100 MB` 限制并聚焦核心复现流程，本仓库包含全部代码、配置、评估脚本、Notebook、统计表、图表、`splits/` 切分索引、`<100 MB` 的核心预处理数据/缓存，以及外部验证与注释所需的 6 个核心小文件（总计约 `458 MB`）；同时将两个略超 `100 MB` 的 `.npz` 核心文件经 `xz` 压缩后发布于 [GitHub Release (`v1.0-data`)](https://github.com/delect-aj/RenalPerturbNet/releases/tag/v1.0-data)。
 
+- **已包含的 6 个外部验证与药物注释文件（约 `26 MB`）**：
+  - `data/raw/human_kidney_perturb/GSE215254/GSE215254_423_DESEQ.xlsx`（`18.23 MB`：外部 2D/3D 肾小管类器官验证）
+  - `data/raw/annotations/repurposing_drugs.txt`、`repurposing_samples.txt`（Drug Repurposing MOA 注释）
+  - `data/raw/lincs2020_level3/compoundinfo_beta.txt`（`4.42 MB`：LINCS 化合物靶点/MOA 元信息）
+  - `data/raw/human_kidney_perturb/S-RHER312/EUT128_RH3R-data-template-v0.3.xlsx`、`S-RHER313/EUT117_RH3R-data-template-v0.3.xlsx`（RPTEC 实验注释）
+- **GitHub Release (`v1.0-data`) 压缩资产（下载解压即可运行 Stage 2/3/Stage B/推理）**：
+  ```bash
+  curl -L https://github.com/delect-aj/RenalPerturbNet/releases/download/v1.0-data/p0_shared978_cache.npz.xz -o RenCure/cache/p0_shared978_cache.npz.xz
+  curl -L https://github.com/delect-aj/RenalPerturbNet/releases/download/v1.0-data/gtex_v8_full_2113.npz.xz -o data/processed/gse92743_gtex_paired/gtex_v8_full_2113.npz.xz
+  xz -d RenCure/cache/p0_shared978_cache.npz.xz
+  xz -d data/processed/gse92743_gtex_paired/gtex_v8_full_2113.npz.xz
+  ```
 - **已排除的原始与超大文件（本地服务器保留）**：
-  - `data/raw/`（约 `104 GB`：LINCS 2020 Level 3 `.gctx`、GTEx/GSE92743 原始表达谱、RPTEC TempO-Seq 原始计数矩阵与注释库）
+  - `data/raw/` 其余原始大文件（约 `104 GB`：LINCS 2020 Level 3 `.gctx`、GTEx/GSE92743 原始表达谱、RPTEC TempO-Seq 原始计数矩阵）
   - `data/processed/lincs_clean/lincs_*_{X0_l3_978,deltaX_978,deltaX_2113}.npy`（约 `7.0 GB`：LINCS 全量清洗矩阵）
-  - `data/processed/gse92743_gtex_paired/gtex_v8_full_2113.npz`（`111 MB`：全量 GTEx v8 矩阵）
-  - `RenCure/cache/p0_shared978_cache.npz`（`106 MB`：全量 LINCS 通路缓存）
   - `RenCure/outputs/checkpoints/`（约 `1.4 GB`：5-seed 训练权重）及 `exam2_stageA_preds.npz`（`126 MB`）、`results/benchmark/external/UniCure_stage/best_unicure_nonkidney.pt`（`242 MB`）
 - **可直接基于仓库内文件复现的内容**：
-  - **全部图表与评估报告**：`results/benchmark/benchmark_results_analysis.ipynb`、`results/rencure_evaluation/rencure_evaluation.ipynb`、`results/rencure_evaluation/fig3_interpretability.ipynb`、`results/rencure_evaluation/rencure_plots.py`、`results/rencure_evaluation/03_prepare_eval_tables.py` 与 `eval_stage3_e2e_non_ols.py` 可直接读取仓库内的 `tables/`、`predictions/`、`data/processed/human_kidney_perturb/` 与 `data/processed/gse92743_gtex_paired/gse92743_gtex_aligned.npz`。
-  - **RPTEC / Stage B 配对校准与下游微调/评测**：`RenCure/scripts/02b_train_stage_b_pretrain_calib.py`、`04_train_reverse_calibrator.py`、`07_train_stage2_rptec_transfer.py`、`08_eval_stage3_end2end_2112.py`、`11_train_eval_stage2_holdout_benchmark.py`、`12_train_eval_stage3_fair_benchmark.py` 等对应处理数据均已包含。
+  - **全部图表与评估报告**：`results/benchmark/benchmark_results_analysis.ipynb`、`results/rencure_evaluation/rencure_evaluation.ipynb`、`results/rencure_evaluation/fig3_interpretability.ipynb`、`results/rencure_evaluation/rencure_plots.py`、`results/rencure_evaluation/03_prepare_eval_tables.py` 等可直接读取仓库内的 `tables/`、`predictions/` 与核心处理数据。
+  - **RPTEC / Stage B 配对校准与下游微调/评测**：结合上述 Release 解压的两个 `.npz` 文件即可运行 `RenCure/scripts/02b_train_stage_b_pretrain_calib.py`、`04_train_reverse_calibrator.py`、`07_train_stage2_rptec_transfer.py`、`08_eval_stage3_end2end_2112.py`、`09_eval_external_hptec_tubuloid.py`、`12_train_eval_stage3_fair_benchmark.py` 等。
   - **全量 LINCS 从头清洗与预训练**：如需从零重跑 `results/data_alignment/clean_lincs_data.py` 与 `RenCure/scripts/06_train_stage1_full_lincs.py`，需先准备 CMap LINCS 2020 Level 3 与 GTEx v8 原始数据至 `data/raw/`。

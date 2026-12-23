@@ -16,8 +16,29 @@ logs/
 *.pbs
 RenCure/outputs/logs/v2_smoothl1_backup/
 
-# Raw & interim datasets (retained locally on server)
-data/raw/
+# Raw & interim datasets (retained locally on server, except 6 small annotation/validation files)
+data/raw/*
+!data/raw/annotations/
+data/raw/annotations/*
+!data/raw/annotations/repurposing_drugs.txt
+!data/raw/annotations/repurposing_samples.txt
+
+!data/raw/human_kidney_perturb/
+data/raw/human_kidney_perturb/*
+!data/raw/human_kidney_perturb/GSE215254/
+data/raw/human_kidney_perturb/GSE215254/*
+!data/raw/human_kidney_perturb/GSE215254/GSE215254_423_DESEQ.xlsx
+!data/raw/human_kidney_perturb/S-RHER312/
+data/raw/human_kidney_perturb/S-RHER312/*
+!data/raw/human_kidney_perturb/S-RHER312/EUT128_RH3R-data-template-v0.3.xlsx
+!data/raw/human_kidney_perturb/S-RHER313/
+data/raw/human_kidney_perturb/S-RHER313/*
+!data/raw/human_kidney_perturb/S-RHER313/EUT117_RH3R-data-template-v0.3.xlsx
+
+!data/raw/lincs2020_level3/
+data/raw/lincs2020_level3/*
+!data/raw/lincs2020_level3/compoundinfo_beta.txt
+
 data/interim/
 
 # Large processed LINCS & GTEx matrices (> 100 MB; above GitHub limit)

@@ -430,388 +430,20 @@
     "pct_synth_grid_strict_mono_972": 19.35483870967742
   },
   "panel_c_summary": {
-    "gamma_mean_range": [
-      0.9434582591056824,
-      1.0501146554946899
-    ],
-    "mean_abs_gamma_dev": 0.017681585547870412,
-    "mean_r_stage1": 0.12174687549862424,
-    "mean_r_stage2": 0.35407506390131627,
-    "mean_delta_r_transfer": 0.23232818840269204,
-    "top10_gamma_dev_genes": [
-      {
-        "gene_symbol": "PTGS2",
-        "gamma_mean": 0.9434582591056824,
-        "abs_gamma_dev": 0.05654174089431763,
-        "adapter_out_norm": 0.044191376417763106,
-        "delta_r_transfer": 0.21708799987665844,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "USP7",
-        "gamma_mean": 0.944328773021698,
-        "abs_gamma_dev": 0.05567122697830196,
-        "adapter_out_norm": 0.061113932335600044,
-        "delta_r_transfer": -0.08706255618932868,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "BTK",
-        "gamma_mean": 0.9445312142372131,
-        "abs_gamma_dev": 0.05546878576278691,
-        "adapter_out_norm": 0.05452685620967709,
-        "delta_r_transfer": -0.03624870320376372,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "HSPA8",
-        "gamma_mean": 0.945158314704895,
-        "abs_gamma_dev": 0.054841685295105025,
-        "adapter_out_norm": 0.09050136517141792,
-        "delta_r_transfer": -0.05232598416854861,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "STX1A",
-        "gamma_mean": 0.9461983680725098,
-        "abs_gamma_dev": 0.05380163192749021,
-        "adapter_out_norm": 0.06478648436773846,
-        "delta_r_transfer": 0.08652941529522817,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "RNF167",
-        "gamma_mean": 0.947151529788971,
-        "abs_gamma_dev": 0.05284847021102901,
-        "adapter_out_norm": 0.1165090455665325,
-        "delta_r_transfer": 0.10229133551765926,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "NOS3",
-        "gamma_mean": 0.9492812037467957,
-        "abs_gamma_dev": 0.0507187962532043,
-        "adapter_out_norm": 0.03824714115700202,
-        "delta_r_transfer": 0.13067435524672202,
-        "is_renal_panel": false,
-        "is_kpmp_marker": true
-      },
-      {
-        "gene_symbol": "ZFP36",
-        "gamma_mean": 0.9493595242500306,
-        "abs_gamma_dev": 0.05064047574996944,
-        "adapter_out_norm": 0.04159807872462469,
-        "delta_r_transfer": 0.147813214419492,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "CDKN2A",
-        "gamma_mean": 0.9496058225631714,
-        "abs_gamma_dev": 0.05039417743682861,
-        "adapter_out_norm": 0.049074199286838,
-        "delta_r_transfer": 0.3199581649170484,
-        "is_renal_panel": true,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "ICAM3",
-        "gamma_mean": 0.9497637271881103,
-        "abs_gamma_dev": 0.05023627281188969,
-        "adapter_out_norm": 0.036623711261734734,
-        "delta_r_transfer": 0.3882417483481728,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      }
-    ],
-    "top10_adapter_genes": [
-      {
-        "gene_symbol": "DDIT4",
-        "gamma_mean": 1.0051035642623902,
-        "adapter_out_norm": 0.13442149797962408,
-        "delta_r_transfer": 0.14177113271353148,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "PSMG1",
-        "gamma_mean": 0.9955669999122619,
-        "adapter_out_norm": 0.1322900486218186,
-        "delta_r_transfer": 0.14678280935743926,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "HSPA1A",
-        "gamma_mean": 0.9852550387382507,
-        "adapter_out_norm": 0.13095698981672904,
-        "delta_r_transfer": 0.5353257068251831,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "TCEAL4",
-        "gamma_mean": 1.0083163022994994,
-        "adapter_out_norm": 0.12632522976884725,
-        "delta_r_transfer": 0.13531136426795384,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "RBM34",
-        "gamma_mean": 0.9728333115577698,
-        "adapter_out_norm": 0.1240105294110738,
-        "delta_r_transfer": 0.14745703107845895,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "PAF1",
-        "gamma_mean": 0.9999404788017273,
-        "adapter_out_norm": 0.12324818706507759,
-        "delta_r_transfer": 0.6687007998821972,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "PIK3CA",
-        "gamma_mean": 1.0278313636779786,
-        "adapter_out_norm": 0.12165899185788911,
-        "delta_r_transfer": 0.2332023216658427,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "SPP1",
-        "gamma_mean": 0.9648114562034606,
-        "adapter_out_norm": 0.12076905788433434,
-        "delta_r_transfer": 0.7971517094489553,
-        "is_renal_panel": true,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "PIH1D1",
-        "gamma_mean": 1.0316913366317748,
-        "adapter_out_norm": 0.11881511206462214,
-        "delta_r_transfer": 0.30801918970044606,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      },
-      {
-        "gene_symbol": "FGFR4",
-        "gamma_mean": 1.0182111024856568,
-        "adapter_out_norm": 0.11881180600378416,
-        "delta_r_transfer": 0.46175316965168955,
-        "is_renal_panel": false,
-        "is_kpmp_marker": false
-      }
-    ],
-    "mwu_key": [
-      {
-        "test_type": "mwu_stage2",
-        "feature": "is_renal_panel",
-        "metric": "abs_gamma_dev",
-        "n_pos": 34,
-        "n_neg": 938,
-        "pos_mean": 0.01738936515415416,
-        "neg_mean": 0.017804956042181963,
-        "fold_or_diff": -0.00041559088802780447,
-        "pvalue": 0.6675384522722853
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "is_renal_panel",
-        "metric": "adapter_out_norm",
-        "n_pos": 34,
-        "n_neg": 938,
-        "pos_mean": 0.07359291751337615,
-        "neg_mean": 0.07519931359190023,
-        "fold_or_diff": -0.0016063960785240722,
-        "pvalue": 0.8118130632225068
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "is_renal_panel",
-        "metric": "rms_shift_s1_to_s2",
-        "n_pos": 34,
-        "n_neg": 938,
-        "pos_mean": 0.508943498134613,
-        "neg_mean": 0.34152379631996155,
-        "fold_or_diff": 0.1674197018146515,
-        "pvalue": 0.058292956586703706
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "is_renal_panel",
-        "metric": "delta_r_transfer",
-        "n_pos": 34,
-        "n_neg": 938,
-        "pos_mean": 0.24156098001825518,
-        "neg_mean": 0.2319935243142814,
-        "fold_or_diff": 0.00956745570397377,
-        "pvalue": 0.6193519053085504
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "is_kpmp_marker",
-        "metric": "abs_gamma_dev",
-        "n_pos": 58,
-        "n_neg": 914,
-        "pos_mean": 0.020297054997805885,
-        "neg_mean": 0.01763135447804725,
-        "fold_or_diff": 0.0026657005197586355,
-        "pvalue": 0.07961154684493721
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "is_kpmp_marker",
-        "metric": "adapter_out_norm",
-        "n_pos": 58,
-        "n_neg": 914,
-        "pos_mean": 0.067464151460839,
-        "neg_mean": 0.07563040980298527,
-        "fold_or_diff": -0.008166258342146265,
-        "pvalue": 0.9969495178478993
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "is_kpmp_marker",
-        "metric": "rms_shift_s1_to_s2",
-        "n_pos": 58,
-        "n_neg": 914,
-        "pos_mean": 0.3765431046485901,
-        "neg_mean": 0.3455294370651245,
-        "fold_or_diff": 0.031013667583465576,
-        "pvalue": 0.3172725701637826
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "is_kpmp_marker",
-        "metric": "delta_r_transfer",
-        "n_pos": 58,
-        "n_neg": 914,
-        "pos_mean": 0.24377275173077712,
-        "neg_mean": 0.2316019469661177,
-        "fold_or_diff": 0.012170804764659426,
-        "pvalue": 0.343300633246429
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "renal_or_kpmp",
-        "metric": "abs_gamma_dev",
-        "n_pos": 88,
-        "n_neg": 884,
-        "pos_mean": 0.019076593220233914,
-        "neg_mean": 0.017662383460890656,
-        "fold_or_diff": 0.001414209759343258,
-        "pvalue": 0.2522170697087819
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "renal_or_kpmp",
-        "metric": "adapter_out_norm",
-        "n_pos": 88,
-        "n_neg": 884,
-        "pos_mean": 0.07015366666231825,
-        "neg_mean": 0.07563981072214161,
-        "fold_or_diff": -0.005486144059823367,
-        "pvalue": 0.9921343415711652
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "renal_or_kpmp",
-        "metric": "rms_shift_s1_to_s2",
-        "n_pos": 88,
-        "n_neg": 884,
-        "pos_mean": 0.4195750951766968,
-        "neg_mean": 0.3401932418346405,
-        "fold_or_diff": 0.07938185334205627,
-        "pvalue": 0.14104150693480683
-      },
-      {
-        "test_type": "mwu_stage2",
-        "feature": "renal_or_kpmp",
-        "metric": "delta_r_transfer",
-        "n_pos": 88,
-        "n_neg": 884,
-        "pos_mean": 0.2516469483686224,
-        "neg_mean": 0.23040505392644559,
-        "fold_or_diff": 0.021241894442176806,
-        "pvalue": 0.24004694309468938
-      },
-      {
-        "test_type": "mwu_stage3_gamma_out",
-        "feature": "is_renal_panel",
-        "metric": "gamma_out_mean",
-        "n_pos": 78,
-        "n_neg": 1020,
-        "pos_mean": 0.14532025158405304,
-        "neg_mean": 0.11649821698665619,
-        "fold_or_diff": 0.02882203459739685,
-        "pvalue": 4.388065443493241e-11
-      },
-      {
-        "test_type": "mwu_stage3_gamma_out",
-        "feature": "is_kpmp_marker",
-        "metric": "gamma_out_mean",
-        "n_pos": 1034,
-        "n_neg": 64,
-        "pos_mean": 0.1166953295469284,
-        "neg_mean": 0.14844045042991638,
-        "fold_or_diff": -0.031745120882987976,
-        "pvalue": 9.160774299010492e-12
-      },
-      {
-        "test_type": "spearman_basal_div",
-        "feature": "basal_divergence_abs",
-        "metric": "abs_gamma_dev",
-        "n_pos": 972,
-        "n_neg": 0,
-        "pos_mean": 0.010612842701539952,
-        "neg_mean": 0.0,
-        "fold_or_diff": 0.010612842701539952,
-        "pvalue": 0.7410529896384819
-      },
-      {
-        "test_type": "spearman_basal_div",
-        "feature": "basal_divergence_abs",
-        "metric": "adapter_out_norm",
-        "n_pos": 972,
-        "n_neg": 0,
-        "pos_mean": -0.026945974647545622,
-        "neg_mean": 0.0,
-        "fold_or_diff": -0.026945974647545622,
-        "pvalue": 0.40137744598645175
-      },
-      {
-        "test_type": "spearman_basal_div",
-        "feature": "basal_divergence_abs",
-        "metric": "rms_shift_s1_to_s2",
-        "n_pos": 972,
-        "n_neg": 0,
-        "pos_mean": -0.04029218388812073,
-        "neg_mean": 0.0,
-        "fold_or_diff": -0.04029218388812073,
-        "pvalue": 0.2094499997397333
-      },
-      {
-        "test_type": "spearman_basal_div",
-        "feature": "basal_divergence_abs",
-        "metric": "delta_r_transfer",
-        "n_pos": 972,
-        "n_neg": 0,
-        "pos_mean": -0.0663573370293679,
-        "neg_mean": 0.0,
-        "fold_or_diff": -0.0663573370293679,
-        "pvalue": 0.03859913271864423
-      }
-    ]
+    "n_drugs": 23,
+    "n_kidney_wetlab_drugs": 21,
+    "n_lincs_cancer_profiles": 3194,
+    "n_cancer_lines": 123,
+    "mean_r_ctr_cancer": 0.09961404691295103,
+    "mean_r_ctr_rencure": 0.4270563388348757,
+    "median_r_ctr_cancer": 0.07149995363500455,
+    "median_r_ctr_rencure": 0.42361231484766826,
+    "wins_rencure_vs_cancer": 23,
+    "wilcoxon_p_rencure_vs_cancer": 1.1920928955078125e-07,
+    "mean_gene_r_cancer": 0.10077508293495743,
+    "mean_gene_r_rencure": 0.3998783065715319,
+    "gene_wins_rencure_vs_cancer": 838,
+    "n_measured_genes": 971
   },
   "panel_d_summary": {
     "n_fdr05_pearson_247": 147,
@@ -1117,6 +749,109 @@
       "p_occ_vs_ixg_l2": 1.6957359907507396e-54,
       "spearman_occ_vs_ixg_mod": 0.9960461498574023,
       "p_occ_vs_ixg_mod": 1.600262554676911e-59
+    }
+  },
+  "panel_f_story_summary": {
+    "bg_genes": 2070,
+    "top_k_deg": 150,
+    "azd8055_hallmark_down": {
+      "dose_uM": 30.0,
+      "n_pathways": 50,
+      "true_fdr05": 7,
+      "pred_fdr05": 7,
+      "both_fdr05": 7,
+      "pearson_r_mlog10_padj": 0.9740171092269031
+    },
+    "irinotecan_hallmark_up": {
+      "dose_uM": 30.0,
+      "true_fdr05": 4,
+      "pred_fdr05": 5,
+      "both_fdr05": 3,
+      "pearson_r_mlog10_padj": 0.7549652789989106,
+      "shared_terms": [
+        "p53 Pathway",
+        "TNF-alpha Signaling via NF-kB",
+        "Hypoxia"
+      ]
+    },
+    "cddome_reactome_up": {
+      "dose_uM": 1.0,
+      "true_fdr05": 33,
+      "pred_fdr05": 14,
+      "both_fdr05": 3,
+      "pearson_r_mlog10_padj": 0.1673431950669934,
+      "shared_terms": [
+        "Nuclear Events Mediated By NFE2L2 R-HSA-9759194",
+        "KEAP1-NFE2L2 Pathway R-HSA-9755511",
+        "Cellular Response To Chemical Stress R-HSA-9711123"
+      ]
+    }
+  },
+  "dual_pillar_drug_encoder": {
+    "n_active_drugs": 79,
+    "moa_counts": {
+      "HDAC inhibitor": 18,
+      "CDK inhibitor": 13,
+      "mTOR inhibitor": 13,
+      "topoisomerase inhibitor": 12,
+      "tubulin polymerization inhibitor": 12,
+      "HSP inhibitor": 11
+    },
+    "rptec_test_overlap": [
+      {
+        "pert_iname": "AZD8055",
+        "moa": "mTOR inhibitor",
+        "mean_tas": 0.35871251262548265
+      },
+      {
+        "pert_iname": "irinotecan",
+        "moa": "topoisomerase inhibitor",
+        "mean_tas": 0.26072888791304344
+      }
+    ],
+    "sil_umap_ecfp4": -0.017989983782172203,
+    "sil_umap_zdrug": 0.4886995255947113,
+    "sil_cos_ecfp4": 0.06745799630880356,
+    "sil_cos_zdrug": 0.4778931140899658,
+    "auroc_all_ecfp4": 0.7147723373057964,
+    "auroc_all_zdrug": 0.9261238846945778,
+    "auroc_hop_ecfp4": 0.67305951664014,
+    "auroc_hop_zdrug": 0.9166980327210679
+  },
+  "dual_pillar_cell_expression": {
+    "n_genes_972": 972,
+    "n_gene_pairs": 471906,
+    "gene_std_r_cancer": 0.011719858905578792,
+    "gene_std_r_stage1": 0.1721060939084326,
+    "gene_std_r_rencure_fixed_x0": 0.7183944385839857,
+    "gene_std_r_rencure": 0.802082707901973,
+    "gene_std_r_train_ceiling": 0.9143462372552227,
+    "coexpr_r_cancer": 0.06019313967612792,
+    "coexpr_r_stage1": 0.08161803674297004,
+    "coexpr_r_rencure_fixed_x0": 0.46723799875215793,
+    "coexpr_r_rencure": 0.5665136698724913,
+    "coexpr_r_train_ceiling": 0.709658429663747,
+    "adapter_k32_mean_pct": 30.394864438694192,
+    "adapter_k32_std_pct": 0.732031670243375,
+    "cancer_pc32_pct": 12.61888192855232,
+    "train_pc32_pct": 50.86318343156865,
+    "random_k32_pct": 3.3566418994048752,
+    "ablation_ctr_r_full": 0.27893234550107254,
+    "ablation_ctr_r_noad": 0.17264660646344826,
+    "hallmark_n": 42,
+    "hallmark_resp_r_cancer": 0.10294129497619636,
+    "hallmark_resp_r_stage1": 0.4111621635395012,
+    "hallmark_resp_r_rencure_fixed_x0": 0.8037326062020176,
+    "hallmark_resp_r_rencure": 0.9145466779406749,
+    "hallmark_coex_r_cancer": 0.30257793672010524,
+    "hallmark_coex_r_stage1": 0.2065364173272592,
+    "hallmark_coex_r_rencure_fixed_x0": 0.6186119560135246,
+    "hallmark_coex_r_rencure": 0.7091914125052926,
+    "stage3_1098_gene_std_r": {
+      "e2e_tr_1134": 0.7636778747945201,
+      "e2e_tr_1134_gtex": 0.23132525025359446,
+      "e2e_s1_1134": 0.6153285920697732,
+      "ora_cal": 0.9248979366563559
     }
   },
   "panel_f_core_5_all247": [
@@ -1660,5 +1395,89 @@
       "sign_acc_all": 0.4649945689740298,
       "sign_acc_active": 0.4939446366782007
     }
-  ]
+  ],
+  "panel_f_hidden_vector_summary": {
+    "n_hallmark_tested": 38,
+    "n_pairs_fdr01": 146,
+    "max_abs_r": 0.42030339429371266,
+    "pair_r_32d_mean": 0.39829545629146124,
+    "pair_r_32d_std": 0.012557975629544504,
+    "pair_r_stage1": 0.0858152247437958,
+    "pair_r_stage2": 0.4233736724453474,
+    "selected_units": [
+      "H6",
+      "H13",
+      "H7",
+      "H1",
+      "H14",
+      "H24",
+      "H22",
+      "H16"
+    ],
+    "selected_pathways": [
+      "IL-6/JAK/STAT3 Signaling",
+      "Apoptosis",
+      "Xenobiotic Metabolism",
+      "Apical Junction",
+      "UV Response Up",
+      "p53 Pathway",
+      "Allograft Rejection",
+      "Adipogenesis",
+      "TNF-alpha Signaling via NF-kB",
+      "DNA Repair"
+    ]
+  },
+  "kidney_weight_associations": {
+    "gamma_out_vs_x0_spearman_rho": 0.7319837925143862,
+    "gamma_out_vs_x0_spearman_p": 7.436475195459972e-185,
+    "gamma_out_pt_mean": 0.19209469854831696,
+    "gamma_out_nonpt_mean": 0.10631569474935532,
+    "gamma_out_mwu_p_pt_vs_nonpt": 0.0001961614737065427,
+    "moe_kidney_expert_idx": 5,
+    "moe_kidney_router_prob": 0.9744071960449219,
+    "moe_e5_vs_gtex_kidney_rho": 0.4390452701046773,
+    "moe_e5_vs_gtex_kidney_p": 1.241959754924352e-54
+  },
+  "drug_kidney_interactions": {
+    "n_moa_gene_cells": 108,
+    "n_unseen_drug_module_pairs": 42,
+    "unseen_drug_module_pearson_r": 0.6867429472377397,
+    "unseen_drug_module_pearson_p": 5.122329845685104e-07
+  },
+  "raw_fused_vector_analysis": {
+    "n_unique_drugs_umap": 151,
+    "umap1_mitosis_rho": -0.7036144998257231,
+    "umap1_mitosis_p": 7.159855945747156e-24,
+    "sil_strong_vs_neutral": 0.3585652709007263,
+    "sil_3tier": 0.11146728694438934,
+    "tier_counts": {
+      "Neutral / mild up": 73,
+      "Strong arrest": 44,
+      "Moderate arrest": 34
+    },
+    "top50_n_drugs": 50,
+    "top50_n_pairs": 1225,
+    "top50_n_pos": 209,
+    "top50_n_neg": 364,
+    "roc_summary": {
+      "Drug \u00d7 kidney fused": {
+        "auroc": 0.7947973079552026,
+        "auroc_scaffold": 0.7935004391595163,
+        "rsa_rho": 0.3730124284624127,
+        "rsa_p": 9.908837485860344e-42
+      },
+      "Chemical structure": {
+        "auroc": 0.6037646563962353,
+        "auroc_scaffold": 0.6010404702384975,
+        "rsa_rho": 0.11744039188334959,
+        "rsa_p": 3.7807785143298405e-05
+      },
+      "Drug vector alone": {
+        "auroc": 0.5892791419107208,
+        "auroc_scaffold": 0.5858252820755354,
+        "rsa_rho": 0.07137230095953552,
+        "rsa_p": 0.012466127099280131
+      }
+    }
+  }
 }

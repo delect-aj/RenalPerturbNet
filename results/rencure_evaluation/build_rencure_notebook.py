@@ -171,7 +171,7 @@ display(Image(filename=str(png_path)))
     cells.append(md_cell("## Part 2B. Individual Supplementary Benchmark Panels (Fig. S2a–S2e)"))
 
     for title, stem, fn_name, letter, sz in [
-        ("Fig. S2a — Stage 1: All-978 Pearson r Across 5 Cell Cohorts",
+        ("Fig. S2a — Stage 1: All-978 Pearson r Across 4 Cell Cohorts",
          "figS2a_stage1_all978_5cohorts", "draw_panel_S2a", "a", "(5.0, 3.55)"),
         ("Fig. S2b — Stage 1: Full-LINCS HPTEC Audit",
          "figS2b_fulllincs_hptec_audit", "draw_panel_S2b", "b", "(4.2, 3.55)"),
@@ -242,7 +242,7 @@ def render_summary_tables():
     base = rp.TABLES_DIR
     s1 = pd.read_csv(base / "stage1_cancer_vs_kidney_benchmark.csv")
     display(HTML("<h4>Stage 1 — Cross-Cell Benchmark (Zero-Kidney Fair Protocol)</h4>"))
-    display(s1[s1["fair_nonkidney_protocol"] == True].reset_index(drop=True))
+    display(s1[(s1["fair_nonkidney_protocol"] == True) & (s1["cell_eval"] != "HPTEC_10uM_24h")].reset_index(drop=True))
 
     s2 = pd.read_csv(base / "stage2_holdout_benchmark.csv")
     display(HTML("<h4>Stage 2 — Held-Out RPTEC/TERT1 Test Set</h4>"))

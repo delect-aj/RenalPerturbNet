@@ -106,17 +106,16 @@ def save_fig(fig: plt.Figure, stem: str, tight: bool = True) -> Tuple[Path, Path
 # ===========================================================================
 
 def draw_panel_2a(ax: plt.Axes) -> None:
-    """Panel a: Stage 1 Cross-Cell Generalization (PROGENy-14 r across 5 cohorts)."""
+    """Panel a: Stage 1 Cross-Cell Generalization (PROGENy-14 r across 4 cohorts)."""
     df = pd.read_csv(TABLES_DIR / "stage1_cancer_vs_kidney_benchmark.csv")
     df = df[df["fair_nonkidney_protocol"] == True].copy()
 
-    cohorts = ["A549", "HA1E", "HEK293", "HPTEC_all355", "HPTEC_10uM_24h"]
+    cohorts = ["A549", "HA1E", "HEK293", "HPTEC_all355"]
     cohort_labels = [
         "A549\n(n=200)",
         "HA1E\n(n=200)",
         "HEK293\n(n=200)",
-        "HPTEC\nAll (n=192)",
-        "HPTEC\n10µM (n=31)",
+        "HPTEC\n(n=192)",
     ]
 
     model_order = [
@@ -130,9 +129,9 @@ def draw_panel_2a(ax: plt.Axes) -> None:
 
     x = np.arange(len(cohorts))
 
-    ax.axvspan(2.52, 4.48, color=C_KIDNEY_TINT, alpha=0.85, zorder=0)
+    ax.axvspan(2.52, 3.48, color=C_KIDNEY_TINT, alpha=0.85, zorder=0)
     ax.axvline(2.52, color="#FCA5A5", linestyle="--", linewidth=0.7, zorder=1)
-    ax.text(3.5, 0.655, "Kidney", ha="center", va="top",
+    ax.text(3.0, 0.655, "Kidney", ha="center", va="top",
             fontsize=5.9, fontweight="bold", color=C_PRIMARY_DARK)
     ax.text(1.0, 0.655, "Cancer / Immortalized", ha="center", va="top",
             fontsize=5.9, color=C_MUTED)
@@ -176,7 +175,7 @@ def draw_panel_2a(ax: plt.Axes) -> None:
     ax.set_xticklabels(cohort_labels, fontsize=6.0)
     ax.set_ylabel("PROGENy-14 Pathway Pearson r")
     ax.set_ylim(-0.04, 0.68)
-    ax.set_xlim(-0.48, 4.48)
+    ax.set_xlim(-0.48, 3.48)
     ax.axhline(0, color="#94A3B8", linewidth=0.6, zorder=1)
     ax.set_title("Stage 1: Cross-Cell Pathway Generalization (Zero-Kidney)", pad=6)
     ax.legend(ncol=3, loc="upper left", bbox_to_anchor=(0.0, 0.92),
@@ -817,12 +816,12 @@ def compose_figS1_A4() -> Tuple[Path, Path]:
 # ---------------------------------------------------------------------------
 
 def draw_panel_S2a(ax: plt.Axes) -> None:
-    """Fig. S2a: Stage 1 All-978 Landmark Pearson r across 5 Cell Cohorts."""
+    """Fig. S2a: Stage 1 All-978 Landmark Pearson r across 4 Cell Cohorts."""
     df = pd.read_csv(TABLES_DIR / "stage1_cancer_vs_kidney_benchmark.csv")
     df_fair = df[df["fair_nonkidney_protocol"] == True]
 
-    cohorts = ["A549", "HA1E", "HEK293", "HPTEC_all355", "HPTEC_10uM_24h"]
-    c_lbls = ["A549", "HA1E", "HEK293", "HPTEC\n(All)", "HPTEC\n(10µM)"]
+    cohorts = ["A549", "HA1E", "HEK293", "HPTEC_all355"]
+    c_lbls = ["A549", "HA1E", "HEK293", "HPTEC"]
     models = [
         ("Drug_Average", "Drug Avg", C_DRUGAVG),
         ("DLEPS", "DLEPS", C_DLEPS),
@@ -843,7 +842,7 @@ def draw_panel_S2a(ax: plt.Axes) -> None:
     ax.set_xticklabels(c_lbls, fontsize=6.4)
     ax.set_ylabel("All-978 Landmark Pearson r")
     ax.set_ylim(0, 0.42)
-    ax.set_title("Stage 1: All-978 Pearson r Across 5 Cell Cohorts", pad=6)
+    ax.set_title("Stage 1: All-978 Pearson r Across 4 Cell Cohorts", pad=6)
     ax.legend(ncol=3, loc="upper left", fontsize=5.6, columnspacing=0.8)
 
 
@@ -852,28 +851,24 @@ def draw_panel_S2b(ax: plt.Axes) -> None:
     audit = json.load(open(TABLES_DIR / "stage1_hptec_zeroshot_audit.json"))
     cats = [
         "HPTEC All\n(n=192)",
-        "HPTEC 10µM/24h\n(n=31)",
         f"TAS≥0.3\n(n={audit['hptec_tas_ge03_n']})",
     ]
     all978_vals = [
         float(audit["hptec_all355_all978_r"]),
-        float(audit["hptec_10uM24h_all978_r"]),
         float(audit["hptec_tas_ge03_all978_r"]),
     ]
     top100_vals = [
         float(audit["hptec_all355_top100_r"]),
-        float(audit["hptec_10uM24h_top100_r"]),
-        np.nan,
     ]
     x2 = np.arange(len(cats))
     ax.grid(axis="y", color=C_GRID, linewidth=0.5, linestyle="--", zorder=0)
     ax.set_axisbelow(True)
-    b1 = ax.bar(x2 - 0.17, all978_vals, width=0.32, color=C_CONTROL, label="All-978 r", zorder=3)
-    b2 = ax.bar(x2[:2] + 0.17, top100_vals[:2], width=0.32, color=C_PRIMARY, label="Top-100 DEG r", zorder=3)
+    b1 = ax.bar([0 - 0.17, 1.0], all978_vals, width=0.32, color=C_CONTROL, label="All-978 r", zorder=3)
+    b2 = ax.bar([0 + 0.17], top100_vals, width=0.32, color=C_PRIMARY, label="Top-100 DEG r", zorder=3)
     for bar, v in zip(b1, all978_vals):
         ax.text(bar.get_x() + bar.get_width() / 2, v + 0.015, f"{v:.3f}", ha="center", va="bottom",
                 fontsize=6.0, fontweight="bold", color="#92400E")
-    for bar, v in zip(b2, top100_vals[:2]):
+    for bar, v in zip(b2, top100_vals):
         ax.text(bar.get_x() + bar.get_width() / 2, v + 0.015, f"{v:.3f}", ha="center", va="bottom",
                 fontsize=6.0, fontweight="bold", color=C_PRIMARY_DARK)
     ax.text(
@@ -886,7 +881,7 @@ def draw_panel_S2b(ax: plt.Axes) -> None:
     )
     ax.set_xticks(x2)
     ax.set_xticklabels(cats, fontsize=5.8)
-    ax.set_xlim(-0.52, 2.28)
+    ax.set_xlim(-0.55, 1.55)
     ax.set_ylim(0, 0.88)
     ax.set_ylabel("Pearson r")
     ax.set_title("Full-LINCS HPTEC Audit", pad=6)

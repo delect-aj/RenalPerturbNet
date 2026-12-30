@@ -1,0 +1,2 @@
+zinc_n,clin_n,zinc_min_ckd,zinc_p01_ckd,zinc_p1_ckd,zinc_median_ckd,clin_min_ckd,clin_p1_ckd,clin_p5_ckd,clin_median_ckd,n_zinc_beat_clin_p1,pct_zinc_beat_clin_p1,n_zinc_beat_clin_min,ks_stat_zinc_vs_clin,ks_p_zinc_vs_clin
+496135,6611,-9.3136,-6.7273,-4.8075,3.8891,-9.5254,-7.7293,-5.2416,2.8492,98,0.02,0,0.1464,1.458912640905437e-122

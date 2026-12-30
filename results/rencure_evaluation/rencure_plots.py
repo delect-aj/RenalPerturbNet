@@ -4,11 +4,11 @@
 Generates:
   1. Individual main sub-panels (Fig. 2a - 2f)
   2. Individual supplementary sub-panels:
-     - Fig. S1a - S1i (Three-Stage Model Learning Curves)
+     - Fig. S1a - S1f (Three-Stage Model Learning Curves)
      - Fig. S2a - S2e (Stage 1 All-978 & HPTEC Audit + Stage 2 Miller 2026 Calibrated State Metrics)
   3. Final A4-width (210 mm = 8.27 in, 300 dpi) composed figures in order:
      - Main Fig. 2 (3 x 2)
-     - Fig. S1 (3 x 3 Learning Curves)
+     - Fig. S1 (3 x 2 Learning Curves)
      - Fig. S2 (2-row combined: a-b Stage 1 All-978 & HPTEC Audit, c-e Stage 2 Miller/State Metrics)
 
 All metrics are loaded dynamically from live CSV/JSON files in ./tables/.
@@ -31,7 +31,7 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 # Paths & Constants
 # ---------------------------------------------------------------------------
-BASE_DIR = Path("/home/dongbiao/RenalPerturbNet/results/rencure_evaluation")
+BASE_DIR = Path("/public/home/dongb/RenalPerturbNet/results/rencure_evaluation")
 TABLES_DIR = BASE_DIR / "tables"
 FIG_DIR = BASE_DIR / "figures"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
@@ -173,7 +173,7 @@ def draw_panel_2a(ax: plt.Axes) -> None:
 
     ax.set_xticks(x)
     ax.set_xticklabels(cohort_labels, fontsize=6.0)
-    ax.set_ylabel("PROGENy-14 Pathway Pearson r")
+    ax.set_ylabel("PROGENy-14 Pathway ΔX Pearson r")
     ax.set_ylim(-0.04, 0.68)
     ax.set_xlim(-0.48, 3.48)
     ax.axhline(0, color="#94A3B8", linewidth=0.6, zorder=1)
@@ -255,7 +255,7 @@ def draw_panel_2b(ax: plt.Axes) -> None:
     ax.set_xlim(0.10, 1.09)
     ax.set_ylim(0.26, 0.72)
     ax.set_xlabel("Mean Cross-Cell Correlation (lower = more cell-specific)")
-    ax.set_ylabel("HPTEC Top-100 DEG r")
+    ax.set_ylabel("HPTEC Top-100 DEG ΔX Pearson r")
     ax.set_title("Stage 1: Accuracy vs. Cell-Context Specificity", pad=6)
     ax.text(0.025, 0.035, "Bubble size ∝ HPTEC PROGENy-14 r", transform=ax.transAxes,
             fontsize=5.4, color=C_MUTED, style="italic")
@@ -292,9 +292,9 @@ def draw_panel_2c(ax: plt.Axes) -> None:
 
     ax.axhline(5.5, color="#CBD5E1", linestyle="--", linewidth=0.8, zorder=1)
     ax.axhspan(5.5, 7.6, color=C_KIDNEY_TINT, alpha=0.55, zorder=0)
-    ax.text(0.84, 5.28, "LINCS Baselines (Domain Shift)", ha="right", va="top",
+    ax.text(0.60, 5.28, "LINCS Baselines (Domain Shift)", ha="right", va="top",
             fontsize=5.35, color=C_MUTED, style="italic")
-    ax.text(0.84, 5.66, "RPTEC/TERT1 Adapted", ha="right", va="bottom",
+    ax.text(0.60, 5.66, "RPTEC/TERT1 Adapted", ha="right", va="bottom",
             fontsize=5.35, color=C_PRIMARY_DARK, fontweight="bold")
 
     for i, row in sub.iterrows():
@@ -325,30 +325,30 @@ def draw_panel_2c(ax: plt.Axes) -> None:
         ax.scatter(r_top, i, marker="D", s=23, color="white", edgecolor=col, linewidth=1.2, zorder=5)
         ax.plot([r_all, r_top], [i, i], color=col, linewidth=0.75, linestyle=":", zorder=3)
 
-        x_txt = max(ci_hi, r_top) + 0.014
+        x_txt = max(ci_hi, r_top) + 0.012
         fw = "bold" if "Transferred" in lbl else "normal"
         tc = C_PRIMARY_DARK if "Transferred" in lbl else C_TEXT
         ax.text(x_txt, i, f"{r_all:.3f} | {r_top:.3f} ({sign:.0f}%)",
-                va="center", ha="left", fontsize=5.3, fontweight=fw, color=tc)
+                va="center", ha="left", fontsize=5.2, fontweight=fw, color=tc)
 
     s_row = sub[sub["model_label"].str.contains("From Scratch")].iloc[0]
     t_row = sub[sub["model_label"].str.contains("Transferred")].iloc[0]
     delta = float(t_row["all972_r"]) - float(s_row["all972_r"])
     ax.annotate(
         f"Transfer Δ = +{delta:.3f}",
-        xy=(float(t_row["all972_r"]), 6.92),
-        xytext=(0.30, 6.26),
-        fontsize=5.6, fontweight="bold", color=C_PRIMARY_DARK,
+        xy=(float(t_row["all972_r"]), 6.82),
+        xytext=(0.35, 4.35),
+        fontsize=5.5, fontweight="bold", color=C_PRIMARY_DARK,
         bbox=dict(boxstyle="round,pad=0.18", facecolor="white", edgecolor=C_PRIMARY, lw=0.7),
-        arrowprops=dict(arrowstyle="->", color=C_PRIMARY, lw=0.8),
+        arrowprops=dict(arrowstyle="->", color=C_PRIMARY, lw=0.8, connectionstyle="arc3,rad=-0.12"),
         zorder=6,
     )
 
     ax.set_yticks(y)
     ax.set_yticklabels([_short_s2(m) for m in sub["model_label"]], fontsize=5.8)
-    ax.set_xlim(-0.01, 0.87)
+    ax.set_xlim(-0.01, 0.62)
     ax.set_ylim(-0.6, 7.65)
-    ax.set_xlabel("Pearson r on Held-Out RPTEC/TERT1 (All Test, n=247)")
+    ax.set_xlabel("ΔX Pearson r on Held-Out RPTEC/TERT1 (All Test, n=247)")
     ax.set_title("Stage 2: Kidney Transfer Overcomes Domain Shift", pad=6)
 
     h1 = mpatches.Patch(color=C_PRIMARY, alpha=0.85, label="All-972 r (±95% CI)")
@@ -402,8 +402,8 @@ def draw_panel_2d(ax: plt.Axes) -> None:
 
     ax.set_xticks(x)
     ax.set_xticklabels(slice_labels, fontsize=6.0)
-    ax.set_ylabel("Pearson r")
-    ax.set_ylim(-0.04, 0.86)
+    ax.set_ylabel("ΔX Pearson r")
+    ax.set_ylim(-0.04, 0.72)
     ax.set_xlim(-0.32, 3.32)
     ax.axhline(0, color="#94A3B8", linewidth=0.6, zorder=1)
     ax.set_title("Stage 2: Stratified Generalization", pad=6)
@@ -412,16 +412,16 @@ def draw_panel_2d(ax: plt.Axes) -> None:
 
 
 def draw_panel_2e(ax: plt.Axes) -> None:
-    """Panel e: Stage 3 Gene Expansion on 1,098 Non-Landmark Renal Genes (No Broad OLS, No Ridge Delta)."""
+    """Panel e: Stage 3 RPTEC Non-LM Expansion on 1,613 Measured Kidney Genes (True ΔX₉₇₈ input)."""
     df = pd.read_csv(TABLES_DIR / "stage3_rptec_holdout_expansion.csv")
-    sub_all = df[(df["test_slice"] == "All_Test") & (df["gene_subset"] == "All_1098_Measured")].set_index("model")
-    sub_act = df[(df["test_slice"] == "Active_RC30") & (df["gene_subset"] == "All_1098_Measured")].set_index("model")
+    sub_all = df[(df["gene_subset"] == "All_1613_Measured") & (df["test_slice"] == "All_Test")].set_index("model")
+    sub_act = df[(df["gene_subset"] == "All_1613_Measured") & (df["test_slice"] == "Active_RC30")].set_index("model")
 
     model_order = [
-        ("GeneExpressionGNN (GTEx v8)", "GeneExprGNN"),
-        ("GTEx Ridge", "Ridge"),
-        ("RenCure Stage 3 Pretrained (GTEx v8)", "RenCure S3\n(Pretrained)"),
-        ("RenCure Stage 3 Calibrated (5-Seed)", "RenCure S3\n(Calibrated)"),
+        ("GeneExpressionGNN",                 "GeneExpressionGNN"),
+        ("Kidney Ridge (Static)",             "Ridge Regression"),
+        ("RenCure Stage 3 Causal (Dual-Head)","RenCure S3 (Zero-Shot)"),
+        ("RenCure Stage 3 (PT-Transfer)",     "RenCure S3 (PT-Transfer)"),
     ]
 
     y = np.arange(len(model_order))
@@ -429,73 +429,57 @@ def draw_panel_2e(ax: plt.Axes) -> None:
 
     ax.grid(axis="x", color=C_GRID, linewidth=0.55, linestyle="--", zorder=0)
     ax.set_axisbelow(True)
-
     ax.axhline(2.5, color="#CBD5E1", linestyle="--", linewidth=0.8, zorder=1)
-    ax.axhspan(2.5, 3.85, color=C_KIDNEY_TINT, alpha=0.55, zorder=0)
-    ax.text(0.87, 2.34, "Static GTEx Co-Expression", ha="right", va="top",
-            fontsize=5.2, color=C_MUTED, style="italic")
-    ax.text(0.87, 3.74, "RPTEC Perturbation-Adapted", ha="right", va="top",
-            fontsize=5.2, color=C_PRIMARY_DARK, fontweight="bold")
+    ax.axhspan(2.5, 3.62, color=C_KIDNEY_TINT, alpha=0.55, zorder=0)
 
-    for i, (mkey, short_lbl) in enumerate(model_order):
+    c1, c2 = C_PRIMARY, "#F87171"
+    for i, (mkey, _lbl) in enumerate(model_order):
         r_all = float(sub_all.loc[mkey, "sample_r"])
         r_act = float(sub_act.loc[mkey, "sample_r"])
-        is_main = (mkey == "RenCure Stage 3 Calibrated (5-Seed)")
-        is_pre = (mkey == "RenCure Stage 3 Pretrained (GTEx v8)")
+        is_main = (mkey == "RenCure Stage 3 (PT-Transfer)")
 
-        c1 = C_PRIMARY if is_main else (C_CONTROL if is_pre else C_RIDGE)
-        c2 = "#F87171" if is_main else ("#FBBF24" if is_pre else "#CBD5E1")
-
-        ax.barh(i + h / 2, r_all, height=h, color=c1, edgecolor="none", zorder=3)
-        ax.barh(i - h / 2, r_act, height=h, color=c2, edgecolor=c1, linewidth=0.6,
-                hatch="///" if not is_main else None, zorder=3)
+        ax.barh(i + h / 2, r_all, height=h * 0.94, color=c1, edgecolor="none", zorder=3)
+        ax.barh(i - h / 2, r_act, height=h * 0.94, color=c2, edgecolor=c1, linewidth=0.6, zorder=3)
 
         fw = "bold" if is_main else "normal"
         tc = C_PRIMARY_DARK if is_main else C_TEXT
         ax.text(r_all + 0.012, i + h / 2, f"{r_all:.3f}", va="center", ha="left",
-                fontsize=5.55, fontweight=fw, color=tc)
-        ax.text(r_act + 0.012, i - h / 2, f"{r_act:.3f}", va="center", ha="left",
                 fontsize=5.4, fontweight=fw, color=tc)
+        ax.text(r_act + 0.012, i - h / 2, f"{r_act:.3f}", va="center", ha="left",
+                fontsize=5.3, fontweight=fw, color=tc)
+
 
     ax.set_yticks(y)
-    ax.set_yticklabels([lbl for _, lbl in model_order], fontsize=5.9)
-    ax.set_xlim(0.0, 0.89)
-    ax.set_ylim(-0.6, 3.88)
-    ax.set_xlabel("Sample-Wise Pearson r (True ΔX₉₇₈ → 1,098 Non-Landmarks)")
-    ax.set_title("Stage 3: Gene Expansion (978 → 1,098 Non-Landmarks)", pad=6)
+    ax.set_yticklabels([lbl for _, lbl in model_order], fontsize=5.8)
+    ax.set_xlim(0.0, 0.88)
+    ax.set_ylim(-0.6, 3.65)
+    ax.set_xlabel("RPTEC ΔX Pearson r (True ΔX₉₇₈ → 1,613 Non-LM)")
+    ax.set_title("Stage 3: RPTEC Non-LM Expansion (978 → 1,717)", pad=6)
 
-    h1 = mpatches.Patch(facecolor=C_PRIMARY, label="All Test (n=247)")
-    h2 = mpatches.Patch(facecolor="#F87171", edgecolor=C_PRIMARY, linewidth=0.6, label="Active RC30 (n=22)")
-    ax.legend(handles=[h1, h2], loc="lower right", bbox_to_anchor=(0.985, 0.04),
-              fontsize=5.35, frameon=True, facecolor="white", edgecolor=C_GRID)
+    h1 = mpatches.Patch(facecolor=c1, label="All Test (n=247)")
+    h2 = mpatches.Patch(facecolor=c2, edgecolor=c1, linewidth=0.6, label="Active RC30 (n=22)")
+    ax.legend(handles=[h1, h2], loc="lower right", bbox_to_anchor=(0.985, 0.02),
+              fontsize=5.2, frameon=True, facecolor="white", edgecolor=C_GRID)
 
 
 def draw_panel_2f(ax: plt.Axes) -> None:
-    """Panel f: End-to-End Virtual Screening (SMILES -> 2,070 Kidney Genes, No Broad OLS)."""
+    """Panel f: End-to-End Virtual Screening (SMILES -> 2,585 Measured Genes in 2,689-Gene Kidney Space)."""
     df = pd.read_csv(TABLES_DIR / "stage3_end2end_2070_non_ols_benchmark.csv")
     keep = [
-        "UniCure (No Transfer) + GTEx Ridge",
-        "DLEPS (Original) + GTEx Ridge",
-        "Drug Average + GTEx Ridge",
-        "Ridge (LINCS) + GTEx Ridge",
-        "RenCure Stage 1 + GTEx Ridge",
-        "PRnet (Original) + GTEx Ridge",
-        "RenCure Stage 2 (Scratch) + Stage 3",
-        "RenCure Stage 2 + Stage 3 Pretrained",
+        "PRnet (Original) + Kidney Ridge",
+        "RenCure Stage 2 (Scratch) + Stage 3 Causal",
+        "RenCure Stage 2 + GeneExpressionGNN",
+        "RenCure Stage 2 + Kidney Ridge",
         "RenCure Full 3-Stage End-to-End",
     ]
     sub = df[(df["test_slice"] == "All_Test") & (df["pipeline"].isin(keep))].copy()
     sub = sub.sort_values("all2070_sample_r", ascending=True).reset_index(drop=True)
 
     short_map = {
-        "UniCure (No Transfer) + GTEx Ridge": "UniCure + GTEx",
-        "DLEPS (Original) + GTEx Ridge": "DLEPS + GTEx",
-        "Ridge (LINCS) + GTEx Ridge": "Ridge + GTEx",
-        "Drug Average + GTEx Ridge": "Drug Avg + GTEx",
-        "RenCure Stage 1 + GTEx Ridge": "RenCure S1 + GTEx",
-        "PRnet (Original) + GTEx Ridge": "PRnet + GTEx",
-        "RenCure Stage 2 (Scratch) + Stage 3": "S2 Scratch + S3",
-        "RenCure Stage 2 + Stage 3 Pretrained": "S2 + S3 Pretrained",
+        "PRnet (Original) + Kidney Ridge": "PRnet + Ridge",
+        "RenCure Stage 2 (Scratch) + Stage 3 Causal": "S2 Scratch + S3",
+        "RenCure Stage 2 + GeneExpressionGNN": "S2 + GeneExpressionGNN",
+        "RenCure Stage 2 + Kidney Ridge": "S2 + Ridge",
         "RenCure Full 3-Stage End-to-End": "RenCure Full 3-Stage",
     }
 
@@ -503,8 +487,9 @@ def draw_panel_2f(ax: plt.Axes) -> None:
     ax.grid(axis="x", color=C_GRID, linewidth=0.55, linestyle="--", zorder=0)
     ax.set_axisbelow(True)
 
-    ax.axhline(5.5, color="#CBD5E1", linestyle="--", linewidth=0.8, zorder=1)
-    ax.axhspan(5.5, 8.6, color=C_KIDNEY_TINT, alpha=0.55, zorder=0)
+    # Top shaded band highlighting RenCure Full 3-Stage (symmetric with Panel e)
+    ax.axhline(len(sub) - 1.5, color="#CBD5E1", linestyle="--", linewidth=0.8, zorder=1)
+    ax.axhspan(len(sub) - 1.5, len(sub) - 0.38, color=C_KIDNEY_TINT, alpha=0.55, zorder=0)
 
     for i, row in sub.iterrows():
         p = row["pipeline"]
@@ -514,54 +499,40 @@ def draw_panel_2f(ax: plt.Axes) -> None:
 
         if "Full 3-Stage" in p:
             col = C_PRIMARY
+        elif "GeneExpressionGNN" in p:
+            col = "#7C3AED"
         elif "Stage 2" in p:
             col = C_CONTROL
-        elif "UniCure" in p:
-            col = C_UNICURE
-        elif "PRnet" in p:
-            col = C_PRNET
         else:
-            col = C_RIDGE
+            col = C_PRNET
 
-        ax.plot([r_all, r_top], [i, i], color=col, linewidth=2.0 if "Full" in p else 1.25, alpha=0.85, zorder=3)
-        ax.scatter(r_all, i, s=40 if "Full" in p else 24, color=col, edgecolor="white", linewidth=0.7, zorder=4)
-        ax.scatter(r_top, i, s=34 if "Full" in p else 21, marker="D", color="white", edgecolor=col, linewidth=1.25, zorder=5)
+        ax.plot([r_all, r_top], [i, i], color=col, linewidth=2.2 if "Full" in p else 1.5, alpha=0.88, zorder=3)
+        ax.scatter(r_all, i, s=44 if "Full" in p else 28, color=col, edgecolor="white", linewidth=0.8, zorder=4)
+        ax.scatter(r_top, i, s=36 if "Full" in p else 24, marker="D", color="white", edgecolor=col, linewidth=1.3, zorder=5)
 
         fw = "bold" if "Full 3-Stage" in p else "normal"
         tc = C_PRIMARY_DARK if "Full 3-Stage" in p else C_TEXT
-        ax.text(r_top + 0.015, i, f"{r_all:.3f}→{r_top:.3f} | {sign:.1f}%",
-                va="center", ha="left", fontsize=5.15, fontweight=fw, color=tc)
-
-    s2_pre = sub[sub["pipeline"] == "RenCure Stage 2 + Stage 3 Pretrained"].iloc[0]
-    full3 = sub[sub["pipeline"] == "RenCure Full 3-Stage End-to-End"].iloc[0]
-    gain = float(full3["all2070_sample_r"]) - float(s2_pre["all2070_sample_r"])
-    ax.annotate(
-        f"S3 Cal. Δ = +{gain:.3f}",
-        xy=(float(full3["all2070_sample_r"]), 7.95),
-        xytext=(0.02, 7.82),
-        fontsize=5.45, fontweight="bold", color=C_PRIMARY_DARK,
-        bbox=dict(boxstyle="round,pad=0.18", facecolor="white", edgecolor=C_PRIMARY, lw=0.7),
-        arrowprops=dict(arrowstyle="->", color=C_PRIMARY, lw=0.8),
-        zorder=6,
-    )
+        x_end = max(r_all, r_top) + 0.016
+        ax.text(x_end, i, f"{r_all:.3f}→{r_top:.3f} | {sign:.1f}%",
+                va="center", ha="left", fontsize=5.3, fontweight=fw, color=tc)
 
     ax.set_yticks(y)
-    ax.set_yticklabels([short_map.get(p, p) for p in sub["pipeline"]], fontsize=5.6)
-    ax.set_xlim(-0.03, 0.96)
-    ax.set_ylim(-0.6, 8.65)
-    ax.axvline(0, color="#94A3B8", linewidth=0.6, zorder=1)
-    ax.set_xlabel("Pearson r (SMILES → 2,070 Kidney Genes, All Test n=247)")
-    ax.set_title("Stage 3: End-to-End 2,070-Gene Screening", pad=6)
+    ax.set_yticklabels([short_map.get(p, p) for p in sub["pipeline"]], fontsize=5.8)
+    ax.set_xlim(0.0, 0.82)
+    ax.set_ylim(-0.6, len(sub) - 0.35)
+    ax.set_xlabel("ΔX Pearson r (SMILES → 2,585 Measured Kidney Genes, n=247)")
+    ax.set_title("Stage 3: End-to-End 2,689-Gene Screening", pad=6)
 
-    h1 = plt.Line2D([0], [0], marker="o", color="w", markerfacecolor=C_PRIMARY, markersize=4.5, label="All-2,070 r")
-    h2 = plt.Line2D([0], [0], marker="D", color="w", markerfacecolor="white",
-                    markeredgecolor=C_PRIMARY, markersize=4.0, label="Top-100 DEG r")
-    ax.legend(handles=[h1, h2], loc="lower right", bbox_to_anchor=(0.985, 0.04),
-              fontsize=5.3, frameon=True, facecolor="white", edgecolor=C_GRID)
+    h1 = plt.Line2D([0], [0], marker="o", color="w", markerfacecolor=C_PRIMARY, markersize=4.8, label="All-2,585 r")
+    h2 = plt.Line2D([0], [0], marker="D", color="w", markerfacecolor="white", markeredgecolor=C_PRIMARY,
+                    markeredgewidth=1.2, markersize=4.4, label="Top-100 r")
+    ax.legend(handles=[h1, h2], loc="lower right", bbox_to_anchor=(0.985, 0.02),
+              fontsize=5.2, frameon=True, facecolor="white", edgecolor=C_GRID)
+
 
 
 # ===========================================================================
-# SUPPLEMENTARY FIGURES (S1 Learning Curves 3x3, S2a, S2b, S2 composed, S3)
+# SUPPLEMENTARY FIGURES (S1 Learning Curves 3x2, S2a, S2b, S2 composed, S3)
 # ===========================================================================
 
 STAGE_HISTORY_CFG = {
@@ -583,21 +554,23 @@ STAGE_HISTORY_CFG = {
         "short": "STAGE 2\nRPTEC/TERT1 Transfer",
         "pill_color": "#B45309",
         "json": TABLES_DIR / "stage2_holdout_training_history.json",
-        "loss_ylabel": "Weighted MSE Loss",
+        "loss_ylabel": "RPTEC Transfer Loss",
         "pearson_keys": [
-            ("val_top100_r", "Val Top-100 DEG r", C_PRIMARY, "-", None),
-            ("val_all972_r", "Val All-972 r", C_UNICURE, "-", None),
+            ("val_progeny_r", "Val PROGENy-14 ΔX r", C_PRIMARY, "-", None),
+            ("val_drug_centered_r", "Val Centered ΔX r", C_CONTROL, "--", None),
+            ("val_all972_r", "Val All-972 ΔX r", C_UNICURE, "-", None),
         ],
     },
     3: {
-        "name": "Stage 3: Gene Expansion (978→2,070)",
-        "short": "STAGE 3\n2,070-Gene Expansion",
+        "name": "Stage 3: Gene Expansion (978→2,689)",
+        "short": "STAGE 3\n2,689-Gene Expansion",
         "pill_color": C_PRIMARY_DARK,
         "json": TABLES_DIR / "stage3_holdout_training_history.json",
-        "loss_ylabel": "Calibration MSE Loss",
+        "loss_ylabel": "Dual-Head Causal Loss",
         "pearson_keys": [
-            ("val_top100_r", "Val Top-100 DEG r", C_PRIMARY, "-", None),
-            ("val_sample_r", "Val All-1,098 r", C_UNICURE, "-", None),
+            ("val_gen_r", "Val Genetic ΔX r", C_PRIMARY, "-", None),
+            ("val_glob_r", "Val Cortical Global ΔX r", C_UNICURE, "-", None),
+            ("val_snr_r", "Val Cortical SNR ΔX r", C_CONTROL, "--", None),
         ],
     },
 }
@@ -620,15 +593,14 @@ def _extract_metric_matrix(json_path: Path, key: str) -> Tuple[np.ndarray, np.nd
 
 
 def draw_panel_S1_loss(ax: plt.Axes, stage: int, show_title: bool = True) -> None:
-    """Learning curve: 5-seed Train & Validation Loss for a given stage."""
+    """Learning curve: 5-seed Train & Validation Loss."""
     cfg = STAGE_HISTORY_CFG[stage]
-    ep_tr, mat_tr, best_ep = _extract_metric_matrix(cfg["json"], "train_loss")
-    ep_va, mat_va, _ = _extract_metric_matrix(cfg["json"], "val_loss")
-
     ax.grid(color=C_GRID, linewidth=0.5, linestyle="--", zorder=0)
     ax.set_axisbelow(True)
 
-    # Individual seed trajectories (subtle)
+    ep_tr, mat_tr, best_ep = _extract_metric_matrix(cfg["json"], "train_loss")
+    ep_va, mat_va, _ = _extract_metric_matrix(cfg["json"], "val_loss")
+
     for s_idx in range(mat_tr.shape[0]):
         ax.plot(ep_tr, mat_tr[s_idx], color=C_UNICURE, alpha=0.16, linewidth=0.55, zorder=1)
         ax.plot(ep_va, mat_va[s_idx], color=C_PRIMARY, alpha=0.16, linewidth=0.55, zorder=1)
@@ -655,18 +627,43 @@ def draw_panel_S1_loss(ax: plt.Axes, stage: int, show_title: bool = True) -> Non
     ax.set_xlabel("Epoch")
     if show_title:
         ax.set_title(f"{cfg['name']} — Loss", pad=5)
-    ax.legend(loc="upper right" if stage != 2 else "upper right", fontsize=5.3,
+    ax.legend(loc="upper right", fontsize=5.3,
               frameon=True, facecolor="white", edgecolor=C_GRID, framealpha=0.9)
 
 
 def draw_panel_S1_r2(ax: plt.Axes, stage: int, show_title: bool = True) -> None:
-    """Learning curve: 5-seed Train & Validation Global Delta R^2 for a given stage."""
+    """Learning curve: 5-seed Train & Val Global Delta R^2 (Stage 1/3) or Composite Transfer Score (Stage 2)."""
     cfg = STAGE_HISTORY_CFG[stage]
-    ep_tr, mat_tr, best_ep = _extract_metric_matrix(cfg["json"], "train_r2")
-    ep_va, mat_va, _ = _extract_metric_matrix(cfg["json"], "val_r2")
-
     ax.grid(color=C_GRID, linewidth=0.5, linestyle="--", zorder=0)
     ax.set_axisbelow(True)
+
+    if stage == 2:
+        ep_va, mat_va, best_ep = _extract_metric_matrix(cfg["json"], "score")
+        for s_idx in range(mat_va.shape[0]):
+            ax.plot(ep_va, mat_va[s_idx], color=C_PRIMARY, alpha=0.18, linewidth=0.55, zorder=1)
+        mu, sd = mat_va.mean(axis=0), mat_va.std(axis=0)
+        ax.plot(ep_va, mu, color=C_PRIMARY, linestyle="-", linewidth=1.45,
+                label="Val Transfer Score (5-seed mean±SD)", zorder=4)
+        ax.fill_between(ep_va, mu - sd, mu + sd, color=C_PRIMARY, alpha=0.16, zorder=2)
+
+        ax.axvline(best_ep, color=C_CONTROL, linestyle=":", linewidth=1.0, zorder=3)
+        best_idx = int(np.argmin(np.abs(ep_va - best_ep)))
+        best_val = float(mu[best_idx])
+        ha_side = "right" if best_ep > ep_va[-1] * 0.68 else "left"
+        dx = -0.02 * ep_va[-1] if ha_side == "right" else 0.02 * ep_va[-1]
+        y_lo, y_hi = ax.get_ylim()
+        ax.text(best_ep + dx, y_lo + 0.22 * (y_hi - y_lo), f"score={best_val:.3f}",
+                fontsize=5.3, color=C_PRIMARY_DARK, fontweight="bold", va="bottom", ha=ha_side, zorder=6)
+
+        ax.set_ylabel("Composite Transfer Score")
+        ax.set_xlabel("Epoch")
+        if show_title:
+            ax.set_title(f"{cfg['name']} — Composite Transfer Score", pad=5)
+        ax.legend(loc="lower right", fontsize=5.2, frameon=True, facecolor="white", edgecolor=C_GRID, framealpha=0.9)
+        return
+
+    ep_tr, mat_tr, best_ep = _extract_metric_matrix(cfg["json"], "train_r2")
+    ep_va, mat_va, _ = _extract_metric_matrix(cfg["json"], "val_r2")
 
     for s_idx in range(mat_tr.shape[0]):
         ax.plot(ep_tr, mat_tr[s_idx], color=C_UNICURE, alpha=0.16, linewidth=0.55, zorder=1)
@@ -687,7 +684,7 @@ def draw_panel_S1_r2(ax: plt.Axes, stage: int, show_title: bool = True) -> None:
     ha_side = "right" if best_ep > ep_va[-1] * 0.68 else "left"
     dx = -0.02 * ep_va[-1] if ha_side == "right" else 0.02 * ep_va[-1]
     y_lo, y_hi = ax.get_ylim()
-    ax.text(best_ep + dx, y_lo + 0.14 * (y_hi - y_lo), f"val={best_val:.3f}",
+    ax.text(best_ep + dx, y_lo + 0.16 * (y_hi - y_lo), f"val={best_val:.3f}",
             fontsize=5.3, color=C_PRIMARY_DARK, fontweight="bold", va="bottom", ha=ha_side, zorder=6)
 
     ax.set_ylabel("Global ΔR²")
@@ -726,10 +723,10 @@ def draw_panel_S1_pearson(ax: plt.Axes, stage: int, show_title: bool = True) -> 
     y_lo, y_hi = ax.get_ylim()
     bot_pad = 0.12 if stage == 1 else 0.05
     ax.set_ylim(max(0.0, y_lo - bot_pad), y_hi + 0.06)
-    ax.set_ylabel("Validation Pearson r")
+    ax.set_ylabel("Validation ΔX Pearson r")
     ax.set_xlabel("Epoch")
     if show_title:
-        ax.set_title(f"{cfg['name']} — Val Pearson r", pad=5)
+        ax.set_title(f"{cfg['name']} — Val ΔX Pearson r", pad=5)
     ax.legend(loc="lower right", fontsize=5.1, ncol=1 if stage != 1 else 2,
               columnspacing=0.6, handlelength=1.4,
               frameon=True, facecolor="white", edgecolor=C_GRID, framealpha=0.92)
@@ -754,57 +751,52 @@ def save_individual_s1_panel(stage: int, kind: str, stem: str, letter: str) -> T
 
 
 def compose_figS1_A4() -> Tuple[Path, Path]:
-    """Compose Fig. S1 (3x3 Learning Curves: Loss, ΔR², Val Pearson r) at exact A4 width."""
+    """Compose Fig. S1 (3x2 Learning Curves: Optimization Objective & Global ΔR² / Anti-Collapse) at exact A4 width."""
     apply_pub_style()
-    fig = plt.figure(figsize=(A4_WIDTH_IN, 8.15))  # 210 mm x 207 mm
+    fig = plt.figure(figsize=(A4_WIDTH_IN, 8.65))  # 210 mm x 220 mm
 
     gs = gridspec.GridSpec(
-        3, 3, figure=fig,
-        left=0.105, right=0.985, top=0.935, bottom=0.055,
-        wspace=0.30, hspace=0.38,
+        3, 2, figure=fig,
+        left=0.115, right=0.985, top=0.935, bottom=0.055,
+        wspace=0.25, hspace=0.38,
     )
 
     col_titles = [
-        "Optimization Loss (5-Seed Mean ± SD)",
-        "Global ΔR² Convergence",
-        "Validation Pearson r & Top-100 r",
+        "Training & Validation Loss (5-Seed Mean ± SD)",
+        "Global ΔR² & Transfer Score (5-Seed Mean ± SD)",
     ]
-    letters = [["a", "b", "c"], ["d", "e", "f"], ["g", "h", "i"]]
+    letters = [["a", "b"], ["c", "d"], ["e", "f"]]
 
     axes_grid = {}
     for r, stage in enumerate([1, 2, 3]):
         ax_l = fig.add_subplot(gs[r, 0])
         ax_r = fig.add_subplot(gs[r, 1])
-        ax_p = fig.add_subplot(gs[r, 2])
         draw_panel_S1_loss(ax_l, stage, show_title=False)
         draw_panel_S1_r2(ax_r, stage, show_title=False)
-        draw_panel_S1_pearson(ax_p, stage, show_title=False)
         axes_grid[(r, 0)] = ax_l
         axes_grid[(r, 1)] = ax_r
-        axes_grid[(r, 2)] = ax_p
 
         if r == 0:
-            ax_l.set_title(col_titles[0], pad=8, fontsize=7.6)
-            ax_r.set_title(col_titles[1], pad=8, fontsize=7.6)
-            ax_p.set_title(col_titles[2], pad=8, fontsize=7.6)
+            ax_l.set_title(col_titles[0], pad=8, fontsize=7.8)
+            ax_r.set_title(col_titles[1], pad=8, fontsize=7.8)
 
         cfg = STAGE_HISTORY_CFG[stage]
         pos_l = ax_l.get_position()
         y_mid = 0.5 * (pos_l.y0 + pos_l.y1)
         fig.patches.append(
             mpatches.FancyBboxPatch(
-                (0.008, pos_l.y0 + 0.004), 0.025, pos_l.height - 0.008,
+                (0.008, pos_l.y0 + 0.004), 0.026, pos_l.height - 0.008,
                 boxstyle="round,pad=0.003", facecolor=cfg["pill_color"], edgecolor="none",
                 alpha=0.14, transform=fig.transFigure, zorder=1,
             )
         )
-        fig.text(0.0205, y_mid, cfg["short"], rotation=90, ha="center", va="center",
-                 fontsize=6.1, fontweight="bold", color=cfg["pill_color"])
+        fig.text(0.021, y_mid, cfg["short"], rotation=90, ha="center", va="center",
+                 fontsize=6.2, fontweight="bold", color=cfg["pill_color"])
 
-        for c in range(3):
+        for c in range(2):
             pos = axes_grid[(r, c)].get_position()
-            fig.text(pos.x0 - 0.044, pos.y1 + 0.010, letters[r][c],
-                     fontsize=10.5, fontweight="bold", color=C_TEXT, ha="left", va="bottom")
+            fig.text(pos.x0 - 0.052, pos.y1 + 0.010, letters[r][c],
+                     fontsize=10.8, fontweight="bold", color=C_TEXT, ha="left", va="bottom")
 
     paths = save_fig(fig, "figS1_learning_curves_composed_A4", tight=False)
     plt.close(fig)
@@ -840,52 +832,12 @@ def draw_panel_S2a(ax: plt.Axes) -> None:
         ax.bar(x + (idx - 2.5) * w, vals, width=w * 0.92, color=col, label=mlbl, zorder=3)
     ax.set_xticks(x)
     ax.set_xticklabels(c_lbls, fontsize=6.4)
-    ax.set_ylabel("All-978 Landmark Pearson r")
+    ax.set_ylabel("All-978 Landmark ΔX Pearson r")
     ax.set_ylim(0, 0.42)
-    ax.set_title("Stage 1: All-978 Pearson r Across 4 Cell Cohorts", pad=6)
+    ax.set_title("Stage 1: All-978 ΔX Pearson r Across 4 Cell Cohorts", pad=6)
     ax.legend(ncol=3, loc="upper left", fontsize=5.6, columnspacing=0.8)
 
 
-def draw_panel_S2b(ax: plt.Axes) -> None:
-    """Fig. S2b: Full-LINCS HPTEC Audit (5-Seed Full-LINCS, HPTEC held out)."""
-    audit = json.load(open(TABLES_DIR / "stage1_hptec_zeroshot_audit.json"))
-    cats = [
-        "HPTEC All\n(n=192)",
-        f"TAS≥0.3\n(n={audit['hptec_tas_ge03_n']})",
-    ]
-    all978_vals = [
-        float(audit["hptec_all355_all978_r"]),
-        float(audit["hptec_tas_ge03_all978_r"]),
-    ]
-    top100_vals = [
-        float(audit["hptec_all355_top100_r"]),
-    ]
-    x2 = np.arange(len(cats))
-    ax.grid(axis="y", color=C_GRID, linewidth=0.5, linestyle="--", zorder=0)
-    ax.set_axisbelow(True)
-    b1 = ax.bar([0 - 0.17, 1.0], all978_vals, width=0.32, color=C_CONTROL, label="All-978 r", zorder=3)
-    b2 = ax.bar([0 + 0.17], top100_vals, width=0.32, color=C_PRIMARY, label="Top-100 DEG r", zorder=3)
-    for bar, v in zip(b1, all978_vals):
-        ax.text(bar.get_x() + bar.get_width() / 2, v + 0.015, f"{v:.3f}", ha="center", va="bottom",
-                fontsize=6.0, fontweight="bold", color="#92400E")
-    for bar, v in zip(b2, top100_vals):
-        ax.text(bar.get_x() + bar.get_width() / 2, v + 0.015, f"{v:.3f}", ha="center", va="bottom",
-                fontsize=6.0, fontweight="bold", color=C_PRIMARY_DARK)
-    ax.text(
-        0.975, 0.96,
-        f"5-Seed Full-LINCS (HPTEC held out)\n"
-        f"Sign Acc: {audit['hptec_all355_top100_sign_acc']*100:.1f}%\n"
-        f"Mean Cross-Cell r: {audit['mean_spec']['mean_cross_cell_r']:.3f}",
-        transform=ax.transAxes, ha="right", va="top", fontsize=5.55, color=C_TEXT,
-        bbox=dict(boxstyle="round,pad=0.26", facecolor=C_BG_TINT, edgecolor="#CBD5E1", lw=0.7),
-    )
-    ax.set_xticks(x2)
-    ax.set_xticklabels(cats, fontsize=5.8)
-    ax.set_xlim(-0.55, 1.55)
-    ax.set_ylim(0, 0.88)
-    ax.set_ylabel("Pearson r")
-    ax.set_title("Full-LINCS HPTEC Audit", pad=6)
-    ax.legend(loc="upper left", fontsize=5.7)
 
 
 # ---------------------------------------------------------------------------
@@ -904,7 +856,7 @@ S2_MILLER_MODELS = [
 ]
 
 S2_MILLER_SPECS = {
-    "wr2_vs_mean": ("Weighted R² vs. Mean", "c", (-0.115, 0.165), 0.0, "Mean baseline (0.0)"),
+    "wr2_vs_mean": ("Weighted ΔR² vs. Mean", "c", (-0.115, 0.165), 0.0, "Mean baseline (0.0)"),
     "pds_cos": ("PDS Cosine (Discrimination)", "d", (0.35, 1.06), 0.50, "Random (0.50)"),
     "effect_size_spearman": ("Effect-Size Spearman ρ", "e", (-0.28, 0.38), 0.0, "Zero (0.0)"),
 }
@@ -937,12 +889,17 @@ def draw_panel_S2_miller(ax: plt.Axes, metric: str, show_ylabels: bool = True, s
         ax.barh(i - h / 2, v_nov, height=h, color=c2, edgecolor=c1, linewidth=0.55, zorder=3)
 
         if is_main:
-            ax.text(v_all + 0.008 * (xlim[1] - xlim[0]), i + h / 2,
-                    f"{v_all:+.3f}" if ref_x == 0 else f"{v_all:.3f}",
-                    va="center", ha="left", fontsize=5.6, fontweight="bold", color=C_PRIMARY_DARK)
-            ax.text(v_nov + 0.008 * (xlim[1] - xlim[0]), i - h / 2,
-                    f"{v_nov:+.3f}" if ref_x == 0 else f"{v_nov:.3f}",
-                    va="center", ha="left", fontsize=5.4, fontweight="bold", color=C_PRIMARY)
+            span = xlim[1] - xlim[0]
+            for val_m, y_off, fsz, col_m in [
+                (v_all, i + h / 2, 5.6, C_PRIMARY_DARK),
+                (v_nov, i - h / 2, 5.4, C_PRIMARY),
+            ]:
+                is_neg = (ref_x == 0 and val_m < 0)
+                x_pos = val_m - 0.008 * span if is_neg else val_m + 0.008 * span
+                ha_m = "right" if is_neg else "left"
+                ax.text(x_pos, y_off,
+                        f"{val_m:+.3f}" if ref_x == 0 else f"{val_m:.3f}",
+                        va="center", ha=ha_m, fontsize=fsz, fontweight="bold", color=col_m)
 
     ax.set_yticks(y)
     if show_ylabels:
@@ -977,59 +934,35 @@ def save_individual_s2_miller_panel(metric: str, stem: str, letter: str) -> Tupl
 
 
 def compose_figS2_A4() -> Tuple[Path, Path]:
-    """Compose combined Fig. S2 at exact A4 width (210 mm): top a-b (Stage 1), bottom c-e (Stage 2)."""
+    """Compose compact 1x2 Fig. S2 at exact A4 width (210 mm x 88 mm): a Stage 1 All-978, b Stage 2 PDS Cosine."""
     apply_pub_style()
-    fig = plt.figure(figsize=(A4_WIDTH_IN, 7.65))  # 210 mm x 194 mm
+    fig = plt.figure(figsize=(A4_WIDTH_IN, 3.45))  # 210 mm x 88 mm
 
     gs = gridspec.GridSpec(
-        2, 1, figure=fig,
-        height_ratios=[1.0, 1.08],
-        left=0.145, right=0.968, top=0.935, bottom=0.068,
-        hspace=0.35,
+        1, 2, figure=fig,
+        width_ratios=[1.08, 1.0],
+        left=0.072, right=0.985, top=0.865, bottom=0.155,
+        wspace=0.40,
     )
 
-    # Top row: Stage 1 All-978 across 5 cohorts (a) + Full-LINCS HPTEC Audit (b)
-    gs_top = gridspec.GridSpecFromSubplotSpec(1, 2, subplot_spec=gs[0], width_ratios=[1.42, 1.0], wspace=0.26)
-    ax_a = fig.add_subplot(gs_top[0])
-    ax_b = fig.add_subplot(gs_top[1])
+    ax_a = fig.add_subplot(gs[0])
     draw_panel_S2a(ax_a)
-    draw_panel_S2b(ax_b)
+    ax_a.set_title("Stage 1: All-978 ΔX Pearson r Across 4 Cell Cohorts", pad=6, fontsize=7.6)
 
-    # Bottom row: Stage 2 Miller (2026) Calibrated State Metrics (c, d, e)
-    gs_bot = gridspec.GridSpecFromSubplotSpec(1, 3, subplot_spec=gs[1], width_ratios=[1.15, 1.0, 1.0], wspace=0.18)
-    bot_axes = []
-    for col_idx, metric in enumerate(["wr2_vs_mean", "pds_cos", "effect_size_spearman"]):
-        ax_m = fig.add_subplot(gs_bot[col_idx])
-        draw_panel_S2_miller(ax_m, metric, show_ylabels=(col_idx == 0), show_legend=(col_idx == 0))
-        bot_axes.append(ax_m)
+    ax_b = fig.add_subplot(gs[1])
+    draw_panel_S2_miller(ax_b, "pds_cos", show_ylabels=True, show_legend=True)
+    ax_b.set_title("Stage 2: PDS Cosine (Discrimination)", pad=6, fontsize=7.6)
 
-    # Subtle vertical row pills on the left margin
-    for ax_ref, label, pill_col in [
-        (ax_a, "STAGE 1\nAll-978 & HPTEC", "#475569"),
-        (bot_axes[0], "STAGE 2\nCalibrated Metrics", "#B45309"),
-    ]:
-        pos = ax_ref.get_position()
-        y_mid = 0.5 * (pos.y0 + pos.y1)
-        fig.patches.append(
-            mpatches.FancyBboxPatch(
-                (0.008, pos.y0 + 0.004), 0.026, pos.height - 0.008,
-                boxstyle="round,pad=0.003", facecolor=pill_col, edgecolor="none",
-                alpha=0.14, transform=fig.transFigure, zorder=1,
-            )
-        )
-        fig.text(0.021, y_mid, label, rotation=90, ha="center", va="center",
-                 fontsize=6.1, fontweight="bold", color=pill_col)
+    # Align legend cleanly in lower-right white space for PDS Cosine
+    h1 = mpatches.Patch(facecolor=C_PRIMARY, label="All Test (n=247)")
+    h2 = mpatches.Patch(facecolor="#F87171", edgecolor=C_PRIMARY, lw=0.55, label="Novel Drugs (n=80)")
+    ax_b.legend(handles=[h1, h2], loc="lower right", bbox_to_anchor=(0.98, 0.04),
+                fontsize=5.3, frameon=True, facecolor="white", edgecolor=C_GRID)
 
-    # Panel letters aligned consistently
     pos_a = ax_a.get_position()
     pos_b = ax_b.get_position()
-    fig.text(pos_a.x0 - 0.085, pos_a.y1 + 0.014, "a", fontsize=11.0, fontweight="bold", color=C_TEXT, ha="left", va="bottom")
-    fig.text(pos_b.x0 - 0.052, pos_b.y1 + 0.014, "b", fontsize=11.0, fontweight="bold", color=C_TEXT, ha="left", va="bottom")
-
-    for col_idx, letter in enumerate(["c", "d", "e"]):
-        pos_m = bot_axes[col_idx].get_position()
-        dx = -0.085 if col_idx == 0 else -0.018
-        fig.text(pos_m.x0 + dx, pos_m.y1 + 0.014, letter, fontsize=11.0, fontweight="bold", color=C_TEXT, ha="left", va="bottom")
+    fig.text(pos_a.x0 - 0.055, pos_a.y1 + 0.032, "a", fontsize=11.0, fontweight="bold", color=C_TEXT, ha="left", va="bottom")
+    fig.text(pos_b.x0 - 0.138, pos_b.y1 + 0.032, "b", fontsize=11.0, fontweight="bold", color=C_TEXT, ha="left", va="bottom")
 
     paths = save_fig(fig, "figS2_supplementary_benchmarks_A4", tight=False)
     plt.close(fig)
@@ -1082,7 +1015,7 @@ def compose_fig2_A4() -> Tuple[Path, Path]:
     stage_meta = [
         (0, "STAGE 1\nLINCS Pretraining", "#475569"),
         (1, "STAGE 2\nRPTEC/TERT1 Transfer", "#B45309"),
-        (2, "STAGE 3\n2,070-Gene Expansion", C_PRIMARY_DARK),
+        (2, "STAGE 3\n2,689-Gene Expansion", C_PRIMARY_DARK),
     ]
 
     for r, label, pill_col in stage_meta:
@@ -1125,35 +1058,29 @@ def generate_all() -> Dict[str, Path]:
         png, _ = save_individual_panel(fn, stem, letter, figsize=sz)
         outputs[stem] = png
 
-    # 2A. Individual Learning Curve Sub-Panels (Fig. S1a - S1i)
+    # 2A. Individual Learning Curve Sub-Panels (Fig. S1a - S1f)
     for stage, kind, stem, letter in [
         (1, "loss", "figS1a_stage1_loss_curve", "a"),
         (1, "r2", "figS1b_stage1_r2_curve", "b"),
-        (1, "pearson", "figS1c_stage1_pearson_curve", "c"),
-        (2, "loss", "figS1d_stage2_loss_curve", "d"),
-        (2, "r2", "figS1e_stage2_r2_curve", "e"),
-        (2, "pearson", "figS1f_stage2_pearson_curve", "f"),
-        (3, "loss", "figS1g_stage3_loss_curve", "g"),
-        (3, "r2", "figS1h_stage3_r2_curve", "h"),
-        (3, "pearson", "figS1i_stage3_pearson_curve", "i"),
+        (2, "loss", "figS1c_stage2_loss_curve", "c"),
+        (2, "r2", "figS1d_stage2_r2_curve", "d"),
+        (3, "loss", "figS1e_stage3_loss_curve", "e"),
+        (3, "r2", "figS1f_stage3_r2_curve", "f"),
     ]:
         outputs[stem] = save_individual_s1_panel(stage, kind, stem, letter)[0]
 
-    # 2B. Individual Supplementary Sub-Panels (Fig. S2a-S2e)
+    # 2B. Individual Supplementary Sub-Panels (Fig. S2a-S2d)
     outputs["figS2a_stage1_all978_5cohorts"] = save_individual_panel(
-        draw_panel_S2a, "figS2a_stage1_all978_5cohorts", "a", figsize=(5.0, 3.55)
+        draw_panel_S2a, "figS2a_stage1_all978_5cohorts", "a", figsize=(5.8, 3.55)
     )[0]
-    outputs["figS2b_fulllincs_hptec_audit"] = save_individual_panel(
-        draw_panel_S2b, "figS2b_fulllincs_hptec_audit", "b", figsize=(4.2, 3.55)
+    outputs["figS2b_miller_wr2_vs_mean"] = save_individual_s2_miller_panel(
+        "wr2_vs_mean", "figS2b_miller_wr2_vs_mean", "b"
     )[0]
-    outputs["figS2c_miller_wr2_vs_mean"] = save_individual_s2_miller_panel(
-        "wr2_vs_mean", "figS2c_miller_wr2_vs_mean", "c"
+    outputs["figS2c_miller_pds_cos"] = save_individual_s2_miller_panel(
+        "pds_cos", "figS2c_miller_pds_cos", "c"
     )[0]
-    outputs["figS2d_miller_pds_cos"] = save_individual_s2_miller_panel(
-        "pds_cos", "figS2d_miller_pds_cos", "d"
-    )[0]
-    outputs["figS2e_miller_effect_size"] = save_individual_s2_miller_panel(
-        "effect_size_spearman", "figS2e_miller_effect_size", "e"
+    outputs["figS2d_miller_effect_size"] = save_individual_s2_miller_panel(
+        "effect_size_spearman", "figS2d_miller_effect_size", "d"
     )[0]
 
     # 3. Final A4-Width Composed Figures (in exact sequential order: Fig. 2, Fig. S1, Fig. S2)

@@ -1,0 +1,5 @@
+disease,n_library,n_top10_fdr,n_top5_fdr,n_gate1_rev_lineage,n_gate2_pre_dedup,n_gate2_dropped_nonclin,n_gate2_dropped_steroid,n_gate2_dropped_topical_vet,n_gate2_dropped_known_renal,n_gate2_dedup_removed,n_gate2_repurp_dedup,n_gate3_dropped_diril,n_gate3_dropped_cyto,n_gate3_dropped_inj,n_gate3_dropped_medchem,n_gate3_safe,n_gate4_complement,n_curated_main
+DKD,6611,662,331,517,100,315,61,21,20,20,80,2,9,42,11,16,15,3
+CKD_Fibrosis,6611,662,331,572,113,342,64,32,21,20,93,4,11,42,13,23,20,3
+LN,6611,662,331,387,70,267,17,17,16,10,60,4,6,32,7,11,9,3
+FSGS,6611,425,331,308,61,156,57,22,12,15,46,1,15,21,3,6,4,3

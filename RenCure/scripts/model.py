@@ -458,7 +458,7 @@ class RenalPerturbNetCore(nn.Module):
 
         z_p_inter = z_pert * g_d
         if self.cfg.use_ema_center:
-            if self.training:
+            if self.training and not getattr(self, "freeze_ema", False):
                 batch_mean = z_p_inter.detach().mean(dim=0)
                 if not bool(self.ema_initialized.item()):
                     self.mu_ema.copy_(batch_mean)
@@ -1257,3 +1257,281 @@ class RenalTransferModel(nn.Module):
         out["dx_l1"] = dx_l1
         out["dx_hat"] = dx_cal
         return out
+
+
+# ==============================================================================
+# Stage 2 v2: Four-Tier Parameter-Locked Anti-Collapse Renal Transfer Model
+# ==============================================================================
+
+class RenalTransferModelV2(nn.Module):
+    """RenCure-v2 Stage 2 transfer wrapper with strict four-tier parameter locking.
+
+    Key v2 upgrades over RenalTransferModel:
+      - Freezes core.mu_ema buffer (zero drift during Stage 2 fine-tuning).
+      - Explicit 100%-coverage four-tier parameter split (asserted at init):
+          * Tier 0 (frozen, lr=0): single-cell-line basal/encoder channels
+            (cell_basal_*, x0_enc, p0_enc, x0_ln, p0_ln, gtex_ln) to prevent
+            drug-independent constant offset (offset_ratio collapse) and protect
+            cross-cell-type conditioning slope (aPT/POD/FIB/MC/GEnC).
+          * Tier 1 (strong lock, lr=4e-6, w_l2sp=0.75): molecular semantics &
+            dose/activity scaling (ecfp_branch, drug_*, dt_film, pert_ln,
+            w_pos/b_amp/w_d/b_d, shared_head, act_gate_head).
+          * Tier 2 (medium-strong anchor, lr=1e-5, w_l2sp=0.35): gene interaction,
+            decoder & stress head (coexpr_head, grn_*, w_inter_*, linear_p0_scale,
+            cell_gate_*, stress_head, w_hd, b_hd, lambda_scale, alpha_x0).
+          * Tier 3 (controlled lightweight adapter, lr=2e-4): gamma_gene clamped
+            to [0.2, 3.0], L2-penalized beta_gene, rank-16 bias-free residual adapter.
+    """
+
+    TIER0_PREFIXES = (
+        "core.cell_basal_p0_skip",
+        "core.cell_basal_x0_skip",
+        "core.cell_basal_mlp",
+        "core.x0_enc",
+        "core.p0_enc",
+        "core.x0_ln",
+        "core.p0_ln",
+        "core.gtex_ln",
+    )
+    TIER1_PREFIXES = (
+        "core.ecfp_branch",
+        "core.drug_proj",
+        "core.drug_res",
+        "core.drug_ln",
+        "core.dt_film",
+        "core.dose_mlp",
+        "core.pert_ln",
+        "core.w_pos",
+        "core.b_amp",
+        "core.w_d",
+        "core.b_d",
+        "core.shared_head",
+        "core.act_gate_head",
+    )
+    TIER2_PREFIXES = (
+        "core.coexpr_head",
+        "core.grn_head",
+        "core.grn_scale",
+        "core.w_inter_down",
+        "core.w_inter_up",
+        "core.linear_p0_scale",
+        "core.cell_gate_mlp",
+        "core.cell_gate_skip",
+        "core.stress_head",
+        "core.w_hd",
+        "core.b_hd",
+        "core.lambda_scale",
+        "core.alpha_x0",
+    )
+    TIER3_PREFIXES = (
+        "gamma_gene",
+        "beta_gene",
+        "adapter",
+    )
+
+    def __init__(
+        self,
+        stage1_core: RenalPerturbNetCore,
+        adapter_rank: int = 16,
+        adapter_dropout: float = 0.15,
+        freeze_tier0: bool = True,
+    ) -> None:
+        super().__init__()
+        self.core = copy.deepcopy(stage1_core)
+        self.core.freeze_ema = True
+        self.adapter_rank = int(adapter_rank)
+        dim = self.core.cfg.landmark_dim
+        self.gamma_gene = nn.Parameter(torch.ones(dim, dtype=torch.float32))
+        self.beta_gene = nn.Parameter(torch.zeros(dim, dtype=torch.float32))
+        # Bias-free final projection prevents injecting a drug-independent constant offset
+        self.adapter = nn.Sequential(
+            nn.Linear(dim, adapter_rank, bias=True),
+            nn.LayerNorm(adapter_rank),
+            nn.GELU(),
+            nn.Dropout(adapter_dropout),
+            nn.Linear(adapter_rank, dim, bias=False),
+        )
+        nn.init.normal_(self.adapter[0].weight, mean=0.0, std=0.02)
+        nn.init.zeros_(self.adapter[0].bias)
+        nn.init.zeros_(self.adapter[4].weight)
+
+        if freeze_tier0:
+            for n, param in self.named_parameters():
+                if any(n.startswith(pref) for pref in self.TIER0_PREFIXES):
+                    param.requires_grad = False
+
+        # Assert 100% parameter coverage on initialization
+        _ = self.split_four_tier_params()
+
+    def split_four_tier_params(self) -> Dict[str, list]:
+        tiers: Dict[str, list] = {"tier0": [], "tier1": [], "tier2": [], "tier3": []}
+        unmapped = []
+        for n, param in self.named_parameters():
+            matched = []
+            if any(n.startswith(p) for p in self.TIER0_PREFIXES):
+                matched.append("tier0")
+            if any(n.startswith(p) for p in self.TIER1_PREFIXES):
+                matched.append("tier1")
+            if any(n.startswith(p) for p in self.TIER2_PREFIXES):
+                matched.append("tier2")
+            if any(n.startswith(p) for p in self.TIER3_PREFIXES):
+                matched.append("tier3")
+            if len(matched) != 1:
+                unmapped.append((n, matched))
+            else:
+                tiers[matched[0]].append((n, param))
+        assert len(unmapped) == 0, f"Unmapped or ambiguously mapped parameters in RenalTransferModelV2: {unmapped}"
+        return tiers
+
+    def forward(
+        self,
+        unimol: torch.Tensor,
+        ecfp4: torch.Tensor,
+        rdkit_desc: torch.Tensor,
+        dose_uM: torch.Tensor,
+        time_h: torch.Tensor,
+        x0: torch.Tensor,
+        p0: torch.Tensor,
+        h_gtex: Optional[torch.Tensor] = None,
+    ) -> Dict[str, torch.Tensor]:
+        out = self.core(unimol, ecfp4, rdkit_desc, dose_uM, time_h, x0, p0, h_gtex=h_gtex)
+        dx_l1 = out["dx_hat"]
+        gamma = torch.clamp(self.gamma_gene, min=0.2, max=3.0)
+        ad_res = self.adapter(dx_l1)
+        dx_cal = gamma.unsqueeze(0) * dx_l1 + self.beta_gene.unsqueeze(0) + ad_res
+        out["dx_l1"] = dx_l1
+        out["adapter_res"] = ad_res
+        out["dx_hat"] = dx_cal
+        return out
+
+
+# =============================================================================
+# RenCure-v2: Compartment-Aware Pure Healthy Kidney Translator & Stage 3 Hybrid
+# =============================================================================
+
+class CompartmentCoreGeneTranslatorV2(nn.Module):
+    """Pure healthy human kidney 978 LM -> D_nonlm translator in linear log2(CPM+1) z-score space.
+
+    Injects learnable Compartment + Procurement embeddings:
+      - Additive cond_bias isolates compartment/procurement baseline means (cancels in finite diff).
+      - FiLM modulation (scale/shift) lets each kidney compartment modulate co-expression Jacobians.
+    """
+
+    def __init__(
+        self,
+        in_dim: int = 978,
+        out_dim: int = 6966,
+        hidden_dim: int = 1024,
+        n_compartments: int = 10,
+        n_procurements: int = 4,
+        cond_dim: int = 32,
+        dropout: float = 0.15,
+    ) -> None:
+        super().__init__()
+        self.in_dim = in_dim
+        self.out_dim = out_dim
+        self.n_compartments = n_compartments
+        self.n_procurements = n_procurements
+
+        self.comp_emb = nn.Embedding(n_compartments, cond_dim)
+        self.proc_emb = nn.Embedding(n_procurements, cond_dim)
+        nn.init.normal_(self.comp_emb.weight, mean=0.0, std=0.02)
+        nn.init.normal_(self.proc_emb.weight, mean=0.0, std=0.02)
+
+        self.linear_skip = nn.Linear(in_dim, out_dim)
+        self.cond_bias = nn.Linear(2 * cond_dim, out_dim, bias=False)
+        nn.init.zeros_(self.cond_bias.weight)
+
+        self.in_proj = nn.Sequential(
+            nn.LayerNorm(in_dim),
+            nn.Linear(in_dim, hidden_dim),
+            nn.GELU(),
+            nn.Dropout(dropout),
+        )
+        self.cond_film = nn.Linear(2 * cond_dim, 2 * hidden_dim)
+        nn.init.zeros_(self.cond_film.weight)
+        nn.init.zeros_(self.cond_film.bias)
+
+        self.blocks = nn.ModuleList([
+            PreNormSwiGLUBlock(hidden_dim, hidden_dim, dropout),
+            PreNormSwiGLUBlock(hidden_dim, hidden_dim, dropout),
+        ])
+        self.out_head = nn.Sequential(
+            nn.LayerNorm(hidden_dim),
+            nn.Linear(hidden_dim, out_dim),
+        )
+        nn.init.normal_(self.out_head[1].weight, mean=0.0, std=1e-3)
+        nn.init.zeros_(self.out_head[1].bias)
+
+    def forward(
+        self,
+        x_rna978_z: torch.Tensor,
+        comp_id: Optional[torch.Tensor] = None,
+        proc_id: Optional[torch.Tensor] = None,
+    ) -> torch.Tensor:
+        B = x_rna978_z.shape[0]
+        if comp_id is None:
+            comp_id = torch.full((B,), self.n_compartments - 1, dtype=torch.long, device=x_rna978_z.device)
+        if proc_id is None:
+            proc_id = torch.full((B,), self.n_procurements - 1, dtype=torch.long, device=x_rna978_z.device)
+        cond = torch.cat([self.comp_emb(comp_id), self.proc_emb(proc_id)], dim=-1)
+        h = self.in_proj(x_rna978_z)
+        film = self.cond_film(cond)
+        gamma_f, beta_f = film.chunk(2, dim=-1)
+        h = h * (1.0 + 0.25 * torch.tanh(gamma_f)) + beta_f
+        for blk in self.blocks:
+            h = blk(h)
+        return self.linear_skip(x_rna978_z) + self.cond_bias(cond) + self.out_head(h)
+
+
+class Stage3HybridTranslatorV2(nn.Module):
+    """RenCure-v2 Stage 3 Hybrid Translator (anti-bypass, physical log2 scale consistent):
+      - Unfrozen CompartmentCoreGeneTranslatorV2 (fine-tuned with low-LR L2-SP).
+      - Variance-checked gamma_out >= 0.35 with L2 prior toward 1.0.
+      - Low-rank linear residual delta_res (rank=32), no nonlinear nl_res bypass.
+    """
+
+    def __init__(
+        self,
+        base_core: CompartmentCoreGeneTranslatorV2,
+        nonlm_std: np.ndarray,
+        in_dim: int = 978,
+        out_dim: int = 6966,
+        res_rank: int = 32,
+        gamma_min: float = 0.35,
+        gamma_max: float = 2.50,
+    ) -> None:
+        super().__init__()
+        self.core = copy.deepcopy(base_core)
+        self.gamma_min = float(gamma_min)
+        self.gamma_max = float(gamma_max)
+        self.register_buffer("nonlm_std", torch.from_numpy(np.maximum(nonlm_std.astype(np.float32), 1e-4)))
+        self.gamma_out = nn.Parameter(torch.full((out_dim,), 0.85, dtype=torch.float32))
+        self.delta_down = nn.Linear(in_dim, res_rank, bias=False)
+        self.delta_up = nn.Linear(res_rank, out_dim, bias=True)
+        nn.init.normal_(self.delta_down.weight, mean=0.0, std=0.02)
+        nn.init.zeros_(self.delta_up.weight)
+        nn.init.zeros_(self.delta_up.bias)
+
+    def effective_gamma(self) -> torch.Tensor:
+        return torch.clamp(self.gamma_out, min=self.gamma_min, max=self.gamma_max)
+
+    def forward_delta(
+        self,
+        x0_z: torch.Tensor,
+        dx_978: torch.Tensor,
+        rna_std: torch.Tensor,
+        lm_valid: torch.Tensor,
+        comp_id: Optional[torch.Tensor] = None,
+        proc_id: Optional[torch.Tensor] = None,
+    ) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
+        dx_z = (dx_978 / rna_std) * lm_valid
+        y0 = self.core(x0_z, comp_id, proc_id)
+        y1 = self.core(x0_z + dx_z, comp_id, proc_id)
+        # Convert z-score delta back to physical log2(CPM+1) delta scale
+        dy_renal = (y1 - y0) * self.nonlm_std.unsqueeze(0)
+        dx_m = dx_978 * lm_valid
+        res = self.delta_up(self.delta_down(dx_m))
+        gamma = self.effective_gamma()
+        pred = gamma.unsqueeze(0) * dy_renal + res
+        return pred, dy_renal, res

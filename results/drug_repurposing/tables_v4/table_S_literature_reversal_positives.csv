@@ -1,0 +1,91 @@
+disease,drug,lib_name,inchikey_14,clinical_phase,moa_class,target_signature_pathway,literature_basis
+DKD,bi-2536,bi-2536,XQVVPGYIWAGRNI,Phase 2,BET_PLKi,NF-kB / Super-enhancer / Mesangial ECM & Inflammation,Morgado-Pascual Front Pharmacol 2019; Kidney Int BET/PLK studies
+DKD,apabetalone,apabetalone,NETXMUIMUZJUTB,Phase 3,BET_PLKi,NF-kB / Super-enhancer / Mesangial ECM & Inflammation,Morgado-Pascual Front Pharmacol 2019; Kidney Int BET/PLK studies
+DKD,baricitinib,baricitinib,XUZMWHLSFXCVMG,Launched,RTK_JAKi,JAK-STAT / PDGFR / FGFR Inflammation & Mesangial ECM,Brosius/Tuttle Lancet 2018; Liu JASN 2017; Lassila JASN 2005
+DKD,imatinib,imatinib,KTUFNOKKBVMGRW,Launched,RTK_JAKi,JAK-STAT / PDGFR / FGFR Inflammation & Mesangial ECM,Brosius/Tuttle Lancet 2018; Liu JASN 2017; Lassila JASN 2005
+DKD,bardoxolone-methyl,bardoxolone-methyl,WPTTVJLTNAWYAO,Phase 3,Nrf2_SIRT,Nrf2/ARE Antioxidant & NF-kB Inflammatory Reversal,Zoja/Pergola DKD trials; Zheng Diabetes 2011; SIRT1 renal models
+DKD,bardoxolone,bardoxolone,TXGZJQLMVSIZEI,Phase 1,Nrf2_SIRT,Nrf2/ARE Antioxidant & NF-kB Inflammatory Reversal,Zoja/Pergola DKD trials; Zheng Diabetes 2011; SIRT1 renal models
+DKD,resveratrol,resveratrol,LUKBXSAWLPMMSZ,Launched,Nrf2_SIRT,Nrf2/ARE Antioxidant & NF-kB Inflammatory Reversal,Zoja/Pergola DKD trials; Zheng Diabetes 2011; SIRT1 renal models
+DKD,berberine,berberine,YBHILYKTIRIUTE,Launched,Nrf2_SIRT,Nrf2/ARE Antioxidant & NF-kB Inflammatory Reversal,Zoja/Pergola DKD trials; Zheng Diabetes 2011; SIRT1 renal models
+DKD,sulforaphane,sulforaphane,SUVMJBTUFCVSAD,Phase 2,Nrf2_SIRT,Nrf2/ARE Antioxidant & NF-kB Inflammatory Reversal,Zoja/Pergola DKD trials; Zheng Diabetes 2011; SIRT1 renal models
+DKD,dimethyl-fumarate,dimethyl-fumarate,LDCRTTXIJACKKU,Launched,Nrf2_SIRT,Nrf2/ARE Antioxidant & NF-kB Inflammatory Reversal,Zoja/Pergola DKD trials; Zheng Diabetes 2011; SIRT1 renal models
+DKD,selonsertib,selonsertib,YIDDLAAKOYYGJG,Phase 2,ROCK_ASK1i,Rho-ROCK / ASK1 Stress & Fibrotic Transcription Inhibition,Komers DKD ROCK models; ASK1 DKD Phase 2
+DKD,fasudil,fasudil,NGOGFTYYXHNFQH,Launched,ROCK_ASK1i,Rho-ROCK / ASK1 Stress & Fibrotic Transcription Inhibition,Komers DKD ROCK models; ASK1 DKD Phase 2
+DKD,pioglitazone,pioglitazone,HYAFETHFCAUJAY,Launched,PPAR_ag,"PT FAO / Mitochondrial Metabolism & TGF-b/ECM (PPARGC1A, CPT1A)",Kang & Susztak Nat Med 2015; Agrawal JASN 2016
+DKD,fenofibrate,fenofibrate,YMTINGFKWWXKFG,Launched,PPAR_ag,"PT FAO / Mitochondrial Metabolism & TGF-b/ECM (PPARGC1A, CPT1A)",Kang & Susztak Nat Med 2015; Agrawal JASN 2016
+DKD,bezafibrate,bezafibrate,IIBYAHWJQTYFKB,Launched,PPAR_ag,"PT FAO / Mitochondrial Metabolism & TGF-b/ECM (PPARGC1A, CPT1A)",Kang & Susztak Nat Med 2015; Agrawal JASN 2016
+DKD,pemafibrate,pemafibrate,ZHKNLJLMDFQVHJ,Phase 3,PPAR_ag,"PT FAO / Mitochondrial Metabolism & TGF-b/ECM (PPARGC1A, CPT1A)",Kang & Susztak Nat Med 2015; Agrawal JASN 2016
+DKD,saroglitazar,saroglitazar,MRWFZSLZNUJVQW,Launched,PPAR_ag,"PT FAO / Mitochondrial Metabolism & TGF-b/ECM (PPARGC1A, CPT1A)",Kang & Susztak Nat Med 2015; Agrawal JASN 2016
+DKD,obeticholic-acid,obeticholic-acid,ZXERDUOLZKYMJM,Launched,FXR_ag,"Renal Lipid Metabolism, Oxidative Stress & Fibrosis (FXR/SREBP)",Jiang Diabetes 2007; Wang JBC 2010; Gai Kidney Int 2017
+DKD,paricalcitol,paricalcitol,BPKAHTKRCLCHEA,Launched,VDR_ag,RAAS / TGF-b / Podocyte Slit-Diaphragm & NF-kB Suppression,Zhang PNAS 2008; Tan JASN 2006; VDR agonist DKD/FSGS studies
+DKD,calcitriol,calcitriol,GMRQFYUYWCNGIN,Launched,VDR_ag,RAAS / TGF-b / Podocyte Slit-Diaphragm & NF-kB Suppression,Zhang PNAS 2008; Tan JASN 2006; VDR agonist DKD/FSGS studies
+DKD,dasatinib,dasatinib,ZBNZXTGUTAYRHI,Launched,Senolytic,Senescent Renal Cell Clearance (SASP / p16 / p21),Hickson EBioMedicine 2019 DKD senolytic trial
+DKD,vorinostat,vorinostat,WAEXFXRVDQXREF,Launched,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+CKD_Fibrosis,vorinostat,vorinostat,WAEXFXRVDQXREF,Launched,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+CKD_Fibrosis,entinostat,entinostat,INVTYAOGFAGBOE,Phase 3,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+CKD_Fibrosis,trichostatin-a,trichostatin-a,RTKIYFITIVXBLE,Phase 1,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+CKD_Fibrosis,panobinostat,panobinostat,FPOHNWQLNRZRFC,Launched,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+CKD_Fibrosis,otx015,otx015,GNMUEVRJHCWKTO,Phase 1/Phase 2,Epig_BET_EZH2,Super-enhancer / H3K27me3 / DNAm Fibrosis Transcriptome,Zhou JASN 2017; Morgado-Pascual JASN 2019; Bechtel Nat Med 2010
+CKD_Fibrosis,tazemetostat,tazemetostat,NSQSAUGJQHDYNO,Launched,Epig_BET_EZH2,Super-enhancer / H3K27me3 / DNAm Fibrosis Transcriptome,Zhou JASN 2017; Morgado-Pascual JASN 2019; Bechtel Nat Med 2010
+CKD_Fibrosis,decitabine,decitabine,XAUDJQYHKZQPEU,Launched,Epig_BET_EZH2,Super-enhancer / H3K27me3 / DNAm Fibrosis Transcriptome,Zhou JASN 2017; Morgado-Pascual JASN 2019; Bechtel Nat Med 2010
+CKD_Fibrosis,azacitidine,azacitidine,NMUSYJAQQFHJEW,Launched,Epig_BET_EZH2,Super-enhancer / H3K27me3 / DNAm Fibrosis Transcriptome,Zhou JASN 2017; Morgado-Pascual JASN 2019; Bechtel Nat Med 2010
+CKD_Fibrosis,ly2157299,ly2157299,IVRXNBXKWIJUQB,Phase 2/Phase 3,TGFb_Smad3i,TGF-b / Smad3 Master Fibrosis Transcriptome Suppression,Li JASN 2010; Petersen Kidney Int 2008; UUO ALK5/Smad3 studies
+CKD_Fibrosis,nintedanib,nintedanib,XZXHXSATPCNXJR,Launched,RTK_Src_EGFRi,PDGFR / FGFR / EGFR / Src Myofibroblast Activation Blockade,Liu JASN 2017; Liu JASN 2012 (EGFR); Yan Kidney Int 2016 (Src)
+CKD_Fibrosis,imatinib,imatinib,KTUFNOKKBVMGRW,Launched,RTK_Src_EGFRi,PDGFR / FGFR / EGFR / Src Myofibroblast Activation Blockade,Liu JASN 2017; Liu JASN 2012 (EGFR); Yan Kidney Int 2016 (Src)
+CKD_Fibrosis,dasatinib,dasatinib,ZBNZXTGUTAYRHI,Launched,RTK_Src_EGFRi,PDGFR / FGFR / EGFR / Src Myofibroblast Activation Blockade,Liu JASN 2017; Liu JASN 2012 (EGFR); Yan Kidney Int 2016 (Src)
+CKD_Fibrosis,saracatinib,saracatinib,OUKYUETWWIPKQR,Phase 2/Phase 3,RTK_Src_EGFRi,PDGFR / FGFR / EGFR / Src Myofibroblast Activation Blockade,Liu JASN 2017; Liu JASN 2012 (EGFR); Yan Kidney Int 2016 (Src)
+CKD_Fibrosis,erlotinib,erlotinib,AAKJLRGGTJKAMG,Launched,RTK_Src_EGFRi,PDGFR / FGFR / EGFR / Src Myofibroblast Activation Blockade,Liu JASN 2017; Liu JASN 2012 (EGFR); Yan Kidney Int 2016 (Src)
+CKD_Fibrosis,gefitinib,gefitinib,XGALLCVXEZPNRQ,Launched,RTK_Src_EGFRi,PDGFR / FGFR / EGFR / Src Myofibroblast Activation Blockade,Liu JASN 2017; Liu JASN 2012 (EGFR); Yan Kidney Int 2016 (Src)
+CKD_Fibrosis,trametinib,trametinib,LIRYPHYGHXZJBZ,Launched,RTK_Src_EGFRi,PDGFR / FGFR / EGFR / Src Myofibroblast Activation Blockade,Liu JASN 2017; Liu JASN 2012 (EGFR); Yan Kidney Int 2016 (Src)
+CKD_Fibrosis,fasudil,fasudil,NGOGFTYYXHNFQH,Launched,ROCK_p38i,Myofibroblast Rho-ROCK & p38 MAPK Stress Reversal,Nagatoya Kidney Int 2002; Stambe JASN 2004; UUO ROCK/p38 studies
+CKD_Fibrosis,verteporfin,verteporfin,VLGTZPSSBIXGAI,Launched,Wnt_Notch_YAPi,"Wnt/beta-catenin, Notch & YAP/TAZ Developmental Fibrosis Axis",Hao JASN 2011; Bielesz JCI 2010; Szeto JASN 2016
+CKD_Fibrosis,fenofibrate,fenofibrate,YMTINGFKWWXKFG,Launched,PPAR_ag,"PT FAO / Mitochondrial Metabolism & TGF-b/ECM (PPARGC1A, CPT1A)",Kang & Susztak Nat Med 2015; Agrawal JASN 2016
+CKD_Fibrosis,navitoclax,navitoclax,JLYAXFNOILIKPP,Phase 2,Senolytic_STAT3,Senescence / BCL-2 & STAT3 Fibrotic Signaling Blockade,Hickson EBioMedicine 2019; Niclosamide UUO STAT3 models
+CKD_Fibrosis,niclosamide,niclosamide,RJMUSRYZPJIFPJ,Launched,Senolytic_STAT3,Senescence / BCL-2 & STAT3 Fibrotic Signaling Blockade,Hickson EBioMedicine 2019; Niclosamide UUO STAT3 models
+LN,dexamethasone,betamethasone,UREBDLICKHMUKA,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+LN,prednisolone,prednisolone,OIGNJSKKLXVSLS,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+LN,methylprednisolone,methylprednisolone,VHRSUDSXCMQTMA,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+LN,hydrocortisone,hydrocortisone,JYGXADMDTFJGBT,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+LN,budesonide,budesonide,VOVIALXJUBGFJZ,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+LN,triamcinolone,triamcinolone,GFNANZIMVAIWHM,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+LN,baricitinib,baricitinib,XUZMWHLSFXCVMG,Launched,JAKi,JAK-STAT / Type-I IFN / ISG Transcriptome Suppression,Wallace Lancet 2018; Ripoll/Furumoto MRL/lpr JAKi studies
+LN,tofacitinib,tofacitinib,UJLAWZDWDVHWOW,Launched,JAKi,JAK-STAT / Type-I IFN / ISG Transcriptome Suppression,Wallace Lancet 2018; Ripoll/Furumoto MRL/lpr JAKi studies
+LN,ruxolitinib,ruxolitinib,HFNKQEVNSGCOJV,Launched,JAKi,JAK-STAT / Type-I IFN / ISG Transcriptome Suppression,Wallace Lancet 2018; Ripoll/Furumoto MRL/lpr JAKi studies
+LN,upadacitinib,upadacitinib,WYQFJHHDOKWSHR,Launched,JAKi,JAK-STAT / Type-I IFN / ISG Transcriptome Suppression,Wallace Lancet 2018; Ripoll/Furumoto MRL/lpr JAKi studies
+LN,filgotinib,filgotinib,RIJLVEAXPNLDTC,Phase 3,JAKi,JAK-STAT / Type-I IFN / ISG Transcriptome Suppression,Wallace Lancet 2018; Ripoll/Furumoto MRL/lpr JAKi studies
+LN,peficitinib,peficitinib,DREIJXJRTLTGJC,Launched,JAKi,JAK-STAT / Type-I IFN / ISG Transcriptome Suppression,Wallace Lancet 2018; Ripoll/Furumoto MRL/lpr JAKi studies
+LN,fostamatinib,fostamatinib,GKDRMWXFWHEQQT,Launched,SYK_BTKi,SYK / BTK FcR-BCR Downstream Inflammatory Signaling,Bahjat/Smith LN models; Chalmers Arthritis Res Ther 2016
+LN,r406,r406,NHHQJBCNYHBUSI,Phase 1,SYK_BTKi,SYK / BTK FcR-BCR Downstream Inflammatory Signaling,Bahjat/Smith LN models; Chalmers Arthritis Res Ther 2016
+LN,ibrutinib,ibrutinib,XYFPWWZEPKGCCK,Launched,SYK_BTKi,SYK / BTK FcR-BCR Downstream Inflammatory Signaling,Bahjat/Smith LN models; Chalmers Arthritis Res Ther 2016
+LN,acalabrutinib,acalabrutinib,WDENQIQQYWYTPO,Launched,SYK_BTKi,SYK / BTK FcR-BCR Downstream Inflammatory Signaling,Bahjat/Smith LN models; Chalmers Arthritis Res Ther 2016
+LN,evobrutinib,evobrutinib,QUIWHXQETADMGN,Phase 2,SYK_BTKi,SYK / BTK FcR-BCR Downstream Inflammatory Signaling,Bahjat/Smith LN models; Chalmers Arthritis Res Ther 2016
+LN,fenebrutinib,fenebrutinib,WNEODWDFDXWOLU,Phase 2,SYK_BTKi,SYK / BTK FcR-BCR Downstream Inflammatory Signaling,Bahjat/Smith LN models; Chalmers Arthritis Res Ther 2016
+LN,bortezomib,bortezomib,GXJABQQUPOEUTA,Launched,Prot_NFkBi,Proteasome / NF-kB / NLRP3 Inflammasome Suppression,Neubert Nat Med 2008; Bortezomib/MCC950/triptolide LN models
+LN,carfilzomib,carfilzomib,BLMPQMFVWMYDKT,Launched,Prot_NFkBi,Proteasome / NF-kB / NLRP3 Inflammasome Suppression,Neubert Nat Med 2008; Bortezomib/MCC950/triptolide LN models
+LN,ixazomib,ixazomib,MXAYKZJJDUDWDS,Launched,Prot_NFkBi,Proteasome / NF-kB / NLRP3 Inflammasome Suppression,Neubert Nat Med 2008; Bortezomib/MCC950/triptolide LN models
+LN,parthenolide,parthenolide,KTEXNACQROZXEV,Phase 1,Prot_NFkBi,Proteasome / NF-kB / NLRP3 Inflammasome Suppression,Neubert Nat Med 2008; Bortezomib/MCC950/triptolide LN models
+LN,triptolide,triptolide,DFBIRQPKNDILPW,Phase 3,Prot_NFkBi,Proteasome / NF-kB / NLRP3 Inflammasome Suppression,Neubert Nat Med 2008; Bortezomib/MCC950/triptolide LN models
+LN,vorinostat,vorinostat,WAEXFXRVDQXREF,Launched,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+LN,trichostatin-a,trichostatin-a,RTKIYFITIVXBLE,Phase 1,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+LN,sirolimus,sirolimus,QFJCIRLUMZQUOT,Launched,mTORi,"mTORC1 Hyperactivation, Hypertrophy & Autophagy Restoration",Godel JCI 2011; Inoki JCI 2011; Rapamycin FSGS/podocyte studies
+LN,everolimus,everolimus,HKVAMNSJSFKALM,Launched,mTORi,"mTORC1 Hyperactivation, Hypertrophy & Autophagy Restoration",Godel JCI 2011; Inoki JCI 2011; Rapamycin FSGS/podocyte studies
+FSGS,dexamethasone,betamethasone,UREBDLICKHMUKA,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+FSGS,prednisolone,prednisolone,OIGNJSKKLXVSLS,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+FSGS,methylprednisolone,methylprednisolone,VHRSUDSXCMQTMA,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+FSGS,hydrocortisone,hydrocortisone,JYGXADMDTFJGBT,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+FSGS,budesonide,budesonide,VOVIALXJUBGFJZ,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+FSGS,triamcinolone,triamcinolone,GFNANZIMVAIWHM,Launched,GC,GR Transrepression of NF-kB / AP-1 / IFN & Podocyte Stabilization,First-line clinical SoC; Agrawal JASN 2016 podocyte RNA-seq
+FSGS,tretinoin,isotretinoin,SHGAZHPCJJPHSC,Launched,Retinoid,"RAR/RXR Podocyte Differentiation (NPHS1, NPHS2, SYNPO, WT1)",He JCI 2007; Vaughan Kidney Int 2005; Mallipattu JCI 2014
+FSGS,tamibarotene,tamibarotene,MUTNCGKQJGXKEM,Launched,Retinoid,"RAR/RXR Podocyte Differentiation (NPHS1, NPHS2, SYNPO, WT1)",He JCI 2007; Vaughan Kidney Int 2005; Mallipattu JCI 2014
+FSGS,acitretin,acitretin,IHUNBGSDBOWDMA,Launched,Retinoid,"RAR/RXR Podocyte Differentiation (NPHS1, NPHS2, SYNPO, WT1)",He JCI 2007; Vaughan Kidney Int 2005; Mallipattu JCI 2014
+FSGS,bexarotene,bexarotene,NAVMQTYZDKMPEU,Launched,Retinoid,"RAR/RXR Podocyte Differentiation (NPHS1, NPHS2, SYNPO, WT1)",He JCI 2007; Vaughan Kidney Int 2005; Mallipattu JCI 2014
+FSGS,pioglitazone,pioglitazone,HYAFETHFCAUJAY,Launched,PPAR_ag,"PT FAO / Mitochondrial Metabolism & TGF-b/ECM (PPARGC1A, CPT1A)",Kang & Susztak Nat Med 2015; Agrawal JASN 2016
+FSGS,calcitriol,calcitriol,GMRQFYUYWCNGIN,Launched,VDR_ag,RAAS / TGF-b / Podocyte Slit-Diaphragm & NF-kB Suppression,Zhang PNAS 2008; Tan JASN 2006; VDR agonist DKD/FSGS studies
+FSGS,paricalcitol,paricalcitol,BPKAHTKRCLCHEA,Launched,VDR_ag,RAAS / TGF-b / Podocyte Slit-Diaphragm & NF-kB Suppression,Zhang PNAS 2008; Tan JASN 2006; VDR agonist DKD/FSGS studies
+FSGS,vorinostat,vorinostat,WAEXFXRVDQXREF,Launched,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+FSGS,trichostatin-a,trichostatin-a,RTKIYFITIVXBLE,Phase 1,HDACi,"ECM / Fibrosis / Oxidative Stress (COL1A1, FN1, ACTA2)",Advani JASN 2011; Liu JASN 2013; Pang JPET 2009; Reilly J Immunol
+FSGS,sirolimus,sirolimus,QFJCIRLUMZQUOT,Launched,mTORi,"mTORC1 Hyperactivation, Hypertrophy & Autophagy Restoration",Godel JCI 2011; Inoki JCI 2011; Rapamycin FSGS/podocyte studies
+FSGS,everolimus,everolimus,HKVAMNSJSFKALM,Launched,mTORi,"mTORC1 Hyperactivation, Hypertrophy & Autophagy Restoration",Godel JCI 2011; Inoki JCI 2011; Rapamycin FSGS/podocyte studies
+FSGS,triptolide,triptolide,DFBIRQPKNDILPW,Phase 3,Notch_Wnt_NFkB,Podocyte Notch1 / Wnt / NF-kB Injury Reversal,Niranjan Nat Med 2008; Dai JASN 2009; Triptolide FSGS models
+FSGS,niclosamide,niclosamide,RJMUSRYZPJIFPJ,Launched,Notch_Wnt_NFkB,Podocyte Notch1 / Wnt / NF-kB Injury Reversal,Niranjan Nat Med 2008; Dai JASN 2009; Triptolide FSGS models
+FSGS,fasudil,fasudil,NGOGFTYYXHNFQH,Launched,TGFb_ROCKi,TGF-b / ALK5 & Rho-ROCK Podocyte Cytoskeletal Reversal,Petersen Kidney Int 2008; Komers/Matavelli ROCK models

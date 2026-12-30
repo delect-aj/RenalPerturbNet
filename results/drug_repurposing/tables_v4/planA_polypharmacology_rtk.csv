@@ -1,0 +1,97 @@
+drug,category,n_axes,n_targets,ckd_rev_z
+AC-710,PDGFR-selective,1,5,1.6166
+ACTB-1003,KDR-selective,1,2,0.0427
+AEE788,Multi-RTK (2-3 axes),2,6,2.0043
+altiratinib,KDR-selective,1,6,0.8325
+amuvatinib,PDGFR-selective,1,4,-0.6642
+anlotinib,Multi-RTK (2-3 axes),2,2,1.2405
+apatinib,KDR-selective,1,4,-0.3511
+avapritinib,PDGFR-selective,1,2,-0.8928
+axitinib,KDR-selective,1,5,1.3104
+AZD4547,Multi-RTK (2-3 axes),2,6,1.5504
+BLU9931,FGFR-selective,1,1,1.6058
+BMS-536924,Multi-RTK (2-3 axes),2,12,0.654
+BMS-690514,KDR-selective,1,7,-1.2316
+BMS-817378,KDR-selective,1,2,-0.2979
+brivanib,Multi-RTK (2-3 axes),2,9,0.7307
+brivanib-alaninate,FGFR-selective,1,1,0.759
+BX-795,KDR-selective,1,6,1.1044
+BX-912,KDR-selective,1,6,0.9876
+cabozantinib,KDR-selective,1,3,1.4484
+cediranib,Multi-RTK (2-3 axes),2,8,1.6465
+CH-5183284,FGFR-selective,1,3,0.3029
+CP-673451,PDGFR-selective,1,3,1.6008
+crenolanib,PDGFR-selective,1,5,0.5003
+CYC116,KDR-selective,1,3,0.385
+danusertib,FGFR-selective,1,7,0.6851
+dasatinib,PDGFR-selective,1,17,1.6263
+DCC-2618,PDGFR-selective,1,2,1.6732
+derazantinib,FGFR-selective,1,4,2.2238
+DMH4,KDR-selective,1,1,0.9517
+dorsomorphin,KDR-selective,1,13,0.9343
+dovitinib,Multi-RTK (2-3 axes),3,13,1.7605
+ENMD-2076,Multi-RTK (2-3 axes),3,10,1.7115
+erdafitinib,FGFR-selective,1,4,1.3263
+flumatinib,PDGFR-selective,1,2,1.4009
+foretinib,Multi-RTK (2-3 axes),2,9,1.3115
+fruquintinib,KDR-selective,1,3,1.1682
+futibatinib,FGFR-selective,1,4,0.1899
+glesatinib,KDR-selective,1,6,2.1364
+golvatinib,KDR-selective,1,2,1.3079
+GTP-14564,PDGFR-selective,1,4,-1.3144
+imatinib,PDGFR-selective,1,9,0.3666
+JI-101,Multi-RTK (2-3 axes),2,3,1.1067
+KG-5,PDGFR-selective,1,4,-0.3504
+KI-20227,Multi-RTK (2-3 axes),2,4,0.0035
+KI-8751,KDR-selective,1,1,0.4082
+KRN-633,KDR-selective,1,3,1.3184
+lenvatinib,KDR-selective,1,3,0.4107
+linifanib,Multi-RTK (2-3 axes),2,11,0.2913
+lucitanib,Multi-RTK (2-3 axes),3,9,0.5851
+LY2874455,Multi-RTK (2-3 axes),2,5,0.8048
+masitinib,Multi-RTK (2-3 axes),2,4,0.5425
+midostaurin,Multi-RTK (2-3 axes),2,16,1.7759
+MK-2461,Multi-RTK (2-3 axes),3,13,0.4668
+motesanib,Multi-RTK (2-3 axes),2,7,0.6175
+neratinib,KDR-selective,1,4,1.932
+nintedanib,Multi-RTK (2-3 axes),3,9,1.2245
+NVP-BGJ398,Multi-RTK (2-3 axes),2,5,0.7265
+ON123300,PDGFR-selective,1,3,0.9965
+orantinib,Multi-RTK (2-3 axes),3,10,1.6047
+OSI-930,KDR-selective,1,4,1.0057
+pazopanib,Multi-RTK (2-3 axes),3,13,0.9188
+PD-153035,KDR-selective,1,2,1.3367
+PD-161570,FGFR-selective,1,1,1.7065
+PD-166285,Multi-RTK (2-3 axes),2,6,1.5298
+PD-173074,Multi-RTK (2-3 axes),3,9,1.933
+PLX4720,KDR-selective,1,2,1.1406
+ponatinib,Multi-RTK (2-3 axes),3,15,0.6926
+PP-121,Multi-RTK (2-3 axes),2,12,0.2525
+quizartinib,PDGFR-selective,1,6,0.8407
+regorafenib,Multi-RTK (2-3 axes),3,18,1.2781
+RG1530,FGFR-selective,1,2,0.2306
+ripretinib,PDGFR-selective,1,2,0.6171
+rogaratinib,FGFR-selective,1,4,0.5969
+semaxanib,Multi-RTK (2-3 axes),3,8,2.2843
+SKLB1002,KDR-selective,1,1,0.7006
+sorafenib,Multi-RTK (2-3 axes),3,11,1.4755
+SU014813,KDR-selective,1,1,1.8176
+SU16f,PDGFR-selective,1,1,1.5916
+SU4312,Multi-RTK (2-3 axes),2,2,2.3896
+SUN-11602,FGFR-selective,1,1,-0.2133
+sunitinib,Multi-RTK (2-3 axes),3,10,2.1078
+TAK-593,Multi-RTK (2-3 axes),2,5,-1.5858
+tandutinib,PDGFR-selective,1,5,0.4443
+telatinib,Multi-RTK (2-3 axes),2,4,0.8014
+TG-100572,KDR-selective,1,2,1.5362
+TG-100801,Multi-RTK (2-3 axes),2,6,1.6688
+tie2-kinase-inhibitor,KDR-selective,1,2,0.0053
+tivozanib,Multi-RTK (2-3 axes),2,6,1.2158
+toceranib,Multi-RTK (2-3 axes),2,5,2.2206
+trapidil,PDGFR-selective,1,1,-1.1648
+tyrphostin-AG-879,KDR-selective,1,3,2.1019
+vandetanib,KDR-selective,1,26,1.4008
+vatalanib,Multi-RTK (2-3 axes),2,8,0.0877
+XL647,KDR-selective,1,5,0.9773
+ZM-306416,KDR-selective,1,4,1.2835
+ZM-323881,KDR-selective,1,1,1.0455

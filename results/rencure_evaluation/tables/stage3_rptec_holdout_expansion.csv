@@ -1,37 +1,37 @@
-test_slice,gene_subset,model,n_samples,n_genes,sample_r,gene_r,top100_r,sign_acc,global_r2,rmse
-All_Test,All_1098_Measured,Broad Official OLS,247,1098,0.0719,0.1152,0.1413,0.4615,-0.5567,0.4957
-All_Test,All_1098_Measured,GTEx Ridge,247,1098,0.1035,0.13,0.2069,0.6223,-0.3815,0.4669
-All_Test,All_1098_Measured,GeneExpressionGNN (GTEx v8),247,1098,0.0943,0.1591,0.1715,0.4372,-0.0525,0.4075
-All_Test,All_1098_Measured,RenCure Stage 3 Pretrained (GTEx v8),247,1098,0.1201,0.1408,0.234,0.6369,-0.2057,0.4362
-All_Test,All_1098_Measured,Ridge Delta (RPTEC Linear),247,1098,0.6437,0.564,0.7706,0.9015,0.4756,0.2877
-All_Test,All_1098_Measured,RenCure Stage 3 Calibrated (5-Seed),247,1098,0.6473,0.5602,0.7773,0.9043,0.4785,0.2869
-All_Test,OLS_Covered_Measured,Broad Official OLS,247,831,0.0802,0.1152,0.1542,0.5957,-0.7137,0.5279
-All_Test,OLS_Covered_Measured,GTEx Ridge,247,831,0.1138,0.1406,0.2159,0.624,-0.3723,0.4724
-All_Test,OLS_Covered_Measured,GeneExpressionGNN (GTEx v8),247,831,0.1002,0.1658,0.1718,0.4538,-0.0573,0.4147
-All_Test,OLS_Covered_Measured,RenCure Stage 3 Pretrained (GTEx v8),247,831,0.1305,0.1508,0.241,0.6371,-0.1989,0.4416
-All_Test,OLS_Covered_Measured,Ridge Delta (RPTEC Linear),247,831,0.6514,0.5712,0.7659,0.8939,0.4878,0.2886
-All_Test,OLS_Covered_Measured,RenCure Stage 3 Calibrated (5-Seed),247,831,0.6554,0.5671,0.7724,0.897,0.491,0.2877
-All_Test,OLS_Uncovered_Measured,Broad Official OLS,247,267,0.0,,0.0,0.0,-0.0003,0.3779
-All_Test,OLS_Uncovered_Measured,GTEx Ridge,247,267,0.0633,0.097,0.0896,0.5586,-0.4145,0.4493
-All_Test,OLS_Uncovered_Measured,GeneExpressionGNN (GTEx v8),247,267,0.0654,0.1372,0.0885,0.3654,-0.0353,0.3844
-All_Test,OLS_Uncovered_Measured,RenCure Stage 3 Pretrained (GTEx v8),247,267,0.077,0.1097,0.1086,0.5655,-0.2298,0.419
-All_Test,OLS_Uncovered_Measured,Ridge Delta (RPTEC Linear),247,267,0.6123,0.5416,0.6688,0.8005,0.4325,0.2846
-All_Test,OLS_Uncovered_Measured,RenCure Stage 3 Calibrated (5-Seed),247,267,0.6146,0.5387,0.6741,0.8034,0.4343,0.2842
-Active_RC30,All_1098_Measured,Broad Official OLS,22,1098,0.1631,0.1501,0.2779,0.5168,-0.2888,0.7995
-Active_RC30,All_1098_Measured,GTEx Ridge,22,1098,0.1967,0.1566,0.3819,0.7109,-0.2647,0.792
-Active_RC30,All_1098_Measured,GeneExpressionGNN (GTEx v8),22,1098,0.1663,0.1867,0.3033,0.4905,-0.0096,0.7076
-Active_RC30,All_1098_Measured,RenCure Stage 3 Pretrained (GTEx v8),22,1098,0.2356,0.1765,0.4292,0.7395,-0.084,0.7332
-Active_RC30,All_1098_Measured,Ridge Delta (RPTEC Linear),22,1098,0.7462,0.5306,0.862,0.9595,0.5758,0.4587
-Active_RC30,All_1098_Measured,RenCure Stage 3 Calibrated (5-Seed),22,1098,0.7511,0.5178,0.8688,0.9623,0.5773,0.4579
-Active_RC30,OLS_Covered_Measured,Broad Official OLS,22,831,0.1827,0.1501,0.3026,0.6582,-0.3593,0.8435
-Active_RC30,OLS_Covered_Measured,GTEx Ridge,22,831,0.2119,0.1696,0.3978,0.7182,-0.2398,0.8056
-Active_RC30,OLS_Covered_Measured,GeneExpressionGNN (GTEx v8),22,831,0.1701,0.1918,0.2977,0.5009,-0.0156,0.7291
-Active_RC30,OLS_Covered_Measured,RenCure Stage 3 Pretrained (GTEx v8),22,831,0.2481,0.1862,0.4354,0.7359,-0.0659,0.7469
-Active_RC30,OLS_Covered_Measured,Ridge Delta (RPTEC Linear),22,831,0.7541,0.5415,0.8564,0.9523,0.5895,0.4635
-Active_RC30,OLS_Covered_Measured,RenCure Stage 3 Calibrated (5-Seed),22,831,0.7593,0.525,0.8637,0.9545,0.5916,0.4623
-Active_RC30,OLS_Uncovered_Measured,Broad Official OLS,22,267,0.0,,0.0,0.0,-0.0107,0.6436
-Active_RC30,OLS_Uncovered_Measured,GTEx Ridge,22,267,0.1299,0.1162,0.1958,0.6095,-0.3658,0.7482
-Active_RC30,OLS_Uncovered_Measured,GeneExpressionGNN (GTEx v8),22,267,0.1419,0.1697,0.1972,0.4118,0.0124,0.6362
-Active_RC30,OLS_Uncovered_Measured,RenCure Stage 3 Pretrained (GTEx v8),22,267,0.175,0.1463,0.2572,0.6336,-0.1579,0.6889
-Active_RC30,OLS_Uncovered_Measured,Ridge Delta (RPTEC Linear),22,267,0.715,0.4966,0.7604,0.8468,0.5204,0.4434
-Active_RC30,OLS_Uncovered_Measured,RenCure Stage 3 Calibrated (5-Seed),22,267,0.7183,0.4953,0.7664,0.8527,0.5197,0.4437
+test_slice,gene_subset,model,n_samples,n_genes,sample_r,centered_r,gene_r,top100_r,sign_acc,global_r2,rmse
+All_Test,All_1613_Measured,Kidney Ridge (Static),247,1613,0.1283,0.1282,0.23,0.234,0.6849,0.0046,0.4279
+All_Test,All_1613_Measured,RenCure Stage 3 Cortical (WC Only),247,1613,0.1148,0.1143,0.2168,0.1999,0.6735,0.0021,0.4284
+All_Test,All_1613_Measured,RenCure Stage 3 Genetic (Gen Only),247,1613,0.0983,0.0956,0.1137,0.1854,0.5873,-0.1146,0.4527
+All_Test,All_1613_Measured,RenCure Stage 3 Causal (Dual-Head),247,1613,0.1349,0.1331,0.2246,0.2394,0.6806,0.0113,0.4264
+Active_RC30,All_1613_Measured,Kidney Ridge (Static),22,1613,0.2046,0.2169,0.2868,0.3718,0.7614,0.0719,0.7164
+Active_RC30,All_1613_Measured,RenCure Stage 3 Cortical (WC Only),22,1613,0.1773,0.1858,0.2668,0.3418,0.7273,0.0579,0.7217
+Active_RC30,All_1613_Measured,RenCure Stage 3 Genetic (Gen Only),22,1613,0.1936,0.199,0.1666,0.3687,0.6755,-0.0064,0.746
+Active_RC30,All_1613_Measured,RenCure Stage 3 Causal (Dual-Head),22,1613,0.2235,0.2321,0.2899,0.4238,0.7668,0.0942,0.7077
+Active_RC40,All_1613_Measured,Kidney Ridge (Static),11,1613,0.2439,0.2486,0.2975,0.4344,0.7745,0.0852,0.9065
+Active_RC40,All_1613_Measured,RenCure Stage 3 Cortical (WC Only),11,1613,0.209,0.2095,0.2755,0.3776,0.7318,0.0644,0.9168
+Active_RC40,All_1613_Measured,RenCure Stage 3 Genetic (Gen Only),11,1613,0.244,0.235,0.1735,0.4455,0.6882,0.0063,0.9449
+Active_RC40,All_1613_Measured,RenCure Stage 3 Causal (Dual-Head),11,1613,0.2684,0.2652,0.3003,0.4867,0.7791,0.1046,0.8969
+All_Test,Blindspot_r03,Kidney Ridge (Static),247,44,-0.0089,-0.0096,0.0353,-0.0089,0.2873,-0.052,0.2356
+All_Test,Blindspot_r03,RenCure Stage 3 Cortical (WC Only),247,44,0.0136,0.0171,0.0343,0.0136,0.2979,-0.385,0.2704
+All_Test,Blindspot_r03,RenCure Stage 3 Genetic (Gen Only),247,44,0.068,0.0702,0.126,0.068,0.2356,-0.4025,0.2721
+All_Test,Blindspot_r03,RenCure Stage 3 Causal (Dual-Head),247,44,0.0431,0.0467,0.0962,0.0431,0.2252,-0.2953,0.2615
+Active_RC30,Blindspot_r03,Kidney Ridge (Static),22,44,-0.0534,-0.041,0.1103,-0.0534,0.2893,-0.0553,0.451
+Active_RC30,Blindspot_r03,RenCure Stage 3 Cortical (WC Only),22,44,-0.0205,-0.0306,0.0684,-0.0205,0.2965,-0.325,0.5054
+Active_RC30,Blindspot_r03,RenCure Stage 3 Genetic (Gen Only),22,44,0.1724,0.1751,0.1251,0.1724,0.2376,-0.1292,0.4665
+Active_RC30,Blindspot_r03,RenCure Stage 3 Causal (Dual-Head),22,44,0.0601,0.053,0.1263,0.0601,0.22,-0.1936,0.4796
+Active_RC40,Blindspot_r03,Kidney Ridge (Static),11,44,-0.1079,-0.007,0.1221,-0.1079,0.2955,-0.053,0.584
+Active_RC40,Blindspot_r03,RenCure Stage 3 Cortical (WC Only),11,44,-0.0735,-0.0245,0.0367,-0.0735,0.2789,-0.3046,0.65
+Active_RC40,Blindspot_r03,RenCure Stage 3 Genetic (Gen Only),11,44,0.1537,0.1548,0.1306,0.1537,0.2355,-0.0817,0.5919
+Active_RC40,Blindspot_r03,RenCure Stage 3 Causal (Dual-Head),11,44,-0.0025,0.0494,0.1179,-0.0025,0.2252,-0.1689,0.6153
+All_Test,All_1613_Measured,RenCure Stage 3 (PT-Transfer),247,1613,0.6627,0.6551,0.6252,0.7921,0.9275,0.5013,0.3028
+All_Test,Blindspot_r03,RenCure Stage 3 (PT-Transfer),247,44,0.5415,0.541,0.4782,0.5415,0.2998,0.3868,0.1799
+Active_RC30,All_1613_Measured,RenCure Stage 3 (PT-Transfer),22,1613,0.7482,0.7267,0.6057,0.8568,0.9732,0.5921,0.4749
+Active_RC30,Blindspot_r03,RenCure Stage 3 (PT-Transfer),22,44,0.555,0.5984,0.3347,0.555,0.2882,0.4468,0.3265
+Active_RC40,All_1613_Measured,RenCure Stage 3 (PT-Transfer),11,1613,0.7831,0.7159,0.5876,0.893,0.9818,0.601,0.5988
+Active_RC40,Blindspot_r03,RenCure Stage 3 (PT-Transfer),11,44,0.5817,0.6354,0.377,0.5817,0.281,0.4498,0.4221
+All_Test,All_1613_Measured,GeneExpressionGNN,247,1613,0.0788,0.0809,0.1879,0.143,0.6153,-0.0717,0.4439
+All_Test,Blindspot_r03,GeneExpressionGNN,247,44,,,,,0.5746,-0.0016,0.2299
+Active_RC30,All_1613_Measured,GeneExpressionGNN,22,1613,0.0975,0.104,0.2149,0.2162,0.6455,-0.0396,0.7582
+Active_RC30,Blindspot_r03,GeneExpressionGNN,22,44,,,,,0.5589,-0.001,0.4392
+Active_RC40,All_1613_Measured,GeneExpressionGNN,11,1613,0.1253,0.132,0.2187,0.2248,0.6509,-0.0297,0.9618
+Active_RC40,Blindspot_r03,GeneExpressionGNN,11,44,,,,,0.5558,-0.0011,0.5694

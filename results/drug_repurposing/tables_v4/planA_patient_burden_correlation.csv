@@ -1,0 +1,15 @@
+cohort,drug,tier,x_metric,n_patients,spearman_rho,p_value
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),Tubular Injury / aPT Score,27,-0.7491,6.942211057360888e-06
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),Tubular Injury / aPT Score,27,-0.7509,6.404305221009399e-06
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),Tubular Injury / aPT Score,27,-0.7656,3.2747057917579167e-06
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),Tubular Injury / aPT Score,27,-0.5562,0.0025919435964923483
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),Tubular Injury / aPT Score,27,0.4505,0.018352305645549863
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),Tubular Injury / aPT Score,27,0.1068,0.595836056368837
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),Tubular Injury / aPT Score,27,-0.1893,0.3444302345322386
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),Histologic Fibrosis (%),19,-0.3396,0.1548252963595139
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),Histologic Fibrosis (%),19,-0.0733,0.7655601864852009
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),Histologic Fibrosis (%),19,-0.2923,0.22465287390109612
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),Histologic Fibrosis (%),19,-0.0358,0.8844682606058252
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),Histologic Fibrosis (%),19,0.3951,0.09412213451304542
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),Histologic Fibrosis (%),19,0.1287,0.5994896086777467
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),Histologic Fibrosis (%),19,-0.1761,0.4708618816010701

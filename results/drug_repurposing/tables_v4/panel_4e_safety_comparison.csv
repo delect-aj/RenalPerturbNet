@@ -1,0 +1,6 @@
+group,n_drugs,diril_n_annotated,diril_n_pos,diril_nephrotox_pct,cyto_n,cytotoxic_pct,steroid_n,steroid_pct,pred_kim1_high_n,pred_kim1_high_pct,pred_apop_er_high_n,pred_apop_er_high_pct,mean_kim1_z,mean_apop_z,mean_ers_z,strict_chemo_pct,p_diril_vs_funnel,p_cyto_vs_funnel,p_apop_er_vs_funnel
+Funnel Candidates (n=12),12,1,0,0.0,4,33.33,0,0.0,0,0.0,0,0.0,-0.932,-0.055,-0.406,0.0,,,
+Pure Z-RGES Top-50 (RenCure),50,1,0,0.0,2,4.0,35,70.0,0,0.0,3,6.0,-2.277,0.389,0.197,4.0,1.0,0.999341,0.518244
+Pure Z-RGES Top-50 (UniCure),50,0,0,0.0,12,24.0,1,2.0,1,2.0,9,18.0,-0.863,0.453,0.675,24.0,,0.848729,0.123502
+Pure Z-RGES Top-50 (GPS),50,2,2,100.0,6,12.0,1,2.0,9,18.0,5,10.0,-0.308,0.066,-0.039,8.0,0.333333,0.982264,0.327424
+High-Tox Renal SoC (n=4),4,4,3,75.0,1,25.0,0,0.0,1,25.0,2,50.0,-0.209,1.508,0.855,25.0,0.4,0.818681,0.05

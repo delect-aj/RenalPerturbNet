@@ -1,0 +1,5 @@
+disease,n_degs,rencure_2070_n,rencure_2070_pct,rencure_lm972_n,rencure_lm972_pct,rencure_ext1098_n,rencure_ext1098_pct,unicure_l1000_978_n,unicure_l1000_978_pct,gps_2198_n,gps_2198_pct,ext_drivers_hit
+DKD,300,261,87.0,43,14.33,218,72.67,43,14.33,50,16.67,"FN1,NPHS1"
+CKD_Fibrosis,300,257,85.67,32,10.67,225,75.0,32,10.67,38,12.67,HAVCR1
+LN,300,300,100.0,33,11.0,267,89.0,33,11.0,45,15.0,"COL3A1,SLC22A8,SLC5A2"
+FSGS,300,300,100.0,34,11.33,266,88.67,34,11.33,39,13.0,ACTA2

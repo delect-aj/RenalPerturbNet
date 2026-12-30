@@ -1,0 +1,2114 @@
+gene_symbol,locus_group,is_l1000_landmark,lincs_feature_space,l1000_soft_weight,is_kpmp_marker,is_renal_panel,in_lincs_full,in_human_kidney_perturb,in_kpmp,in_geo_bulk
+AARS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ABCB6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ABCC5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ABCF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ABCF3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ABHD4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ABHD6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ABL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ACAA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ACAT2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ACBD3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ACD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ACLY,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ACOT9,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ADAM10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ADAT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ADGRE5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ADGRG1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ADH5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ADI1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ADO,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ADRB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AGL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AKAP8,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AKAP8L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AKR7A2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AKT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ALAS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ALDH7A1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ALDOA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ALDOC,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AMDHD2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ANKRD10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ANO10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ANXA7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+APBB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+APOE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+APP,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+APPBP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ARFIP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ARHGAP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ARHGEF12,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ARHGEF2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ARID4B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ARID5B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ARL4C,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+ARNT2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ARPP19,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ASAH1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ASCC3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ATF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ATF5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ATF6,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+ATG3,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+ATMIN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ATP11B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ATP1B1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ATP2C1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ATP6V0B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ATP6V1D,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AURKA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AURKB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+AXIN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+B4GAT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BACE2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BAD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BAG3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BAMBI,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BAX,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+BCL2,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+BCL7B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BDH1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BECN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BHLHE40,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BID,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+BIRC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BIRC5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BLCAP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BLMH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BLTP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BLVRA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BMP4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BNIP3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BNIP3L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BPHL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BRCA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BTK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BUB1B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+BZW2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+C2CD2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+C2CD2L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+C2CD5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+C5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CAB39,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CALM3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CALU,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CAMSAP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CANT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CAPN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CARMIL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CASC3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CASK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CASP10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CASP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CASP3,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CASP7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CAST,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CAT,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CBLB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CBR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CBR3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCDC85B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCDC86,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCDC92,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCL2,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CCNA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCNA2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCNB1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CCNB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCND1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CCND3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCNE2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCNF,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCNH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CCP110,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CD320,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CD40,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CD44,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CD58,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDC20,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDC25A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDC25B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDC42,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDC45,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDCA4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDH3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDK1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CDK19,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDK2,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CDK4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDK5R1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDK6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDK7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDKN1A,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CDKN1B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CDKN2A,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+CEBPA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CEBPD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CEBPZ,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CEMIP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CENPE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CEP57,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CERK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CETN3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CFLAR,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CGRRF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CHAC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CHEK1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CHEK2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CHERP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CHIC2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+CHMP4A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CHMP6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CHN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CHP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CIAO3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CIAPIN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CIRBP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CISD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CLIC4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CLPX,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CLSTN1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+CLTB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CLTC,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CNDP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CNOT4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CNPY3,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+COASY,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+COG2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+COG4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+COG7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+COL1A1,protein-coding gene,True,landmark,1.0,True,True,True,True,True,True
+COL4A1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+COPB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+COPS7A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+COQ8A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CORO1A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CPNE3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CPSF4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CREB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CREG1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CRELD2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CRK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CRKL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CRTAP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CRYZ,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CSK,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+CSNK1A1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CSNK1E,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CSNK2A2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CSRP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CTNNAL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CTNND1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CTSD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CTSL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CTTN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CXCL2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CXCR4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CYB561,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CYCS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+CYTH1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DAG1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DAXX,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DCK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DCTD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DCUN1D4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DDB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DDIT4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DDR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DDX10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DDX42,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DECR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DENND2D,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DERA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DFFA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DFFB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DHDDS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DHRS7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DHX29,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DIPK1A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DLD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DMAC2L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DMTF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNAJA3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNAJB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNAJB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNAJB6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNAJC15,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNM1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+DNM1L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNMT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNMT3A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DNTTIP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DPH2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DRAP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DSG2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+DUSP11,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+DUSP14,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DUSP22,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DUSP3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DUSP4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DUSP6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DYNLT3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+DYRK3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+E2F2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EAPP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EBNA1BP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EBP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ECD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ECH1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EDEM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EDN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EED,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EFCAB14,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EGF,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+EGFR,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EGR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EIF4EBP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EIF4G1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EIF5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ELAC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ELAVL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ELOVL6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ELP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EML3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ENOPH1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ENOSF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EPB41L2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+EPHA3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EPHB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EPN2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EPRS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ERBB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ERBB3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ERO1A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ETFB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ETS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ETV1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EVL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EXOSC4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EXT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+EZH2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FAH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FAIM,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FAM20B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FAS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FASTKD5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FAT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FBXL12,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FBXO11,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FBXO21,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FBXO7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FCHO1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FDFT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FEZ2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FGFR2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FGFR4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FHL2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+FIS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FKBP14,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FKBP4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FOS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FOSL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FOXJ3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FOXO3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FOXO4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FPGS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FRS2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FSD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FUT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FYN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FZD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+FZD7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+G3BP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GAA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GABPB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GADD45A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GADD45B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GALE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GAPDH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GARRE1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GATA2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+GATA3,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+GDPD5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GET1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GFOD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GFPT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GFUS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GHR,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GLI2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+GLOD4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GLRX,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GMNN,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+GNA11,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GNA15,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+GNAI1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+GNAI2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GNAS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GNB5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GNPDA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GOLT1B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GPATCH8,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GPC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GPER1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GRB10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GRB7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GRN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GRWD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GSTM2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GSTZ1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GTF2A2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GTF2E2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+GTPBP8,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+H2AZ2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+H2BC12,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+H2BC21,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HACD3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HADH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HAT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HDAC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HDAC6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HDGFL3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HEATR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HEBP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HERC6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HERPUD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HES1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HIF1A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HK1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HLA-DMA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HLA-DRA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HMG20B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HMGA2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+HMGCR,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HMGCS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HMOX1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+HOMER2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HOOK2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HOXA10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HOXA5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HPRT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HS2ST1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HSD17B10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HSD17B11,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HSPA1A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HSPA4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HSPA8,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HSPB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HSPD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HTATSF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+HTRA1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+HYOU1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IARS2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ICAM1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+ICAM3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ICMT,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ID2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IDE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IER3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IFNAR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IFRD2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IGF1R,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IGF2BP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IGF2R,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IGFBP3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IGHMBP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IKBKB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IKBKE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IKZF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IL13RA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IL1B,protein-coding gene,True,landmark,1.0,True,True,True,True,True,True
+IL4R,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ILK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+INPP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+INPP4B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+INSIG1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+INTS3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IPO13,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+IQGAP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ISOC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ITFG1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ITGAE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ITGB1BP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ITGB5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+JADE2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+JMJD6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+JPT2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+JUN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KAT6A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KAT6B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KCNK1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KCTD5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KDELR2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KDM3A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KDM5A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KDM5B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KEAP1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+KHDC4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KIAA0753,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KIF14,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KIF20A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KIF2C,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KIF5C,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KIFBP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KIT,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+KLHDC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KLHL21,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KLHL9,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+KTN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LAGE3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LAMA3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LAP3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LBR,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+LGALS8,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+LGMN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LIG1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LIPA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LOXL1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+LPAR2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LPGAT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LRP10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LRPAP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LRRC41,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LSM5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LSM6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LSR,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LYN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LYPLA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+LYRM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MACF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MALT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAMLD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAN2B1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAP2K5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAP3K4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAP4K4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAP7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAPK13,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAPK1IP1L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAPK9,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAPKAPK2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAPKAPK3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAPKAPK5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAST2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MAT2A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MBNL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MBNL2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MBOAT7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MBTPS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MCM3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MCOLN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MCUR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ME2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MEF2C,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MELK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MEST,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+METRN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MICALL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MIF,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MINDY1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+MKNK1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MLEC,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MLLT11,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MMP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MMP2,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+MNAT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MOK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MPC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MPZL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MRPL12,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MRPL19,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MRPS16,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MRPS2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MSH6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MSRA,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+MTA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MTERF3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MTF2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MTFR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MTHFD2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MUC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MVP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MYBL2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MYC,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MYCBP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,False
+MYCBP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+MYL9,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+MYLK,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+MYO10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NCAPD2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NCK1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NCK2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NCOA3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NENF,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NET1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NFATC3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NFATC4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NFE2L2,protein-coding gene,True,landmark,1.0,True,True,True,True,True,True
+NFIL3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NFKB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NFKBIA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NFKBIB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NFKBIE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NGRN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NIPSNAP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NISCH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NIT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NMT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NNT,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NOL3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NOLC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NOS3,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+NOSIP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NOTCH1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NPC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NPDC1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+NPEPL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NPRL2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NR1H2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NR2F6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NR3C1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NRAS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NRIP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NSDHL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NT5DC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUCB2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUDCD3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUDT9,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUP133,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUP62,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUP85,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUP88,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUP93,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NUSAP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+NVL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ORC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+OXA1L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+OXCT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+OXSR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+P4HA2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+P4HTM,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PACSIN3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAFAH1B1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAFAH1B3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAICS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAK1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAK4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAK6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAN2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PARP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PARP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PAX8,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PCBD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PCCB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PCK2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PCM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PCMT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PCNA,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+PDGFA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PDHX,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PDIA5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PDLIM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PDS5A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PECR,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PEX11A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PFKL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PGAM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PGM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PGRMC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PHGDH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PHKA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PHKB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PHKG2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIGB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIH1D1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIK3C2B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIK3C3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIK3CA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIK3R3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIK3R4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PIP4K2B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PKIG,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLA2G15,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLA2G4A,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+PLCB3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLEKHJ1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLEKHM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLK1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLOD3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLSCR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PLSCR3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,False
+PMAIP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PMM2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PNKP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PNP,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+POLB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+POLD4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+POLE2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+POLG2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+POLR1C,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+POLR2I,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+POLR2K,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+POP4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PPARD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PPARG,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+PPIC,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PPIE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PPOX,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PPP1R13B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PPP2R3C,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PPP2R5A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PPP2R5E,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRAF2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRCP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRKACA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRKAG2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRKCD,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRKCH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRKCQ,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRKX,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+PROS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRPF4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRR15L,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+PRR7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PRSS23,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+PRUNE1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSIP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSMB10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSMB8,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSMD10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSMD2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSMD4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSMD9,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSME1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSME2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSMF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSMG1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PSRC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PTGS2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PTK2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PTK2B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PTPN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PTPN12,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PTPN6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PTPRC,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+PTPRF,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+PTPRK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PUF60,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PWP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PXMP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PXN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PYCR1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+PYGL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAB11FIP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAB21,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAB27A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAB31,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAB4A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAD51C,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAD9A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAE1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAI14,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RALA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RALB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RALGDS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RAP1GAP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RASA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RBKS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RBM15B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RBM34,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RBM6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+REEP5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RELB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RFC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RFC5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RFNG,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RFX5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RGS2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RHEB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RHOA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RNF167,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RNH1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RNMT,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RNPS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPA2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPA3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPIA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPL39L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPP38,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPS5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPS6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RPS6KA1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RRAGA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RRP12,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RRP1B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RRP8,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RRS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RSU1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RTN2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RUVBL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+RXYLT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+S100A13,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+S100A4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SACM1L,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SATB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SCAND1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SCARB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SCCPDH,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+SCP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SCRN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SCYL3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SDHB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SENP6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SERPINE1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+SESN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SFN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SGCB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SH3BP5,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+SHB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SHC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SIRT3,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+SKIC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SKIC8,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SKP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC11A2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+SLC1A4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC25A13,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC25A14,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC25A4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC25A46,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC27A3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC2A6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC35A1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC35A3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC35B1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC35F2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC37A4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC5A6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SLC75A1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SMAD3,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+SMARCA4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SMARCC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SMARCD2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SMC1A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SMC3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SMC4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SMNDC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SNAP25,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SNCA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SNX11,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SNX13,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SNX6,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+SNX7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SOCS2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SORBS3,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+SOX2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SOX4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SPAG4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SPAG7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SPDEF,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SPEN,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SPP1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+SPR,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SPRED2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SPTAN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SPTLC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SQOR,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SQSTM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SRC,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SSBP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ST3GAL5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ST6GALNAC2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ST7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STAMBP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STAP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STAT1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+STAT3,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+STAT5B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STIMATE,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STK10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STK25,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STMN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STUB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STX1A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STX4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STXBP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+STXBP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SUPV3L1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SUV39H1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SUZ12,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SYK,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SYNE2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SYNGR3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+SYPL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TARBP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TATDN2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TBC1D31,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TBC1D9B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TBP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TBPL1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TBX2,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+TBXA2R,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+TCEA2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TCEAL4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TCERG1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TCFL5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TCTA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TCTN1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TENT4A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TERF2IP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TERT,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TES,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TESK1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TEX10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TFAP2A,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+TFDP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TGFB3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TGFBR2,protein-coding gene,True,landmark,1.0,True,True,True,True,True,True
+THAP11,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TIAM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TICAM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TIMELESS,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TIMM17B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TIMM22,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TIMM9,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TIMP2,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+TIPARP,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TJP1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+TLCD3A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TLE1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TLK2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TLR4,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+TM9SF2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TM9SF3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TMCO1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TMED10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TMEM109,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TMEM50A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TMEM97,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TNFRSF21,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TNIP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TOMM34,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TOMM70,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TOP2A,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+TOPBP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TOR1A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TP53,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+TP53BP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TP53BP2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TPD52L2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TPM1,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+TRAK2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TRAM2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TRAP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TRAPPC3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TRAPPC6A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TRIB1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TRIB3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TRIM13,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TRIM2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TSC22D3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TSEN2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TSKU,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TSPAN3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TSPAN4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TSPAN6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TUBB6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TWF2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TXLNA,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TXNDC9,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TXNL4B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+TXNRD1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UBE2A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UBE2C,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UBE2J1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UBE2L6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UBE3B,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UBE3C,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UBQLN2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UBR7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UFM1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UGDH,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+USP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+USP14,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+USP22,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+USP6NL,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+USP7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+UTP14A,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+VAPB,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+VAT1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+VAV3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+VDAC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+VGLL4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+VPS28,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+VPS72,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+WASF3,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+WASHC4,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+WASHC5,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+WDR7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+WDTC1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+WFS1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+WIPF2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+XBP1,protein-coding gene,True,landmark,1.0,False,True,True,True,True,True
+XPNPEP1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+XPO7,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+YKT6,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+YME1L1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+YTHDF1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZBTB35,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZDHHC6,protein-coding gene,True,landmark,1.0,True,False,True,True,True,True
+ZFP36,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZMIZ1,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZMYM2,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZNF274,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZNF318,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZNF395,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZNF451,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZNF586,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZNF589,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+ZW10,protein-coding gene,True,landmark,1.0,False,False,True,True,True,True
+A1CF,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ABCA13,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ABCA4,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ABCA5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ABCA8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ABCA9,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ABCB1,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+ABCC2,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ABCC4,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ABCC6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ABCG2,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+ACAD11,protein-coding gene,False,unmeasured,0.0,False,True,False,True,True,True
+ACADM,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ACE2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ACMSD,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ACOX1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ACP3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ACSL4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ACSL6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ACSM5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ACTA2,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+ACVRL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ACY3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ADAM15,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADAM23,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADAMTS12,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ADAMTS19,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ADAMTS2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADAMTS6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADAMTSL2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADAP2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADCY3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADCY4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ADCY7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADGRA2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADGRB2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADGRF1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ADGRG6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADGRL4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADH1B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADH6,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ADM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADM2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADORA1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ADTRP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AEBP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AFAP1L2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+AGMAT,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+AGXT2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+AHCYL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AJUBA,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+AK4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AKAP5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AKT2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ALDH1A3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ALDH3A2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ALDH8A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ALDOB,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ALOX5AP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ALPK2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ALS2CL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AMN,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+AMY2B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ANKRD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ANKRD22,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ANKS4B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ANO1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ANO6,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ANPEP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ANXA3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ANXA4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ANXA6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AOX1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+APCDD1L,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+APOBEC3A,protein-coding gene,False,inferred,0.0,True,False,True,True,True,False
+APOL3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AQP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AQP2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+AQP3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AQP4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AQP6,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ARAP3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ARG2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ARHGAP18,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ARHGAP19,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ARHGAP20,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ARHGAP28,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ARHGAP29,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ARHGAP30,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ARHGEF15,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ARHGEF17,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ARHGEF5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ARMH4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ARRB2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ATF4,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ATP1A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ATP1A2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ATP5F1A,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ATP6V0A4,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ATP6V0D2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ATP6V1A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ATP6V1B1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ATP6V1C2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ATP6V1G3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ATRNL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+AVPR1A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+B3GNT3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BAIAP3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BARX2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BASP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BCAS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BCAT1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BCL11A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BCL2A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BCL6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BCL6B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+BCO1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+BGN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BHLHE41,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BHMT,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+BHMT2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BIN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BIN2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BMP7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BNC2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BTBD3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+BTNL9,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+C11orf21,protein-coding gene,False,best inferred,0.2,True,False,True,False,True,False
+C12orf75,protein-coding gene,False,unmeasured,0.0,True,False,False,False,True,False
+C19orf38,protein-coding gene,False,unmeasured,0.0,True,False,False,False,True,False
+C1QA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+C1QTNF1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+C1S,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+C1orf162,protein-coding gene,False,unmeasured,0.0,True,False,False,False,True,False
+C3AR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+C3orf70,protein-coding gene,False,unmeasured,0.0,True,False,False,False,True,False
+C3orf85,protein-coding gene,False,unmeasured,0.0,True,False,False,False,True,False
+C6orf118,protein-coding gene,False,unmeasured,0.0,True,False,False,False,True,False
+C6orf132,protein-coding gene,False,unmeasured,0.0,True,False,False,False,True,False
+C7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+C8orf34-AS1,non-coding RNA,False,unmeasured,0.0,True,False,False,False,True,False
+CA12,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CA4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CA8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CABP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CACNA2D2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CACNB4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CALB1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CALCRL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CALD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CAPN5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CARD9,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CARMN,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+CASKIN2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CASP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CASP8,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+CASQ2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CASR,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+CAVIN2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CCDC160,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CCDC181,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CCDC69,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CCDC88A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CCL14,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,False
+CCL28,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CCM2L,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CCN2,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+CCNB1IP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CCNI2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CCNO,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CCNP,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+CCR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD109,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CD163,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD200,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD2AP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD300A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD300E,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CD300LF,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CD33,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD34,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD37,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD48,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD52,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD68,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD84,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CD93,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CDC14A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CDC42EP3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CDCA7L,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CDH1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CDH11,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CDH2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CDH5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CDHR5,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+CDKL2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CDS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CEACAM1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CERCAM,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CFAP144,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CFAP45,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CFH,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CFP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CHDH,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CHI3L1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CHL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CKLF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CKMT2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLCF1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLCN4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLCN5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLDN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLDN10,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLDN14,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+CLDN16,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+CLDN19,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLDN2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLEC10A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLEC12A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLEC14A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLEC1A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLEC4A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLEC7A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLIC5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CLIC6,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLMP,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLNK,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLRN3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLTRN,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CLU,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+CMTM8,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CNGA1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CNN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CNN3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL11A1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+COL12A1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+COL15A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL16A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL1A2,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+COL26A1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+COL3A1,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+COL4A4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL5A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL5A2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL5A3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL6A2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL6A3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COL9A2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COLGALT1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COMETT,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+COTL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+COX4I1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+COXFA4L2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CPE,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CPLX1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CPNE2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CPT1A,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+CPT2,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+CPXM2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CRB2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CREM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CRHBP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CRISP2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,False
+CRISPLD2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CRNDE,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+CROT,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CRYM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CSF1R,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CSF2RA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CSF3R,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CSPG4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CTNNBIP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CTSS,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CTTNBP2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CUBN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CWH43,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CX3CL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CXCL10,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+CXCL8,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+CYP2S1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+CYTH4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+CYYR1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DACT3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DAPL1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DARS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DCBLD2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DCHS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DCN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DDC,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+DDIT3,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+DDIT4L,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DDN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DDR2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DDX52,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DEPDC1B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DGKE,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+DGKZ,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DHDH,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DHRS9,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DIO1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DIO2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DIPK2B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DLG3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DMRT2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DNAJB13,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DNAJC25,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DNAJC3-DT,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+DNALI1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DNASE1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DNASE1L3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DNER,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DOCK2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DOK3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DOK7,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DPEP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DPYS,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+DRC1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+DSC2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+DUSP9,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+DYNC2LI1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ECE1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EDAR,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EDNRA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EEIG1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EFCAB13,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+EFHD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EFHD2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EFNB2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EGFL7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EGLN3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EHD3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EHD4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EHF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EIF2AK3,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ELF3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ELF5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ELK3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EMCN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EMID1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EMILIN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EMILIN2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+EMX1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ENTREP2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EPAS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EPCIP,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+EPHA7,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+EPHB3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EPHB4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EPOR,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ERMP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ERN1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ETS2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+EVI2B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+EXOC3L2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+EXOSC7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+F11R,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+F13A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+F2RL3,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+F3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+F5,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+F8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FABP1,protein-coding gene,False,inferred,0.0,False,True,True,True,True,True
+FAM107B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FAM110D,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FAM13C,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+FAM162B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FAM167A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FAM167B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FAM20A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FAM24B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FAM89A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FBLIM1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FBLN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FBLN5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FBN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FBN3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FCAMR,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FCGBP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FCGR1A,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+FCGR2A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FCGR3A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FCN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FCN3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FECH,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FGD2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FGF1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FGF18,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+FGR,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FHL5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FLNA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FLT1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FLT4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FMN2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FMNL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FMO1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FN1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+FOLR2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FOXC1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FOXC2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FOXI1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FOXJ1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FPR3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FRMD1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+FRZB,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FTCD,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+FUT9,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+FXYD4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+FYB1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GABRA2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GAD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GALM,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GALNT9,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GAPT,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GAS2L1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GATA5,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GBP4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GCGR,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+GCLC,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+GCLM,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+GCNT3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GDF15,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GGT5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GIMAP5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,False
+GIMAP8,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GIPC2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GIPR,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+GJA1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GJA5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GJC1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GLIPR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GLRB,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GLYAT,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GLYATL1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GMIP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GMPR,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GNPNAT1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GOLM1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GP2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+GPC4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GPD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GPR160,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GPR176,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GPR183,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GPR34,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GPSM1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+GPX4,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+GRAP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GRIK1-AS1,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+GUCY1A2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+GUCY1B1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+GXYLT2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+HAAO,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HACD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HAO2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+HAVCR1,protein-coding gene,False,inferred,0.0,True,True,True,True,True,True
+HCK,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HCLS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HDHD3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HECW2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+HEG1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HELLS,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HEPACAM2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+HEYL,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+HGD,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HGF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HID1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+HIF3A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HK3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HLA-DMB,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HLA-DQA1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HMGCS2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+HNF4A,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+HOXA3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HOXD8,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+HOXD9,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HRH1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HS3ST3B1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+HS6ST1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HS6ST2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+HSD11B2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HSP90B1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+HSPA12B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+HSPA5,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+HSPB8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+HSPG2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IGFBP7,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+IGSF3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IGSF6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IGSF9B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IL10RA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IL13RA2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IL15,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IL18,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IL1R2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IL6,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+ILDR2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+INMT,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+INPP5J,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+INPP5K,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+INSYN1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+IQGAP2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IQUB,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+IRAG1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+IRF1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+IRF8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IRX1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+IRX2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+IRX2-DT,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+IRX3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+IRX5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ITGA2B,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ITGA5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ITGA7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ITGA8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ITGAL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ITGAM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ITGAX,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ITGB2-AS1,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+ITGB3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IVNS1ABP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+IYD,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+JAG2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+JAM2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+JAML,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+JCAD,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KANK2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KANK3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KCNB1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KCNJ1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+KCNJ10,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KCNJ16,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KCNJ8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KCNT2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+KDR,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KHK,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KITLG,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KLHDC7B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+KLHL23,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,False
+KLHL3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KLHL42,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+KLRG2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+KNG1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+KRT19,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+KRTAP5-8,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+L1CAM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LACTB2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LAIR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LAMA2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LAMC3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LAMP5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LAT2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LBH,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LCN2,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+LCNL1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LCP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LCP2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LDB3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LGI2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+LGI4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LHX1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+LHX1-DT,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LILRA1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+LILRA2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LILRA5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LILRB1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LILRB2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LILRB3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LILRB4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LILRB5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LINC-ADAIN,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC00379,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC00488,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC00645,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC00839,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC00924,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC01055,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC01111,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC01187,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC01426,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC01559,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC01798,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LINC01896,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LINC01983,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LINC02253,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LINC02294,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LINC02381,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+LINC02471,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LINC03157,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LINC03196,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LIPH,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LITAF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LIX1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LMO1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LMOD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LMTK3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LMX1B,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+LNCEGFL7OS,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LNPEP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LOX,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+LOXL2,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+LPAR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LRAT,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+LRATD1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LRFN5,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LRP2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LRRC19,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+LRRC2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LRRC32,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LRRC8A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LRRK2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+LRRK2-DT,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+LSP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LST1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LTBP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LTBP4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LTK,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+LUM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LY86,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+LYPD1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+MAB21L3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MACROH2A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MAL2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MALL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MAP3K20,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+MAP4K1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MAP6,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MAPK11,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MAPK15,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MAPRE3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MARCHF10,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MARVELD2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MARVELD3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MCAM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MEFV,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+MEIOC,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MEIS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MEIS3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+METAP2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MFGE8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MFSD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MFSD2A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MGAT4C,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,False
+MGLL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MILR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MKI67,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+MLKL,protein-coding gene,False,unmeasured,0.0,False,True,False,True,True,True
+MME,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MMP23B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MMP9,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+MMRN2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MNDA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MNS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MOXD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MPEG1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MPPED2-AS1,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+MR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MRAS,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MRC1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MRC2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MS4A4A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MS4A6A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MTMR12,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MTURN,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MUC20,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MXRA5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYBL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYCT1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYD88,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+MYH11,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYH14,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYO1C,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYO1F,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYO1G,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MYOCD,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+MYOM2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYRF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+MYT1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NCF1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NCF2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NCF4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NCKAP1L,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NDNF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NDRG1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NDUFS1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+NECAB1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NECTIN4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NEGR1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NEURL3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NEXN,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NFKB1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+NHERF2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NIBAN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NID1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NID2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NIPAL1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NIT2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NLRP3,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+NOPCHAP1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NOTCH3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NOVA2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NPAP1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+NPHS1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+NPHS2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+NPNT,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NPR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NPR3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NQO1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+NQO2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NR1H4,protein-coding gene,False,inferred,0.0,False,True,True,True,True,True
+NR2F1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NR3C2,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+NRIP2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NRK,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+NSMF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NTM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NTNG1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+NTRK2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NTRK3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NUDT4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NUP62CL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NXF3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+NXPH2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+OCA2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ODAD2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+OLFM4,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+OLFML2B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+OLR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+OSBPL10,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+OSCAR,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+OTULINL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+OVCH2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+OXGR1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PABPC1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PADI2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PAK3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PALLD,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PALMD,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PALS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PAPPA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PAPPA2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+PARD6G,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PARM1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PARVG,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PCAT19,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+PCOLCE2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDE1A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDE2A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDE6B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDGFD,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDGFRA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDGFRB,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDLIM2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDXK,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PDZK1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+PECAM1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PELATON,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,True
+PEMT,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PEPD,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PFKFB3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PGF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PHYHIP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PHYHIPL,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PIGQ,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PIK3C2G,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PIK3R5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PITX3,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+PKIA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PKLR,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+PKN3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PLA1A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLA2R1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLAT,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLAU,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLAUR,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLCD3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PLCE1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLCXD3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PLD4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PLEK,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLEK2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLEKHD1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PLEKHH3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLIN3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLOD2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLPP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLPP3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PLVAP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PMP22,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PNPLA8,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PODXL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+POSTN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+POU2F2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+POU3F3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+POU3F4,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+PPARA,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+PPARGC1A,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+PPFIA4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PPM1N,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PPP1R12A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PPP1R14C,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PRAM1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PRIMA1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PRKAA1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+PRKAA2,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+PRKCI,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PRMT2IP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PROM1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PROM2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PROX1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PRPS2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PRR35,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PRRG4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PRSS35,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PRX,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PSMG4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PTGDS,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PTGER1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+PTGER2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PTP4A3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PTPRB,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PTPRO,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+PTPRQ,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+PTPRU,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RAB11FIP5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RAB3B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RAB40B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RACGAP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RAET1E,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RALBP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RAMP3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RANBP3L,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RAPGEF3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RASAL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RASD1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RASGRP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RASIP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RASL12,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RASSF10,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RBPJ,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RBPMS2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RCAN2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RDH10,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RECQL5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RELA,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+RELN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+REN,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+RGCC,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RGS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RGS10,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RGS18,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RGS5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RGS7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RGS9,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RHBG,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RHCG,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+RHOU,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RIC8B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RILPL2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RIPK1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+RIPK3,protein-coding gene,False,unmeasured,0.0,False,True,False,True,True,True
+RIPOR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RNASE6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RNASET2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RNF114,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RNF135,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RNF144B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ROBO4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RRM2B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+RTN3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RUBCNL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+RXFP1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+S1PR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+S1PR3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SACS,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SALL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SALL3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SAMSN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SASH3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SATB2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SCARA3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SCFD2-AS1,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+SCIMP,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SCNN1A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SCNN1B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SCNN1G,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SCTR,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SCTR-AS1,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+SCUBE3,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SDC1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SDC2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SDHA,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+SEC14L1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SEC14L6,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SEL1L3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SELP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SELPLG,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SEMA3G,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SEMA4A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SEMA5A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SEMA6A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SEMA6B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SEPTIN7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SERPINB6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SERPINF1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SFRP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SH2D3A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SH2D4A,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SH3GL3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SHCBP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SHE,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SHISA3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SHMT1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SIGLEC1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SIGLEC10,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SIGLEC7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SIM2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SIRLNT,non-coding RNA,False,unmeasured,0.0,True,False,False,True,True,False
+SIRT1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+SLA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLAMF8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC11A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC12A1,protein-coding gene,False,inferred,0.0,True,True,True,True,True,True
+SLC12A3,protein-coding gene,False,inferred,0.0,True,True,True,True,True,True
+SLC13A1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SLC16A9,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC19A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC19A3,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SLC1A3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC20A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC22A1,protein-coding gene,False,inferred,0.0,False,True,True,True,True,True
+SLC22A11,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SLC22A12,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC22A2,protein-coding gene,False,inferred,0.0,True,True,True,True,True,True
+SLC22A6,protein-coding gene,False,inferred,0.0,False,True,True,True,True,True
+SLC22A8,protein-coding gene,False,inferred,0.0,False,True,True,True,True,True
+SLC25A29,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC26A7,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC27A2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC29A4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC2A2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SLC34A1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SLC35B4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC35F4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC38A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC39A14,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC39A5,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC44A5,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC47A1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+SLC47A2,protein-coding gene,False,unmeasured,0.0,False,True,False,True,True,True
+SLC4A1,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SLC4A11,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC4A9,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC52A3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC5A1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+SLC5A10,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC5A2,protein-coding gene,False,inferred,0.0,True,True,True,True,True,True
+SLC60A1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC66A1LP,pseudogene,False,unmeasured,0.0,True,False,False,False,True,False
+SLC6A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC6A12,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC6A13,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC6A17,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLC7A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC7A2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SLC7A5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC7A9,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SLC8A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC9A2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLC9A4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLCO2A1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLCO2B1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SLFN13,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SLITRK4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SMAD2,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+SMAD7,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+SMOC2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SNX10,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SOCS3,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+SOD2,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+SOST,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SPAAR,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SPDYE3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SPEG,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SPI1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SPIB,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+SPOCK2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SPON1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SPON2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SPPL2A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SPRY1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SPTBN1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SPTBN2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SPTSSB,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SRARP,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SRGAP2C,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SRPX2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SSUH2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+ST3GAL6,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+STAB1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+STAC2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+STAP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+STC1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SULT2B1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SVEP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SYNGR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SYNM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SYNPO,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+SYNPO2,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SYT10,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+SYT12,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+TACR3,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+TAGLN,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TAGLN3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TAL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TASL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TBC1D20,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TBC1D7,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TBX3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TCF21,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TCF24,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TCIRG1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TEK,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TESC,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TFAM,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+TFAP2B,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+TFAP2C,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TGFB1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+TGFBR1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+TGFBR3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+THBD,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+THBS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+THEMIS2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TIE1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TIMP1,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+TIMP3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TLL2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TLR1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TLR7,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TM4SF18,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMC8,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM101,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM130,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM150C,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM163,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM174,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM178A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM200C,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM204,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TMEM207,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM213,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM233,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM236,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM238L,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM255B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM266,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM45B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM52B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM68,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMEM82,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMPRSS13,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TMPRSS4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TNC,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TNF,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+TNFAIP3,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+TNFRSF11B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TNFRSF1B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TNNT2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TP63,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TPD52L1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TPM2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TRERF1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TRIM50,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+TRPM2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TRPM6,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+TRPV6,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+TSHZ2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TSPAN12,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TSPAN2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TSPAN5,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TSPAN8,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TSPYL2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TTC38,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TWSG1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TYMP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TYRO3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+TYRP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+UAP1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+UBA2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+UBE2QL1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+UBTD1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+UCHL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+UGCG,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+UGT2A3,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+UGT3A1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+UHMK1,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+UMOD,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+UNC5B,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+UNCX,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+USH1C,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+UXS1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VASP,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VAV1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VCAM1,protein-coding gene,False,best inferred,0.2,True,True,True,True,True,True
+VDR,protein-coding gene,False,best inferred,0.2,False,True,True,True,True,True
+VEGFA,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VENTX,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+VGLL3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VIL1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VIM,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VIPR2,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VSIG4,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+VSIR,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+VWA3A,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+VWF,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+WAS,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+WASL,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+WDFY4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+WEE1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+WFDC1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+WIPF3,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+WNK1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+WNK4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+WNT7B,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+WSB1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+WSCD2,protein-coding gene,False,inferred,0.0,True,False,True,True,True,True
+WT1,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+WTIP,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+WWC3,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+XKR4,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True
+ZNF148,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ZNF536,protein-coding gene,False,best inferred,0.2,True,False,True,True,True,True
+ZNF846,protein-coding gene,False,unmeasured,0.0,True,False,False,True,True,True

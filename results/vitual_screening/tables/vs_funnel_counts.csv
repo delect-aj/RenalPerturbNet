@@ -1,0 +1,15 @@
+stage,label,count,pct_of_clean
+0_Raw_ZINC20_Tranches,"ZINC20 drug-like in-stock
+(raw clean tranches)",849386,171.2
+1_Clean_Unseen,"Ro5/Veber, PAINS/Brenk-free
+& 100% unseen vs LINCS/Clin.",496135,100.0
+2_Dual_Reversal,"Dual CKD+aPT+Fib reversal
+(Z≤-4.4, −1.0, −1.0)",5324,1.073
+3_Uncertainty_Gate,"Low 5-seed uncertainty
+(CKD Z-RGES SD ≤ 1.51)",3460,0.697
+4_Safety_OffDir,"Renal safe, non-cytotoxic
+& low off-direction penalty",1500,0.302
+5_Novelty_MedChem,"Novel (Tan<0.35), QED≥0.55
+& SA≤3.5",574,0.1157
+6_Diverse_Scaffolds,"Clustered novel scaffolds
+(ECFP4 Tan < 0.40)",332,0.0669

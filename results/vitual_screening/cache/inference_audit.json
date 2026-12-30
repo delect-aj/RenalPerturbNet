@@ -1,0 +1,26 @@
+{
+  "n_zinc20": 496135,
+  "n_clinical_ref": 6611,
+  "parity_vs_cached_v4": {
+    "Kidney_Cortex": 0.97501,
+    "KPMP_aPT": 0.98914,
+    "KPMP_Fibroblast": 0.9889,
+    "CKD_ZRGES": 0.98548
+  },
+  "weights": {
+    "W_WC": 0.7647058823529411,
+    "W_GEN": 0.23529411764705882,
+    "SOUP_LAMBDA": 0.2
+  },
+  "n_safe_novel_pool": 62288,
+  "n_saved_full_profiles": 8227,
+  "ckd_zrges_stats": {
+    "zinc_min": -9.313641548156738,
+    "zinc_p1": -4.807493209838867,
+    "zinc_med": 3.8890633583068848,
+    "clin_min": -9.52541732788086,
+    "clin_p1": -7.7293219566345215,
+    "clin_med": 2.849170446395874
+  },
+  "elapsed_sec": 992.9
+}

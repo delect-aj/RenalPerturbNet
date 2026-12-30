@@ -1,0 +1,5 @@
+panel,n_genes,n_lm,n_ext,std_full,std_stage1,adapt_ratio,ctx_apt_vs_pod_diff,mean_real_renal_r,median_real_renal_r,n_genes_in_12k
+PT Injury / Fibrosis,10,3,7,0.8808,0.9376,0.939,0.1125,0.1561,0.1683,10
+PT FAO / Metabolism,10,0,10,0.8095,0.9361,0.865,0.0832,0.1378,0.148,10
+Podocyte / Glomerular,8,0,8,0.7446,0.94,0.792,0.0761,0.2233,0.2689,7
+Distal / TAL / CD,4,0,4,0.8398,0.9432,0.89,0.0985,0.1143,0.1479,4

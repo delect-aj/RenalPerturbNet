@@ -1,0 +1,21 @@
+drug,assigned_lineage,moa,clinical_phase,RenCure_aPT,RenCure_Fibroblast,RenCure_Podocyte,RenCure_Mesangial,RenCure_GEnC,GPS_Mean,UniCure_Mean
+vorapaxar,aPT,thrombin inhibitor,Launched,-5.93,3.807,2.837,1.486,-0.761,-0.153,0.071
+xipamide,aPT,carbonic anhydrase inhibitor,Launched,-6.123,-2.672,0.858,1.263,1.83,0.111,-0.858
+I-BET-762,aPT,bromodomain inhibitor,Phase 2,-6.742,-2.508,-2.476,-1.622,-0.339,-0.077,-0.038
+rupatadine,aPT,histamine receptor antagonist|platelet activa,Launched,-5.575,-0.177,2.741,1.218,3.848,0.011,0.328
+cepharanthine,Fibroblast,NFkB pathway inhibitor,Phase 2,-0.09,-6.215,-0.935,-1.783,-0.909,-0.113,-0.427
+dronedarone,Fibroblast,adrenergic receptor antagonist,Launched,-3.683,-6.084,1.493,-1.751,-0.531,-0.113,-1.52
+amiodarone,Fibroblast,potassium channel blocker,Launched,-2.878,-6.021,-0.454,-1.883,-0.785,-0.14,-1.294
+STA-5326,Fibroblast,interleukin synthesis inhibitor,Phase 2,-3.084,-5.431,1.699,-1.293,-0.789,-0.217,-1.021
+prednisolone-tebutate,Podocyte,anti-inflammatory agent,Launched,-3.686,-5.294,-5.412,-2.767,-5.339,0.875,-0.905
+halcinonide,Podocyte,glucocorticoid receptor agonist,Launched,-5.487,-6.104,-5.366,-2.556,-5.368,-0.191,0.744
+mometasone,Podocyte,glucocorticoid receptor agonist,Launched,-4.807,-5.834,-5.107,-2.373,-5.436,-0.367,-0.398
+NPC-01,Podocyte,steroid,Phase 3,3.29,-0.119,-3.816,-1.307,-4.215,-0.205,0.357
+leucomethylene-blue,Mesangial,nitric oxide production inhibitor|tau aggrega,Phase 3,0.057,-0.322,-0.112,-2.244,2.803,-0.172,-0.17
+pasireotide,Mesangial,somatostatin receptor agonist,Launched,3.491,-3.797,1.945,-1.986,1.876,0.45,-0.122
+mozavaptan,Mesangial,vasopressin receptor antagonist,Launched,1.371,-0.56,0.351,-1.774,2.944,-0.113,0.069
+eptifibatide,Mesangial,platelet aggregation inhibitor,Launched,1.377,-1.825,-0.463,-1.928,1.811,-0.147,0.381
+flunisolide,GEnC,cytochrome P450 inhibitor,Launched,-4.387,-6.313,-4.81,-2.609,-5.575,-0.172,-1.33
+alclometasone-dipropionate,GEnC,glucocorticoid receptor agonist,Launched,-4.18,-5.716,-4.762,-2.614,-5.474,-0.252,-1.372
+yohimbine,GEnC,adrenergic receptor antagonist,Launched,3.799,2.627,-0.265,1.492,-3.444,-0.108,1.331
+algestone-acetophenide,GEnC,,Launched,-1.633,-1.882,-3.512,-0.015,-4.564,-0.125,-0.763

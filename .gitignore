@@ -60,3 +60,9 @@ outputs/virtual_atlas/
 # Superseded v1 backup caches/tables
 results/benchmark/cache/*_v1_qc02.npz
 results/benchmark/tables_v1_mean_backup/
+
+# Large Scheme B / drug repurposing / virtual screening caches (> 100 MB; above GitHub limit)
+data/processed/renalkb_v3/genetic_causal_scheme_b.npz
+results/drug_repurposing/cache_v4/preds_rencure_v4.npz
+results/vitual_screening/cache/zinc20_ecfp4_packed.npy
+results/vitual_screening/cache/zinc20_top_preds_2689.npz

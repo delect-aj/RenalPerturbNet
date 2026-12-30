@@ -1,0 +1,5 @@
+target,pdb_id,chain,native_ligand,desc,native_dG_kcal,box_center,box_size
+PPARG,3CS8,A,BRL,PPAR-gamma LBD (co-crystal w/ rosiglitazone),-7.561,"[25.22, 0.82, 27.06]","[21.04, 21.67, 20.0]"
+TGFBR1,1VJY,A,460,TGF-beta receptor I (ALK5) kinase domain,-10.234,"[15.6, 67.29, 4.27]","[21.73, 20.0, 20.0]"
+JAK2,6VGL,A,RXT,JAK2 kinase domain (co-crystal w/ fedratinib),-7.762,"[56.78, -5.61, 24.14]","[20.0, 20.18, 20.0]"
+MAPK14,1OUK,A,084,p38-alpha MAPK kinase domain,-10.436,"[45.05, 33.47, 31.77]","[25.02, 22.77, 20.0]"

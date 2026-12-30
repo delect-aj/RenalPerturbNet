@@ -1,0 +1,5 @@
+stage,n,mean_dual_z,mean_ckd_sd,mean_kim1_z,mean_apop_z,mean_ers_z,mean_mito_z,pct_high_stress,pct_mito_arrest,mean_offdir_bad_pct,mean_max_tan,mean_qed,mean_sa
+Unfiltered Top-500,500,-6.496,1.134,-0.625,0.155,0.427,-0.543,5.2,52.0,0.57,0.431,0.663,2.852
++ Uncertainty Gate,500,-6.439,0.997,-0.629,0.156,0.451,-0.571,6.8,54.8,0.61,0.434,0.663,2.844
++ Safety & Off-Dir,500,-5.867,1.017,-0.349,0.038,0.309,-0.25,0.0,0.0,0.0,0.421,0.671,2.839
+Full Funnel (Diverse),100,-5.915,1.072,-0.379,0.047,0.32,-0.23,0.0,0.0,0.0,0.303,0.761,2.716

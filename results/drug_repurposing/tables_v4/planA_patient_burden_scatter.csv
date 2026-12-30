@@ -1,0 +1,323 @@
+cohort,drug,tier,x_val,z_rges,stage_or_group
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.79435164,-3.6711366176605225,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),1.0051006,-4.330393314361572,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.12480536,-3.6744401454925537,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.6487044,-2.7753043174743652,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.8481019,-3.322042465209961,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),1.4784104,-3.357546091079712,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.42167404,-3.145733594894409,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.8491705,-4.2901482582092285,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),1.1859818,-4.283124923706055,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),1.3504478,-4.5627593994140625,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.7929954,-4.505041599273682,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.22350365,-3.8658528327941895,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),1.2167258,-3.185335397720337,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.45924592,-2.8394675254821777,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),1.1703418,-3.8512744903564453,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.6803292,-4.1152167320251465,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),-0.11335149,-1.4596437215805054,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.2906241,-3.6144769191741943,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),2.2342312,-4.934203624725342,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.90055674,-3.6203598976135254,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.4595604,-2.3285231590270996,Advanced_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),0.015436124,-2.30233097076416,Early_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),-0.3327961,-1.4427671432495117,Early_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),-0.66658187,-1.4187384843826294,Early_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),-0.23027007,-2.0261824131011963,Early_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),-0.5402463,-2.0739290714263916,Early_DN
+GSE142025_DN,fedratinib,Tier-1 (Transcriptional),-0.20874988,-2.4987173080444336,Early_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.79435164,-2.345984697341919,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),1.0051006,-2.740288257598877,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.12480536,-2.2729575634002686,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.6487044,-2.340792417526245,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.8481019,-2.0243079662323,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),1.4784104,-2.7293355464935303,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.42167404,-2.0161168575286865,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.8491705,-1.0457072257995605,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),1.1859818,-2.4441661834716797,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),1.3504478,-2.8928356170654297,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.7929954,-2.9541471004486084,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.22350365,-1.7792426347732544,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),1.2167258,-2.1834797859191895,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.45924592,-2.186419725418091,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),1.1703418,-2.3160951137542725,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.6803292,-2.3558833599090576,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),-0.11335149,-0.16751834750175476,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.2906241,-2.576853036880493,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),2.2342312,-3.3262548446655273,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.90055674,-2.1590139865875244,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.4595604,-2.082826852798462,Advanced_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),0.015436124,0.13460107147693634,Early_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),-0.3327961,-0.29051482677459717,Early_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),-0.66658187,1.1173012256622314,Early_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),-0.23027007,0.9882023930549622,Early_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),-0.5402463,-1.1740208864212036,Early_DN
+GSE142025_DN,tranilast,Tier-1 (Transcriptional),-0.20874988,0.13924217224121094,Early_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.79435164,-2.4452097415924072,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),1.0051006,-2.7762069702148438,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.12480536,-1.0042237043380737,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.6487044,-1.51064133644104,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.8481019,-2.5544512271881104,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),1.4784104,-2.2671103477478027,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.42167404,-1.7135591506958008,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.8491705,-2.661162853240967,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),1.1859818,-2.9554896354675293,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),1.3504478,-3.2733144760131836,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.7929954,-3.4067070484161377,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.22350365,-0.8943079113960266,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),1.2167258,-1.759711503982544,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.45924592,0.029747428372502327,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),1.1703418,-2.0824179649353027,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.6803292,-2.56972074508667,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),-0.11335149,0.31480273604393005,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.2906241,-2.407132863998413,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),2.2342312,-2.8168511390686035,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.90055674,-0.777630627155304,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.4595604,-0.7899067997932434,Advanced_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),0.015436124,0.13640497624874115,Early_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),-0.3327961,1.278698444366455,Early_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),-0.66658187,0.8777281641960144,Early_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),-0.23027007,0.44006606936454773,Early_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),-0.5402463,-1.0534861087799072,Early_DN
+GSE142025_DN,semaxanib,Tier-1 (Transcriptional),-0.20874988,0.41783228516578674,Early_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.79435164,-1.940746545791626,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),1.0051006,-2.5415313243865967,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.12480536,-2.420581579208374,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.6487044,-1.9131464958190918,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.8481019,-2.6255648136138916,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),1.4784104,-2.1455202102661133,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.42167404,-1.8323025703430176,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.8491705,-2.089851140975952,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),1.1859818,-2.136164903640747,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),1.3504478,-2.472442626953125,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.7929954,-2.5981335639953613,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.22350365,-2.353456497192383,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),1.2167258,-2.2677340507507324,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.45924592,-2.530766487121582,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),1.1703418,-2.171194314956665,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.6803292,-3.197544813156128,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),-0.11335149,-1.2362614870071411,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.2906241,-2.1578633785247803,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),2.2342312,-2.219229221343994,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.90055674,-1.8886349201202393,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.4595604,-2.4254586696624756,Advanced_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),0.015436124,0.3313755989074707,Early_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),-0.3327961,0.6584888696670532,Early_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),-0.66658187,0.08492028713226318,Early_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),-0.23027007,-0.22210447490215302,Early_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),-0.5402463,-1.2070412635803223,Early_DN
+GSE142025_DN,lovastatin,Tier-1 (Transcriptional),-0.20874988,-1.3937879800796509,Early_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.79435164,2.5163166522979736,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),1.0051006,3.262650728225708,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.12480536,2.853165626525879,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.6487044,2.3260557651519775,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.8481019,2.288349151611328,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),1.4784104,2.4007561206817627,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.42167404,2.013650417327881,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.8491705,2.6314949989318848,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),1.1859818,2.750176191329956,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),1.3504478,3.1301262378692627,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.7929954,3.284729480743408,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.22350365,3.2862017154693604,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),1.2167258,1.8616713285446167,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.45924592,2.6991727352142334,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),1.1703418,2.772810220718384,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.6803292,2.667034149169922,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),-0.11335149,1.6197328567504883,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.2906241,2.557008743286133,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),2.2342312,2.922433376312256,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.90055674,2.707350730895996,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.4595604,0.5363480448722839,Advanced_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),0.015436124,2.469330310821533,Early_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),-0.3327961,1.411298394203186,Early_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),-0.66658187,-0.022533545270562172,Early_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),-0.23027007,1.600318193435669,Early_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),-0.5402463,1.870787501335144,Early_DN
+GSE142025_DN,empagliflozin,Tier-2 (Hemodynamic SoC),-0.20874988,2.7614333629608154,Early_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.79435164,2.004629373550415,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),1.0051006,2.4194414615631104,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.12480536,2.456089973449707,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.6487044,1.6202962398529053,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.8481019,1.937163233757019,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),1.4784104,1.2945345640182495,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.42167404,1.6940706968307495,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.8491705,1.801476240158081,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),1.1859818,2.0868451595306396,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),1.3504478,2.2433974742889404,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.7929954,1.6685773134231567,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.22350365,2.2446911334991455,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),1.2167258,-0.10733889043331146,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.45924592,1.6826423406600952,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),1.1703418,2.4203786849975586,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.6803292,1.9313606023788452,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),-0.11335149,0.08190316706895828,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.2906241,0.15812847018241882,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),2.2342312,1.9096001386642456,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.90055674,1.6865934133529663,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.4595604,-1.7782748937606812,Advanced_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),0.015436124,2.7627387046813965,Early_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),-0.3327961,-0.41975584626197815,Early_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),-0.66658187,1.6250795125961304,Early_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),-0.23027007,2.0174577236175537,Early_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),-0.5402463,0.40267446637153625,Early_DN
+GSE142025_DN,losartan,Tier-2 (Hemodynamic SoC),-0.20874988,2.578183650970459,Early_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.79435164,0.8082340359687805,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),1.0051006,0.8940150141716003,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.12480536,1.0552318096160889,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.6487044,0.7297165393829346,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.8481019,0.11572698503732681,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),1.4784104,0.3935866355895996,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.42167404,0.06102798506617546,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.8491705,-0.006479428615421057,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),1.1859818,0.7656267881393433,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),1.3504478,0.5653358697891235,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.7929954,0.33824557065963745,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.22350365,0.26821115612983704,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),1.2167258,-0.14059151709079742,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.45924592,0.7449332475662231,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),1.1703418,0.5312879085540771,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.6803292,0.13504429161548615,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),-0.11335149,0.6196897029876709,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.2906241,-0.13211968541145325,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),2.2342312,-0.9304724931716919,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.90055674,1.0842474699020386,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.4595604,0.2014424353837967,Advanced_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),0.015436124,1.8516511917114258,Early_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),-0.3327961,-0.15020933747291565,Early_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),-0.66658187,-0.3398844003677368,Early_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),-0.23027007,0.9605532884597778,Early_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),-0.5402463,1.6962653398513794,Early_DN
+GSE142025_DN,finerenone,Tier-2 (Hemodynamic SoC),-0.20874988,1.1327978372573853,Early_DN
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),5.0,-2.8855342864990234,DKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),2.0,-0.6590021848678589,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),2.0,-2.091370105743408,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),8.0,-2.835327386856079,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),10.0,-3.322558641433716,DKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),5.0,-0.040418919175863266,DKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),15.0,-0.06085105985403061,DKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),5.0,-0.6771910786628723,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),10.0,-1.9337255954742432,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),15.0,-3.150684356689453,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),25.0,-3.043816566467285,DKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),1.0,-1.735383152961731,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),10.0,-2.577833414077759,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),15.0,-1.7581619024276733,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),10.0,-2.9035544395446777,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),25.0,-1.9327178001403809,DKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),15.0,-4.121075630187988,DKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),10.0,-1.5967293977737427,HKD
+GSE211785_CKD,fedratinib,Tier-1 (Transcriptional),5.0,-2.838165283203125,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),5.0,0.03316159546375275,DKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),2.0,0.4212380349636078,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),2.0,-1.462435007095337,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),8.0,-1.5570770502090454,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),10.0,-0.3936671316623688,DKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),5.0,-1.0833110809326172,DKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),15.0,0.12291515618562698,DKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),5.0,-0.47492754459381104,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),10.0,0.91009122133255,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),15.0,-2.535365104675293,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),25.0,-3.555699110031128,DKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),1.0,-0.35024112462997437,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),10.0,-0.8252683281898499,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),15.0,0.20078010857105255,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),10.0,-2.893279552459717,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),25.0,0.5285803079605103,DKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),15.0,-3.348115921020508,DKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),10.0,0.10048335045576096,HKD
+GSE211785_CKD,tranilast,Tier-1 (Transcriptional),5.0,-2.1501011848449707,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),5.0,0.13029871881008148,DKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),2.0,1.1199309825897217,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),2.0,0.07458920031785965,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),8.0,-0.029378259554505348,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),10.0,-0.1292431354522705,DKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),5.0,-1.9266763925552368,DKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),15.0,-1.1995285749435425,DKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),5.0,-2.1844794750213623,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),10.0,-1.6609445810317993,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),15.0,-2.6082277297973633,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),25.0,-1.7586933374404907,DKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),1.0,-1.5706592798233032,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),10.0,0.14904968440532684,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),15.0,-1.3164395093917847,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),10.0,-3.1231741905212402,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),25.0,-1.1223267316818237,DKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),15.0,-3.233039140701294,DKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),10.0,-0.7997187972068787,HKD
+GSE211785_CKD,semaxanib,Tier-1 (Transcriptional),5.0,-2.0595223903656006,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),5.0,0.3045498728752136,DKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),2.0,-0.8676661252975464,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),2.0,0.07204478234052658,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),8.0,-1.0122257471084595,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),10.0,-1.236976146697998,DKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),5.0,-1.4041353464126587,DKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),15.0,-0.1579662263393402,DKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),5.0,-1.4737290143966675,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),10.0,-1.5543490648269653,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),15.0,-1.2622418403625488,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),25.0,-0.4858884811401367,DKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),1.0,1.5667304992675781,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),10.0,1.4094427824020386,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),15.0,0.7725319266319275,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),10.0,-0.6860635876655579,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),25.0,2.105142593383789,DKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),15.0,-2.0153543949127197,DKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),10.0,-0.3912254571914673,HKD
+GSE211785_CKD,lovastatin,Tier-1 (Transcriptional),5.0,-0.0511416420340538,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),5.0,2.008758783340454,DKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),2.0,0.0362522266805172,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),2.0,1.4915217161178589,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),8.0,3.0931780338287354,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),10.0,2.6051087379455566,DKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),5.0,-0.32676276564598083,DKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),15.0,0.49876976013183594,DKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),5.0,0.42613399028778076,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),10.0,1.3984812498092651,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),15.0,2.4924421310424805,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),25.0,2.256653308868408,DKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),1.0,1.766826868057251,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),10.0,2.235995054244995,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),15.0,1.6146180629730225,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),10.0,2.4609508514404297,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),25.0,1.9437839984893799,DKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),15.0,3.6758103370666504,DKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),10.0,1.5835423469543457,HKD
+GSE211785_CKD,empagliflozin,Tier-2 (Hemodynamic SoC),5.0,1.9815863370895386,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),5.0,0.15302938222885132,DKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),2.0,-0.07828228175640106,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),2.0,1.4092555046081543,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),8.0,0.5252116918563843,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),10.0,2.014315128326416,DKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),5.0,-1.6858432292938232,DKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),15.0,-0.16225676238536835,DKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),5.0,-2.123131275177002,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),10.0,-1.2576582431793213,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),15.0,0.658984899520874,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),25.0,0.5721341967582703,DKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),1.0,0.7846899628639221,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),10.0,1.7052457332611084,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),15.0,1.3312046527862549,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),10.0,0.10017520189285278,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),25.0,2.0599284172058105,DKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),15.0,-0.054694533348083496,DKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),10.0,2.1083786487579346,HKD
+GSE211785_CKD,losartan,Tier-2 (Hemodynamic SoC),5.0,2.1655161380767822,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),5.0,-1.9679296016693115,DKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),2.0,-1.7760074138641357,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),2.0,-2.0108566284179688,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),8.0,-1.8291221857070923,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),10.0,-1.578800082206726,DKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),5.0,-1.2228715419769287,DKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),15.0,-2.1686739921569824,DKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),5.0,-2.5578577518463135,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),10.0,-0.669516384601593,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),15.0,-0.5005176067352295,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),25.0,-3.0377702713012695,DKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),1.0,-1.7508113384246826,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),10.0,-1.568261742591858,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),15.0,0.29422393441200256,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),10.0,-2.406299352645874,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),25.0,-2.6642167568206787,DKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),15.0,-2.642509937286377,DKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),10.0,-1.7081691026687622,HKD
+GSE211785_CKD,finerenone,Tier-2 (Hemodynamic SoC),5.0,-1.5546224117279053,HKD

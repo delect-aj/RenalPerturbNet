@@ -1,0 +1,6 @@
+group,n_drugs,diril_annotated,diril_pos,diril_pct,faers_pos,faers_pct,ctd_pos,ctd_pct,any_diki_pct,mean_stress_z
+Funnel Candidates (n=12),12,1,0,0.0,1,8.3,4,33.3,8.3,-0.465
+High-Tox Renal SoC (n=4),4,4,3,75.0,3,75.0,2,50.0,100.0,0.718
+Pure Z-RGES Top-50 (GPS),50,2,2,100.0,2,4.0,11,22.0,4.0,-0.094
+Pure Z-RGES Top-50 (RenCure),50,0,0,0.0,2,4.0,10,20.0,4.0,-0.563
+Pure Z-RGES Top-50 (UniCure),50,0,0,0.0,0,0.0,6,12.0,0.0,0.088

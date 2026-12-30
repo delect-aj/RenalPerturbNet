@@ -1,0 +1,19 @@
+drug,group,role,n_targets,best_target,scorecard_score,max_renal_coloc_h4,max_ot_l2g,n_convergent_causal,has_kidney_eqtl,has_kidney_pqtl,scorecard_tier,aPT_rev,Fib_rev
+fedratinib,DKD,Candidate,5,TYK2,0.4585,0.0,0.9895,2,1,0,Tier 1 - Convergent Causal,9.736,4.084
+tranilast,DKD,Candidate,2,HPGDS,0.2,0.0,0.6746,0,0,1,Tier 2 - High Confidence,6.319,3.4
+lovastatin,DKD,Candidate,4,HMGCR,0.4911,1.0,0.9363,1,0,0,Tier 1 - Convergent Causal,1.175,2.563
+semaxanib,CKD_Fibrosis,Candidate,7,KDR,0.3977,0.0,0.9835,2,1,0,Tier 1 - Convergent Causal,6.041,4.675
+palovarotene,CKD_Fibrosis,Candidate,1,RARG,0.06,0.0,0.0,0,0,0,Tier 3 - Moderate Genetic,4.663,3.352
+ozagrel,CKD_Fibrosis,Candidate,1,TBXAS1,0.06,0.0,0.0,0,0,0,Tier 3 - Moderate Genetic,4.043,5.345
+encorafenib,LN,Candidate,1,BRAF,0.2062,0.0,0.2798,0,0,0,Tier 3 - Moderate Genetic,8.091,-2.348
+selexipag,LN,Candidate,1,PTGIR,0.4224,0.0,0.7435,1,1,0,Tier 1 - Convergent Causal,2.059,-3.393
+nelfinavir,LN,Candidate,7,CYP2D6,0.4842,0.9995,0.8828,3,1,1,Tier 1 - Convergent Causal,3.556,0.635
+pacritinib,FSGS,Candidate,4,FLT3,0.4564,0.0,0.9741,2,1,0,Tier 1 - Convergent Causal,0.437,-0.76
+ursolic-acid,FSGS,Candidate,4,PYGM,0.3127,0.0,0.5193,0,0,0,Tier 2 - High Confidence,-1.201,1.187
+DIPT,FSGS,Candidate,3,HTR2A,0.1544,0.0,0.674,0,0,0,Tier 2 - High Confidence,-2.624,3.844
+losartan,SoC,SoC,1,AGTR1,0.2,0.0,0.0,0,0,0,Tier 2 - High Confidence,-5.374,-2.829
+empagliflozin,SoC,SoC,2,SLC5A1,0.2775,0.0,0.5537,1,0,0,Tier 1 - Convergent Causal,-6.348,-1.666
+finerenone,SoC,SoC,0,,0.0,0.0,0.0,0,0,0,Unannotated,1.997,-3.872
+prednisolone,SoC,SoC,3,NR3C2,0.4726,0.0,0.9077,2,1,0,Tier 1 - Convergent Causal,4.273,5.921
+tacrolimus,SoC,SoC,1,FKBP1A,0.582,0.9504,0.7778,1,1,0,Tier 1 - Convergent Causal,-0.106,-0.405
+cyclophosphamide,SoC,SoC,10,CYP3A5,0.543,0.9995,0.8813,4,1,1,Tier 1 - Convergent Causal,-5.184,-3.482

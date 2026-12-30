@@ -1,0 +1,5 @@
+disease,gps_disc_zero_frac,gps_cont_auroc,gps_disc_auroc,n_pos_mapped
+DKD,0.2264,0.4384,0.4713,11
+CKD_Fibrosis,0.6052,0.7003,0.719,17
+LN,0.6568,0.5827,0.601,23
+FSGS,0.049,0.7296,0.6808,18

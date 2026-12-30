@@ -1,0 +1,85 @@
+{
+  "n_analogs": 100,
+  "hi_cross_n_pairs": 319,
+  "lo_cross_n_pairs": 299,
+  "hi_cross_cos_mean": 0.2889,
+  "lo_cross_cos_mean": 0.4026,
+  "hi_cross_cos_centered_mean": 0.1069,
+  "lo_cross_cos_centered_mean": 0.1588,
+  "hi_cross_tan_mean": 0.1144,
+  "lo_cross_tan_mean": 0.1341,
+  "mwu_p_convergence": 2.648926936787706e-13,
+  "mwu_p_convergence_centered": 0.03205658546837206,
+  "umap_sil_activity": 0.0202,
+  "umap_sil_scaffold": 0.4882,
+  "nearest_clinical_by_2689_cos": {
+    "S1": [
+      [
+        "cipargamin",
+        0.737,
+        "antimalarial agent"
+      ],
+      [
+        "cym-50260",
+        0.692,
+        "sphingosine 1-phosphate receptor agonist"
+      ],
+      [
+        "l-701324",
+        0.681,
+        "glutamate receptor antagonist"
+      ]
+    ],
+    "S2": [
+      [
+        "sari-59-801",
+        0.76,
+        "nan"
+      ],
+      [
+        "gw-4064",
+        0.735,
+        "FXR agonist"
+      ],
+      [
+        "su4312",
+        0.733,
+        "PDGFR tyrosine kinase receptor inhibitor|tyro"
+      ]
+    ],
+    "S3": [
+      [
+        "ns-309",
+        0.653,
+        "calcium-activated potassium channel activator"
+      ],
+      [
+        "plinabulin",
+        0.623,
+        "tubulin polymerization inhibitor"
+      ],
+      [
+        "safranal",
+        0.608,
+        "benzodiazepine receptor agonist"
+      ]
+    ],
+    "S4": [
+      [
+        "gw-4064",
+        0.77,
+        "FXR agonist"
+      ],
+      [
+        "mk-571",
+        0.742,
+        "leukotriene receptor antagonist"
+      ],
+      [
+        "bay-1251152",
+        0.732,
+        "CDK9 inhibitor"
+      ]
+    ]
+  }
+}

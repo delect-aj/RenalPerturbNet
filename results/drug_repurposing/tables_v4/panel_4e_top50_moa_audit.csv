@@ -1,0 +1,25 @@
+model,moa_class,count,pct
+"RenCure-2,070",Antineoplastic / Cytotoxic,3,6.0
+"RenCure-2,070",Epigenetic / Anti-Fibrotic,0,0.0
+"RenCure-2,070",Anti-Inflammatory / Immune,36,72.0
+"RenCure-2,070",Metabolic / PPAR / Renal-Repair,2,4.0
+"RenCure-2,070",Cardiovascular / RAAS / Renal,1,2.0
+"RenCure-2,070",Other / Unannotated,8,16.0
+UniCure,Antineoplastic / Cytotoxic,10,20.0
+UniCure,Epigenetic / Anti-Fibrotic,0,0.0
+UniCure,Anti-Inflammatory / Immune,9,18.0
+UniCure,Metabolic / PPAR / Renal-Repair,2,4.0
+UniCure,Cardiovascular / RAAS / Renal,3,6.0
+UniCure,Other / Unannotated,26,52.0
+RenCure Stage 1 (No Transfer),Antineoplastic / Cytotoxic,18,36.0
+RenCure Stage 1 (No Transfer),Epigenetic / Anti-Fibrotic,1,2.0
+RenCure Stage 1 (No Transfer),Anti-Inflammatory / Immune,3,6.0
+RenCure Stage 1 (No Transfer),Metabolic / PPAR / Renal-Repair,2,4.0
+RenCure Stage 1 (No Transfer),Cardiovascular / RAAS / Renal,3,6.0
+RenCure Stage 1 (No Transfer),Other / Unannotated,23,46.0
+GPS,Antineoplastic / Cytotoxic,26,52.0
+GPS,Epigenetic / Anti-Fibrotic,3,6.0
+GPS,Anti-Inflammatory / Immune,2,4.0
+GPS,Metabolic / PPAR / Renal-Repair,0,0.0
+GPS,Cardiovascular / RAAS / Renal,0,0.0
+GPS,Other / Unannotated,19,38.0
